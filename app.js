@@ -51,9 +51,11 @@
     nombre: function (a, b) { return nombreLimpio(a).localeCompare(nombreLimpio(b), "es"); }
   };
 
+  function slug(t, n) { t = String(t).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, ""); return n ? t.slice(0, n).replace(/-+$/, "") : t; }
+  function fichaUrl(p) { return "producto/" + slug(p.id, 80) + "/"; }
   function ofertasHtml(p) {
     var ofs = p.ofertas.slice().sort(function (a, b) { return (b.stock - a.stock) || a.total - b.total; });
-    return (window.pillaoCampana ? window.pillaoCampana(D.productos.indexOf(p), p) : "") + '<ol class="ofertas">' + ofs.map(function (o, k) {
+    return '<a class="set__ficha" href="' + fichaUrl(p) + '">Ver ficha, gráfico de precios y aviso<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>' + '<ol class="ofertas">' + ofs.map(function (o, k) {
       var top = k === 0 && o.stock, ps = porSobre(p, o);
       return '<li class="of' + (top ? " of--top" : "") + (o.stock ? "" : " of--agot") + '">' +
         '<div class="of__t"><b translate="no">' + esc(tiendaN(o.tienda)) + "</b>" + (top ? '<span class="etq">Más barato</span>' : "") +
@@ -67,13 +69,13 @@
 
   function tarjeta(p, i) {
     var b = mejor(p), nt = tiendas(p).length, id = "o" + D.productos.indexOf(p), ps = porSobre(p, b);
-    return '<li class="set"><button class="set__btn" type="button" aria-expanded="false" aria-controls="' + id + '">' +
+    return '<li class="set"><div class="set__fila"><button class="set__btn" type="button" aria-expanded="false" aria-controls="' + id + '">' +
       '<span class="set__foto">' + (p.img ? '<img src="' + esc(p.img) + '" alt="" loading="' + (i < 6 ? "eager" : "lazy") + '" decoding="async" width="120" height="120" referrerpolicy="no-referrer">' : "") + "</span>" +
       '<span class="set__info"><span class="set__meta"><span>' + esc(p.juego) + '</span><span class="idi">' + esc(p.idioma) + "</span></span>" +
       '<span class="set__nombre">' + esc(nombreLimpio(p)) + "</span>" +
       '<span class="set__tiendas">' + (nt === 1 ? "En " + esc(tiendaN(b.tienda)) : "<b>" + nt + "</b> tiendas") + (p.sobres > 1 ? " · " + p.sobres + " sobres" : "") + "</span></span>" +
       '<span class="set__precio"><small>desde</small>' + eur(b.total) + (ps ? '<small class="set__ps"><b>' + eur(ps) + "</b> por sobre</small>" : "") + (b.stock ? "" : "<em>agotado</em>") + "</span>" +
-      '<svg class="set__flecha" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>' +
+      '<svg class="set__flecha" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>' + (window.pillaoCampana ? window.pillaoCampana(D.productos.indexOf(p), p, true) : "") + '</div>' +
       '<div class="set__ofertas" id="' + id + '" hidden></div></li>';
   }
 
@@ -103,7 +105,7 @@
     var b = e.target.closest(".set__btn"); if (!b) return;
     var c = $(b.getAttribute("aria-controls")), abre = b.getAttribute("aria-expanded") !== "true";
     if (abre && !c.innerHTML) c.innerHTML = ofertasHtml(D.productos[+c.id.slice(1)]);
-    b.setAttribute("aria-expanded", abre); c.hidden = !abre; b.parentNode.classList.toggle("abierto", abre);
+    b.setAttribute("aria-expanded", abre); c.hidden = !abre; b.closest(".set").classList.toggle("abierto", abre);
   });
   function filtros(abre) { document.body.classList.toggle("f-abiertos", abre); $("velo").hidden = !abre; $("ver-f").setAttribute("aria-expanded", abre); }
   $("ver-f").onclick = function () { filtros(true); };
