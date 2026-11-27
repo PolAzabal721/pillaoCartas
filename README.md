@@ -4,7 +4,7 @@ Comparador de precios de cajas, sobres y producto sellado de juegos de cartas en
 
 ## Qué hay
 
-- `index.html`, `app.js`, `web.css`, `sistema.css`, `fonts/`: la web (estática).
+- `index.html`, `app.js`, `estilos.css`, `fonts/`: la web (estática).
 - `scripts/actualizar.py`: baja los precios y escribe `datos/productos.json`.
 - `.github/workflows/actualizar.yml`: lo ejecuta cada 6 horas.
 
