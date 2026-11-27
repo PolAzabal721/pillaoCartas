@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pillao Cartas: comparador de precios de cajas y sobres</title>
+<meta name="description" content="Compara cajas, sobres, blísters y Elite Trainer Box de Pokémon, One Piece, Lorcana y Magic en tiendas de España, con el precio por sobre.">
+<meta name="theme-color" content="#eef0f5" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0e1120" media="(prefers-color-scheme: dark)">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="stylesheet" href="fonts/fuentes.css">
+<link rel="stylesheet" href="sistema.css">
+<link rel="stylesheet" href="web.css">
+<style>:root{--vert:#7fe0c9}.seg{margin:0 0 16px}</style>
+</head>
+<body>
+<a class="salta" href="#contenido">Saltar al contenido</a>
+<div class="aviso" role="note">Prototipo: precios reales de las tiendas a las que ya tenemos acceso, sin publicar</div>
+<header class="cab"><div class="cab__in">
+  <a class="marca" href="./" translate="no">Pillao <b>Cartas</b></a>
+  <label class="busca"><span class="sr">Buscar producto</span>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="q" type="search" name="q" placeholder="Colección, caja o sobre, p. ej. Corona Astral…" autocomplete="off"></label>
+  <button class="tema" type="button" aria-label="Cambiar entre tema claro y oscuro"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg></button>
+</div></header>
+
+<div class="pag">
+<aside class="lado" id="filtros" aria-label="Filtros">
+  <div class="grupo"><h2>Producto</h2><div id="f-grupo"></div></div>
+  <div class="grupo"><h2>Tienda</h2><div id="f-tienda"></div></div>
+  <div class="grupo"><h2>Disponibilidad</h2><label class="op"><input type="checkbox" id="f-stock"> Solo en stock</label></div>
+</aside>
+
+<main id="contenido">
+  <button class="ver-filtros" id="ver-filtros" type="button" aria-expanded="false" aria-controls="filtros">Filtros</button>
+  <h1>Cajas y sobres de cartas al mejor precio</h1>
+  <p class="sub" id="resumen">Cargando precios…</p>
+  <div class="seg" role="group" aria-label="Idioma de las cartas">
+    <button type="button" aria-pressed="true" data-v="todos">Todos</button><button type="button" aria-pressed="false" data-v="ES">Español</button><button type="button" aria-pressed="false" data-v="EN">Inglés</button><button type="button" aria-pressed="false" data-v="LAT">Latino</button>
+  </div>
+  <p class="cuenta" id="cuenta" aria-live="polite"></p>
+  <div id="lista"></div>
+  <button class="ir mas" id="mas" type="button" hidden>Ver más productos</button>
+</main>
+</div>
+<footer class="pie">Pillao Cartas compara precios; la compra se hace en cada tienda. Pokémon, One Piece, Lorcana, Magic y los demás juegos son marcas de sus dueños, que no patrocinan esta web. Algunos enlaces son de afiliado: si compras, la tienda nos paga una comisión y a ti no te cuesta más.</footer>
+<script>
+var IDIOMAS = { ES: "Español", EN: "Inglés", LAT: "Latino", JP: "Japonés", "?": "Idioma sin indicar" };
+window.CONFIG = {
+  unidad: ["producto", "productos"],
+  colExtra: "Por sobre",
+  grupo: function (p) { return p.juego + " · " + p.tipo; },
+  titulo: function (p) { return p.tipo + " " + p.coleccion; },
+  foto: function (p) { return p.tipo; },
+  datos: function (p) { return ["<b>" + p.juego + "</b>", IDIOMAS[p.idioma] || p.idioma, p.sobres ? p.sobres + (p.sobres === 1 ? " sobre" : " sobres") : ""].filter(Boolean); },
+  porUnidad: function (p, o) { return p.sobres > 1 ? " · " + (o.total / p.sobres).toLocaleString("es-ES", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " € por sobre" : ""; },
+  extra: function (p, o) { return p.sobres > 1 ? (o.total / p.sobres).toLocaleString("es-ES", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " €" : ""; }
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

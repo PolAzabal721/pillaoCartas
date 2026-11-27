@@ -1,0 +1,1881 @@
+{
+ "actualizado": "2026-11-27T14:17:58+00:00",
+ "tiendas": {
+  "todoconsolas": {
+   "nombre": "Todo Consolas",
+   "afiliado": true
+  },
+  "ebay": {
+   "nombre": "eBay",
+   "afiliado": false
+  }
+ },
+ "productos": [
+  {
+   "id": "Pokémon|Blíster|caos creciente|EN",
+   "juego": "Pokémon",
+   "tipo": "Blíster",
+   "coleccion": "Caos Creciente",
+   "idioma": "EN",
+   "nombre": "Blister Caos Creciente Pokemon TCG (EN)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/279650-specific_photo1.jpg?20261001083927",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 15.95,
+     "envio": 0.0,
+     "total": 15.95,
+     "url": "https://www.awin1.com/pclick.php?p=46203893014&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Blíster|dominio delta|ES",
+   "juego": "Pokémon",
+   "tipo": "Blíster",
+   "coleccion": "Dominio Delta",
+   "idioma": "ES",
+   "nombre": "Blister Dominio Delta Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/280704-specific_photo1.jpg?20261014094452",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 29.95,
+     "envio": 0.0,
+     "total": 29.95,
+     "url": "https://www.awin1.com/pclick.php?p=46680820290&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 52.25,
+     "envio": 6.95,
+     "total": 59.2,
+     "url": "https://www.ebay.es/itm/128200341324?_skw=Pok%C3%A9mon+Dominio+Delta+Sobre&hash=item1dd955f74c:i:128200341324",
+     "stock": true,
+     "titulo": "Blister 3 Sobres Cartas Megaevolucion Dominio Delta Pokemon"
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Bundle|fuerzas temporales|ES",
+   "juego": "Pokémon",
+   "tipo": "Bundle",
+   "coleccion": "Fuerzas Temporales",
+   "idioma": "ES",
+   "nombre": "Bundle Fuerzas Temporales Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/256286-specific_photo1.jpg?20260109130037",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 39.95,
+     "envio": 0.0,
+     "total": 39.95,
+     "url": "https://www.awin1.com/pclick.php?p=43715878449&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 39.7,
+     "envio": 15.41,
+     "total": 55.11,
+     "url": "https://www.ebay.es/itm/147393382140?_skw=Pok%C3%A9mon+Fuerzas+Temporales+Bundle&hash=item22515486fc:g:8ZoAAeSw7ldrBd8R",
+     "stock": true,
+     "titulo": "Pokemon TCG ESPAÑOL Escarlata y Violeta Fuerzas Temporales Booster Bundle"
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Colección|cyclizar ex|ES",
+   "juego": "Pokémon",
+   "tipo": "Colección",
+   "coleccion": "Cyclizar EX",
+   "idioma": "ES",
+   "nombre": "Coleccion Coleccion Cyclizar EX Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/270996-specific_photo1.jpg?20260721130311",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 30.61,
+     "envio": 0.0,
+     "total": 30.61,
+     "url": "https://www.ebay.es/itm/880143143915?_skw=Pok%C3%A9mon+Cyclizar+EX+Colecci%C3%B3n&hash=itemccec9e93eb:g:UEMAAeSwvPRrAtTd",
+     "stock": true,
+     "titulo": "Pokémon: Colección Cyclizar ex"
+    },
+    {
+     "tienda": "todoconsolas",
+     "precio": 32.95,
+     "envio": 0.0,
+     "total": 32.95,
+     "url": "https://www.awin1.com/pclick.php?p=45182736444&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Colección|houndstone ex|ES",
+   "juego": "Pokémon",
+   "tipo": "Colección",
+   "coleccion": "Houndstone EX",
+   "idioma": "ES",
+   "nombre": "Coleccion Houndstone EX Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/275616-specific_photo1.jpg?20260817164525",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 29.99,
+     "envio": 5.99,
+     "total": 35.98,
+     "url": "https://www.ebay.es/itm/267496590829?_skw=Pok%C3%A9mon+Houndstone+EX+Colecci%C3%B3n&hash=item3e480a0ded:g:USAAAeSw5aJpLO4A",
+     "stock": true,
+     "titulo": "Colección Houndstone ex | JCC Pokémon TCG | Español | 290-50527"
+    },
+    {
+     "tienda": "todoconsolas",
+     "precio": 37.95,
+     "envio": 0.0,
+     "total": 37.95,
+     "url": "https://www.awin1.com/pclick.php?p=45802842128&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Colección|mega greninja ex|EN",
+   "juego": "Pokémon",
+   "tipo": "Colección",
+   "coleccion": "Mega Greninja EX",
+   "idioma": "EN",
+   "nombre": "Coleccion Premium Mega Greninja EX Pokemon TCG (EN)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/274480-specific_photo1.jpg?20260803123116",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 79.95,
+     "envio": 0.0,
+     "total": 79.95,
+     "url": "https://www.awin1.com/pclick.php?p=45456032951&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 64.84,
+     "envio": 19.99,
+     "total": 84.83,
+     "url": "https://www.ebay.es/itm/407327831469?_skw=Pok%C3%A9mon+Mega+Greninja+EX+Colecci%C3%B3n&hash=item5ed6a175ad:g:0TgAAeSwDZlrAlmj",
+     "stock": true,
+     "titulo": "Colección Premium Lenticular Mega Greninja ex POKEMON TCG"
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Colección|mega venusaur ex|LAT",
+   "juego": "Pokémon",
+   "tipo": "Colección",
+   "coleccion": "Mega Venusaur EX",
+   "idioma": "LAT",
+   "nombre": "Coleccion Premium Mega Venusaur EX Pokemon TCG (LAT)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/262406-specific_photo1.jpg?20260316133119",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 49.95,
+     "envio": 0.0,
+     "total": 49.95,
+     "url": "https://www.awin1.com/pclick.php?p=44244511285&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 49.49,
+     "envio": 20.0,
+     "total": 69.49,
+     "url": "https://www.ebay.es/itm/236510062594?_skw=Pok%C3%A9mon+Mega+Venusaur+EX+Colecci%C3%B3n&hash=item3711192802:g:WWgAAeSwlfxpMqeC",
+     "stock": true,
+     "titulo": "Pokémon - Colección Mega Venusaur EX"
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Colección|mega zygarde ex|EN",
+   "juego": "Pokémon",
+   "tipo": "Colección",
+   "coleccion": "Mega Zygarde EX",
+   "idioma": "EN",
+   "nombre": "Coleccion Premium Mega Zygarde EX Pokemon TCG (EN)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/274479-specific_photo1.jpg?20260803122747",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 49.49,
+     "envio": 20.0,
+     "total": 69.49,
+     "url": "https://www.ebay.es/itm/236804666236?_skw=Pok%C3%A9mon+Mega+Zygarde+EX+Colecci%C3%B3n&hash=item3722a8737c:g:ONQAAeSwBi5p-h1d",
+     "stock": true,
+     "titulo": "Pokémon Colección Premium Mega Zygarde-EX, Edición Coleccionistas 2025"
+    },
+    {
+     "tienda": "todoconsolas",
+     "precio": 79.95,
+     "envio": 0.0,
+     "total": 79.95,
+     "url": "https://www.awin1.com/pclick.php?p=45445633855&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Colección|torneo|ES",
+   "juego": "Pokémon",
+   "tipo": "Colección",
+   "coleccion": "Torneo",
+   "idioma": "ES",
+   "nombre": "Coleccion Torneo Premium Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/245054-specific_photo1.jpg?20250909122958",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 54.95,
+     "envio": 0.0,
+     "total": 54.95,
+     "url": "https://www.awin1.com/pclick.php?p=42380434402&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 64.99,
+     "envio": 1.99,
+     "total": 66.98,
+     "url": "https://www.ebay.es/itm/267852181302?_skw=Pok%C3%A9mon+Torneo+Colecci%C3%B3n&hash=item3e5d3bef36:g:VAYAAeSwo~Jppghv",
+     "stock": true,
+     "titulo": "Colección torneo prémium Lylia | JCC Pokémon TCG | Español | 100-10407"
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Colección|zacian ex paul|ES",
+   "juego": "Pokémon",
+   "tipo": "Colección",
+   "coleccion": "Zacian EX Paul",
+   "idioma": "ES",
+   "nombre": "Coleccion Zacian EX de Paul Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/275617-specific_photo1.jpg?20260817164712",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 37.95,
+     "envio": 0.0,
+     "total": 37.95,
+     "url": "https://www.awin1.com/pclick.php?p=45802841997&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 32.99,
+     "envio": 5.99,
+     "total": 38.98,
+     "url": "https://www.ebay.es/itm/267511702119?_skw=Pok%C3%A9mon+Zacian+EX+Paul+Colecci%C3%B3n&hash=item3e48f0a267:g:~5MAAeSwR6BpPqya",
+     "stock": true,
+     "titulo": "Colección Zacian ex de Paul | JCC Pokémon TCG | Español 100-10162 : C : ES : 45"
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Elite Trainer Box|dominio delta|ES",
+   "juego": "Pokémon",
+   "tipo": "Elite Trainer Box",
+   "coleccion": "Dominio Delta",
+   "idioma": "ES",
+   "nombre": "ETB Dominio Delta Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/280703-specific_photo1.jpg?20261014094306",
+   "sobres": 9,
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 70.0,
+     "envio": 15.0,
+     "total": 85.0,
+     "url": "https://www.ebay.es/itm/860148025528?_skw=Pok%C3%A9mon+Dominio+Delta+elite+trainer+box&hash=itemc844d148b8:g:lCkAAeSwQrtq-qgk",
+     "stock": true,
+     "titulo": "Pokémon ETB Dominio Delta Español Sellada | Elite Trainer Box | Megaevolución"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 83.0,
+     "envio": 5.5,
+     "total": 88.5,
+     "url": "https://www.ebay.es/itm/287752664572?_skw=Pok%C3%A9mon+Dominio+Delta+elite+trainer+box&hash=item42ff6535fc:g:WfUAAeSwgNBrBFAd",
+     "stock": true,
+     "titulo": "Pokémon ETB Dominio Delta Español Sellada | Elite Trainer Box | Megaevolución"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 80.0,
+     "envio": 14.99,
+     "total": 94.99,
+     "url": "https://www.ebay.es/itm/377635503367?_skw=Pok%C3%A9mon+Dominio+Delta+elite+trainer+box&hash=item57ecd47d07:g:MYcAAeSws~hq81kd",
+     "stock": true,
+     "titulo": "Pokémon ETB Dominio Delta Español Sellada | Elite Trainer Box | Megaevolución"
+    },
+    {
+     "tienda": "todoconsolas",
+     "precio": 59.95,
+     "envio": 0.0,
+     "total": 59.95,
+     "url": "https://www.awin1.com/pclick.php?p=46680820381&a=3149016&m=106903",
+     "stock": false,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Lata|leyendas azules|ES",
+   "juego": "Pokémon",
+   "tipo": "Lata",
+   "coleccion": "Leyendas Azules",
+   "idioma": "ES",
+   "nombre": "Lata Leyendas Azules Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/270995-specific_photo1.jpg?20260622140513",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 32.95,
+     "envio": 0.0,
+     "total": 32.95,
+     "url": "https://www.awin1.com/pclick.php?p=45182736443&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 41.99,
+     "envio": 5.99,
+     "total": 47.98,
+     "url": "https://www.ebay.es/itm/267492380508?_skw=Pok%C3%A9mon+2025+Lata&hash=item3e47c9cf5c:g:E80AAeSwHWhpJ7Ss",
+     "stock": true,
+     "titulo": "Lata Leyendas Azules | Dialga ex o Kyogre ex | JCC Pokémon | Español | 100-10144"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 41.99,
+     "envio": 5.99,
+     "total": 47.98,
+     "url": "https://www.ebay.es/itm/267492380508?_skw=Pok%C3%A9mon+Leyendas+Azules+Lata&hash=item3e47c9cf5c:g:E80AAeSwHWhpJ7Ss",
+     "stock": true,
+     "titulo": "Lata Leyendas Azules | Dialga ex o Kyogre ex | JCC Pokémon | Español | 100-10144"
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Baraja|celebracion 30 aniversario|ES",
+   "juego": "Pokémon",
+   "tipo": "Baraja",
+   "coleccion": "Celebracion 30 Aniversario",
+   "idioma": "ES",
+   "nombre": "Baraja de Combate Celebracion 30 Aniversario Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/274025-specific_photo1.jpg?20260730105322",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 34.95,
+     "envio": 0.0,
+     "total": 34.95,
+     "url": "https://www.awin1.com/pclick.php?p=45406292159&a=3149016&m=106903",
+     "stock": false,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Baraja|mega lucario ex|EN",
+   "juego": "Pokémon",
+   "tipo": "Baraja",
+   "coleccion": "Mega Lucario EX",
+   "idioma": "EN",
+   "nombre": "Baraja de Combate Mega Lucario EX Pokemon TCG (EN)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/279651-specific_photo1.jpg?20261001083709",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 36.95,
+     "envio": 0.0,
+     "total": 36.95,
+     "url": "https://www.awin1.com/pclick.php?p=46203893037&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Baraja|mega lucario ex|ES",
+   "juego": "Pokémon",
+   "tipo": "Baraja",
+   "coleccion": "Mega Lucario EX",
+   "idioma": "ES",
+   "nombre": "Baraja de Combate Mega Lucario EX Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/279649-specific_photo1.jpg?20261001083339",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 36.95,
+     "envio": 0.0,
+     "total": 36.95,
+     "url": "https://www.awin1.com/pclick.php?p=46203889739&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Baraja|tapu koko ex o ferroverdor ex|ES",
+   "juego": "Pokémon",
+   "tipo": "Baraja",
+   "coleccion": "Tapu Koko EX o Ferroverdor EX",
+   "idioma": "ES",
+   "nombre": "Baraja de Combate Tapu Koko EX o Ferroverdor EX Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/266530-specific_photo1.jpg?20260430125642",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 14.95,
+     "envio": 0.0,
+     "total": 14.95,
+     "url": "https://www.awin1.com/pclick.php?p=44650493012&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Blíster|brecha paradojica|ES",
+   "juego": "Pokémon",
+   "tipo": "Blíster",
+   "coleccion": "Brecha Paradojica",
+   "idioma": "ES",
+   "nombre": "Blister Brecha Paradojica Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/252175-specific_photo1.jpg?20251118161533",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 19.95,
+     "envio": 0.0,
+     "total": 19.95,
+     "url": "https://www.awin1.com/pclick.php?p=43234163026&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Blíster|corona astral|ES",
+   "juego": "Pokémon",
+   "tipo": "Blíster",
+   "coleccion": "Corona Astral",
+   "idioma": "ES",
+   "nombre": "Blister Corona Astral Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/252176-specific_photo1.jpg?20251118161925",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 22.95,
+     "envio": 0.0,
+     "total": 22.95,
+     "url": "https://www.awin1.com/pclick.php?p=43234163013&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Blíster|escarlata y purpura|ES",
+   "juego": "Pokémon",
+   "tipo": "Blíster",
+   "coleccion": "Escarlata y Purpura",
+   "idioma": "ES",
+   "nombre": "Blister Escarlata y Purpura Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/283360-specific_photo1.jpg?20261110130819",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 7.95,
+     "envio": 0.0,
+     "total": 7.95,
+     "url": "https://www.awin1.com/pclick.php?p=46696020099&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Blíster|fabula sombria|ES",
+   "juego": "Pokémon",
+   "tipo": "Blíster",
+   "coleccion": "Fabula Sombria",
+   "idioma": "ES",
+   "nombre": "Blister Fabula Sombria Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/252171-specific_photo1.jpg?20251118155856",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 19.95,
+     "envio": 0.0,
+     "total": 19.95,
+     "url": "https://www.awin1.com/pclick.php?p=43234163116&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Blíster|fuerzas temporales|ES",
+   "juego": "Pokémon",
+   "tipo": "Blíster",
+   "coleccion": "Fuerzas Temporales",
+   "idioma": "ES",
+   "nombre": "Blister Fuerzas Temporales Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/252178-specific_photo1.jpg?20251118162405",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 19.95,
+     "envio": 0.0,
+     "total": 19.95,
+     "url": "https://www.awin1.com/pclick.php?p=43234162878&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Blíster|heroes ascendentes|LAT",
+   "juego": "Pokémon",
+   "tipo": "Blíster",
+   "coleccion": "Heroes Ascendentes",
+   "idioma": "LAT",
+   "nombre": "Blister Heroes Ascendentes Pokemon TCG (LAT)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/261071-specific_photo1.jpg?20260721135512",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 27.95,
+     "envio": 0.0,
+     "total": 27.95,
+     "url": "https://www.awin1.com/pclick.php?p=45182736323&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Blíster|mascarada crepuscular|ES",
+   "juego": "Pokémon",
+   "tipo": "Blíster",
+   "coleccion": "Mascarada Crepuscular",
+   "idioma": "ES",
+   "nombre": "Blister Mascarada Crepuscular Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/252172-specific_photo1.jpg?20251118160319",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 19.95,
+     "envio": 0.0,
+     "total": 19.95,
+     "url": "https://www.awin1.com/pclick.php?p=43234163093&a=3149016&m=106903",
+     "stock": false,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Blíster|oscuridad absoluta|EN",
+   "juego": "Pokémon",
+   "tipo": "Blíster",
+   "coleccion": "Oscuridad Absoluta",
+   "idioma": "EN",
+   "nombre": "Blister Oscuridad Absoluta Pokemon TCG (EN)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/279652-specific_photo1.jpg?20261001084539",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 29.95,
+     "envio": 0.0,
+     "total": 29.95,
+     "url": "https://www.awin1.com/pclick.php?p=46203891551&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Blíster|oscuridad absoluta|ES",
+   "juego": "Pokémon",
+   "tipo": "Blíster",
+   "coleccion": "Oscuridad Absoluta",
+   "idioma": "ES",
+   "nombre": "Blister Oscuridad Absoluta Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/264993-specific_photo1.jpg?20260717125744",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 19.95,
+     "envio": 0.0,
+     "total": 19.95,
+     "url": "https://www.awin1.com/pclick.php?p=45313163770&a=3149016&m=106903",
+     "stock": false,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Bundle|brecha paradojica|ES",
+   "juego": "Pokémon",
+   "tipo": "Bundle",
+   "coleccion": "Brecha Paradojica",
+   "idioma": "ES",
+   "nombre": "Bundle Brecha Paradojica Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/279645-specific_photo1.jpg?20260930134706",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 37.95,
+     "envio": 0.0,
+     "total": 37.95,
+     "url": "https://www.awin1.com/pclick.php?p=46203888684&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Bundle|caos creciente build and battle|EN",
+   "juego": "Pokémon",
+   "tipo": "Bundle",
+   "coleccion": "Caos Creciente Build and Battle",
+   "idioma": "EN",
+   "nombre": "Bundle Caos Creciente Build and Battle Pokemon TCG (EN)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/278853-specific_photo1.jpg?20260922134334",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 52.95,
+     "envio": 0.0,
+     "total": 52.95,
+     "url": "https://www.awin1.com/pclick.php?p=46085101393&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Bundle|celebracion 30 aniversario|ES",
+   "juego": "Pokémon",
+   "tipo": "Bundle",
+   "coleccion": "Celebracion 30 Aniversario",
+   "idioma": "ES",
+   "nombre": "Bundle Celebracion 30 Aniversario Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/274023-specific_photo1.jpg?20260730104701",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 34.95,
+     "envio": 0.0,
+     "total": 34.95,
+     "url": "https://www.awin1.com/pclick.php?p=45406293228&a=3149016&m=106903",
+     "stock": false,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Bundle|fabula sombria|ES",
+   "juego": "Pokémon",
+   "tipo": "Bundle",
+   "coleccion": "Fabula Sombria",
+   "idioma": "ES",
+   "nombre": "Bundle Fabula Sombria Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/256280-specific_photo1.jpg?20260109122915",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 39.95,
+     "envio": 0.0,
+     "total": 39.95,
+     "url": "https://www.awin1.com/pclick.php?p=43715878434&a=3149016&m=106903",
+     "stock": false,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Bundle|heroes ascendentes|LAT",
+   "juego": "Pokémon",
+   "tipo": "Bundle",
+   "coleccion": "Heroes Ascendentes",
+   "idioma": "LAT",
+   "nombre": "Bundle Heroes Ascendentes Pokemon TCG (LAT)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/266531-specific_photo1.jpg?20260430125910",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 69.95,
+     "envio": 0.0,
+     "total": 69.95,
+     "url": "https://www.awin1.com/pclick.php?p=44650492975&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Bundle|mascarada crepuscular|ES",
+   "juego": "Pokémon",
+   "tipo": "Bundle",
+   "coleccion": "Mascarada Crepuscular",
+   "idioma": "ES",
+   "nombre": "Bundle Mascarada Crepuscular Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/279644-specific_photo1.jpg?20260930134351",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 44.95,
+     "envio": 0.0,
+     "total": 44.95,
+     "url": "https://www.awin1.com/pclick.php?p=46203893017&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Bundle|rivales predestinados|LAT",
+   "juego": "Pokémon",
+   "tipo": "Bundle",
+   "coleccion": "Rivales Predestinados",
+   "idioma": "LAT",
+   "nombre": "Bundle Rivales Predestinados Pokemon TCG (LAT)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/283229-specific_photo1.jpg?20261109125014",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 29.95,
+     "envio": 0.0,
+     "total": 29.95,
+     "url": "https://www.awin1.com/pclick.php?p=46680821138&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Colección|celebracion 30 aniversario poster|ES",
+   "juego": "Pokémon",
+   "tipo": "Colección",
+   "coleccion": "Celebracion 30 Aniversario Poster",
+   "idioma": "ES",
+   "nombre": "Coleccion Celebracion 30 Aniversario con Poster Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/274019-specific_photo1.jpg?20260730103516",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 29.95,
+     "envio": 0.0,
+     "total": 29.95,
+     "url": "https://www.awin1.com/pclick.php?p=45406293252&a=3149016&m=106903",
+     "stock": false,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Colección|coleccionista 2024 back to school|ES",
+   "juego": "Pokémon",
+   "tipo": "Colección",
+   "coleccion": "Coleccionista 2024 Back to School",
+   "idioma": "ES",
+   "nombre": "Coleccion Coleccionista 2024 Back to School Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/273205-specific_photo1.jpg?20260717094636",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 34.95,
+     "envio": 0.0,
+     "total": 34.95,
+     "url": "https://www.awin1.com/pclick.php?p=45321766302&a=3149016&m=106903",
+     "stock": false,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Colección|electrode hisui v|ES",
+   "juego": "Pokémon",
+   "tipo": "Colección",
+   "coleccion": "Electrode Hisui V",
+   "idioma": "ES",
+   "nombre": "Coleccion Electrode de Hisui V Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/275614-specific_photo1.jpg?20260817163823",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 39.95,
+     "envio": 0.0,
+     "total": 39.95,
+     "url": "https://www.awin1.com/pclick.php?p=45802842116&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Colección|grafaiai ex|ES",
+   "juego": "Pokémon",
+   "tipo": "Colección",
+   "coleccion": "Grafaiai EX",
+   "idioma": "ES",
+   "nombre": "Coleccion Grafaiai EX Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/231212-specific_photo1.jpg?20260727161615",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 37.95,
+     "envio": 0.0,
+     "total": 37.95,
+     "url": "https://www.awin1.com/pclick.php?p=45795120050&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Colección|heroes ascendentes mega feraligatr ex mega emboar ex mega meganium ex|LAT",
+   "juego": "Pokémon",
+   "tipo": "Colección",
+   "coleccion": "Heroes Ascendentes Mega Feraligatr EX Mega Emboar EX Mega Meganium EX",
+   "idioma": "LAT",
+   "nombre": "Coleccion Heroes Ascendentes Mega Feraligatr EX Mega Emboar EX Mega Meganium EX Pokemon TCG (LAT)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/279647-specific_photo1.jpg?20260930135754",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 49.95,
+     "envio": 0.0,
+     "total": 49.95,
+     "url": "https://www.awin1.com/pclick.php?p=46203889277&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Colección|palafin ex|ES",
+   "juego": "Pokémon",
+   "tipo": "Colección",
+   "coleccion": "Palafin EX",
+   "idioma": "ES",
+   "nombre": "Coleccion Palafin EX Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/275615-specific_photo1.jpg?20260817164803",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 37.95,
+     "envio": 0.0,
+     "total": 37.95,
+     "url": "https://www.awin1.com/pclick.php?p=45802842101&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Colección|celebracion 30 aniversario|ES",
+   "juego": "Pokémon",
+   "tipo": "Colección",
+   "coleccion": "Celebracion 30 Aniversario",
+   "idioma": "ES",
+   "nombre": "Coleccion Premium Celebracion 30 Aniversario Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/274026-specific_photo1.jpg?20260730105506",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 57.95,
+     "envio": 0.0,
+     "total": 57.95,
+     "url": "https://www.awin1.com/pclick.php?p=45406293230&a=3149016&m=106903",
+     "stock": false,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Colección|heroes ascendentes|LAT",
+   "juego": "Pokémon",
+   "tipo": "Colección",
+   "coleccion": "Heroes Ascendentes",
+   "idioma": "LAT",
+   "nombre": "Coleccion Premium Heroes Ascendentes Pokemon TCG (LAT)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/265221-specific_photo1.jpg?20260721123033",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 84.95,
+     "envio": 0.0,
+     "total": 84.95,
+     "url": "https://www.awin1.com/pclick.php?p=44499520570&a=3149016&m=106903",
+     "stock": false,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Colección|mega zygarde ex|LAT",
+   "juego": "Pokémon",
+   "tipo": "Colección",
+   "coleccion": "Mega Zygarde EX",
+   "idioma": "LAT",
+   "nombre": "Coleccion Premium Mega Zygarde EX Pokemon TCG (LAT)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/279648-specific_photo1.jpg?20260930140422",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 69.95,
+     "envio": 0.0,
+     "total": 69.95,
+     "url": "https://www.awin1.com/pclick.php?p=46203891549&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Colección|ursaluna luna carmesi ex|ES",
+   "juego": "Pokémon",
+   "tipo": "Colección",
+   "coleccion": "Ursaluna Luna Carmesi EX",
+   "idioma": "ES",
+   "nombre": "Coleccion Ursaluna Luna Carmesi EX Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/275618-specific_photo1.jpg?20260817165209",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 37.95,
+     "envio": 0.0,
+     "total": 37.95,
+     "url": "https://www.awin1.com/pclick.php?p=45802842119&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Elite Trainer Box|celebracion 30 aniversario|ES",
+   "juego": "Pokémon",
+   "tipo": "Elite Trainer Box",
+   "coleccion": "Celebracion 30 Aniversario",
+   "idioma": "ES",
+   "nombre": "ETB Celebracion 30 Aniversario Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/274020-specific_photo1.jpg?20260730103747",
+   "sobres": 9,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 59.95,
+     "envio": 0.0,
+     "total": 59.95,
+     "url": "https://www.awin1.com/pclick.php?p=46948445458&a=3149016&m=106903",
+     "stock": false,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Elite Trainer Box|corona astral|ES",
+   "juego": "Pokémon",
+   "tipo": "Elite Trainer Box",
+   "coleccion": "Corona Astral",
+   "idioma": "ES",
+   "nombre": "ETB Corona Astral Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/252168-specific_photo1.jpg?20251118154859",
+   "sobres": 9,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 67.95,
+     "envio": 0.0,
+     "total": 67.95,
+     "url": "https://www.awin1.com/pclick.php?p=43447684339&a=3149016&m=106903",
+     "stock": false,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Elite Trainer Box|equilibrio perfecto|LAT",
+   "juego": "Pokémon",
+   "tipo": "Elite Trainer Box",
+   "coleccion": "Equilibrio Perfecto",
+   "idioma": "LAT",
+   "nombre": "ETB Equilibrio Perfecto Pokemon TCG (LAT)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/283359-specific_photo1.jpg?20261110130502",
+   "sobres": 9,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 69.95,
+     "envio": 0.0,
+     "total": 69.95,
+     "url": "https://www.awin1.com/pclick.php?p=46696020006&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Elite Trainer Box|mascarada crepuscular|ES",
+   "juego": "Pokémon",
+   "tipo": "Elite Trainer Box",
+   "coleccion": "Mascarada Crepuscular",
+   "idioma": "ES",
+   "nombre": "ETB Mascarada Crepuscular Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/213465-specific_photo1.jpg?20260727162940",
+   "sobres": 9,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 64.95,
+     "envio": 0.0,
+     "total": 64.95,
+     "url": "https://www.awin1.com/pclick.php?p=43447684000&a=3149016&m=106903",
+     "stock": false,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Elite Trainer Box|tinieblas umbrias|LAT",
+   "juego": "Pokémon",
+   "tipo": "Elite Trainer Box",
+   "coleccion": "Tinieblas Umbrias",
+   "idioma": "LAT",
+   "nombre": "ETB Tinieblas Umbrias Pokemon TCG (LAT)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/283230-specific_photo1.jpg?20261109125418",
+   "sobres": 9,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 79.95,
+     "envio": 0.0,
+     "total": 79.95,
+     "url": "https://www.awin1.com/pclick.php?p=46680820712&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Elite Trainer Box|ultrapremium 1 celebracion 30 aniversario|ES",
+   "juego": "Pokémon",
+   "tipo": "Elite Trainer Box",
+   "coleccion": "Ultrapremium 1 Celebracion 30 Aniversario",
+   "idioma": "ES",
+   "nombre": "ETB Ultrapremium 1 Celebracion 30 Aniversario Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/274029-specific_photo1.jpg?20260730105949",
+   "sobres": 9,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 249.95,
+     "envio": 0.0,
+     "total": 249.95,
+     "url": "https://www.awin1.com/pclick.php?p=45406288901&a=3149016&m=106903",
+     "stock": false,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Elite Trainer Box|ultrapremium 2 celebracion 30 aniversario|ES",
+   "juego": "Pokémon",
+   "tipo": "Elite Trainer Box",
+   "coleccion": "Ultrapremium 2 Celebracion 30 Aniversario",
+   "idioma": "ES",
+   "nombre": "ETB Ultrapremium 2 Celebracion 30 Aniversario Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/274030-specific_photo1.jpg?20260730110103",
+   "sobres": 9,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 249.95,
+     "envio": 0.0,
+     "total": 249.95,
+     "url": "https://www.awin1.com/pclick.php?p=45406293107&a=3149016&m=106903",
+     "stock": false,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Lata|2025|ES",
+   "juego": "Pokémon",
+   "tipo": "Lata",
+   "coleccion": "2025",
+   "idioma": "ES",
+   "nombre": "Lata 2025 Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/239631-specific_photo1.jpg?20250715154810",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 24.95,
+     "envio": 0.0,
+     "total": 24.95,
+     "url": "https://www.awin1.com/pclick.php?p=41816579774&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Lata|brecha paradojica|ES",
+   "juego": "Pokémon",
+   "tipo": "Lata",
+   "coleccion": "Brecha Paradojica",
+   "idioma": "ES",
+   "nombre": "Lata Brecha Paradojica Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/256282-specific_photo1.jpg?20260109124531",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 34.95,
+     "envio": 0.0,
+     "total": 34.95,
+     "url": "https://www.awin1.com/pclick.php?p=43715878451&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Lata|celebracion 30 aniversario|ES",
+   "juego": "Pokémon",
+   "tipo": "Lata",
+   "coleccion": "Celebracion 30 Aniversario",
+   "idioma": "ES",
+   "nombre": "Lata Celebracion 30 Aniversario Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/274024-specific_photo1.jpg?20260730104905",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 16.95,
+     "envio": 0.0,
+     "total": 16.95,
+     "url": "https://www.awin1.com/pclick.php?p=45406293239&a=3149016&m=106903",
+     "stock": false,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Lata|destinos paradojicos|ES",
+   "juego": "Pokémon",
+   "tipo": "Lata",
+   "coleccion": "Destinos Paradojicos",
+   "idioma": "ES",
+   "nombre": "Lata Destinos Paradojicos Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/257486-specific_photo1.jpg?20260122133003",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 29.95,
+     "envio": 0.0,
+     "total": 29.95,
+     "url": "https://www.awin1.com/pclick.php?p=43794319008&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Lata|mega charizard|LAT",
+   "juego": "Pokémon",
+   "tipo": "Lata",
+   "coleccion": "Mega Charizard",
+   "idioma": "LAT",
+   "nombre": "Lata Mega Charizard Pokemon TCG (LAT)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/279646-specific_photo1.jpg?20260930135006",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 39.95,
+     "envio": 0.0,
+     "total": 39.95,
+     "url": "https://www.awin1.com/pclick.php?p=46203893019&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Lata|megaluz lunar|ES",
+   "juego": "Pokémon",
+   "tipo": "Lata",
+   "coleccion": "Megaluz Lunar",
+   "idioma": "ES",
+   "nombre": "Lata Megaluz Lunar Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/269780-specific_photo1.jpg?20260618125806",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 34.95,
+     "envio": 0.0,
+     "total": 34.95,
+     "url": "https://www.awin1.com/pclick.php?p=45802842023&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Lata|pokeball 2025|LAT",
+   "juego": "Pokémon",
+   "tipo": "Lata",
+   "coleccion": "Pokeball 2025",
+   "idioma": "LAT",
+   "nombre": "Lata Pokeball 2025 Pokemon TCG (LAT)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/283228-specific_photo1.jpg?20261109124735",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 22.95,
+     "envio": 0.0,
+     "total": 22.95,
+     "url": "https://www.awin1.com/pclick.php?p=46680820685&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Lata|pokeball best of 2021|ES",
+   "juego": "Pokémon",
+   "tipo": "Lata",
+   "coleccion": "Pokeball Best Of 2021",
+   "idioma": "ES",
+   "nombre": "Lata Pokeball Best Of 2021 Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/275619-specific_photo1.jpg?20260817165447",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 22.95,
+     "envio": 0.0,
+     "total": 22.95,
+     "url": "https://www.awin1.com/pclick.php?p=45802842122&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Lata|pokeball octubre 2024|ES",
+   "juego": "Pokémon",
+   "tipo": "Lata",
+   "coleccion": "Pokeball Octubre 2024",
+   "idioma": "ES",
+   "nombre": "Lata Pokeball Octubre 2024 Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/275613-specific_photo1.jpg?20260817163354",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 22.95,
+     "envio": 0.0,
+     "total": 22.95,
+     "url": "https://www.awin1.com/pclick.php?p=45802842127&a=3149016&m=106903",
+     "stock": false,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Lata|slashing legends|EN",
+   "juego": "Pokémon",
+   "tipo": "Lata",
+   "coleccion": "Slashing Legends",
+   "idioma": "EN",
+   "nombre": "Lata Slashing Legends Pokemon TCG (EN)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/257136-specific_photo1.jpg?20260119084239",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 27.95,
+     "envio": 0.0,
+     "total": 27.95,
+     "url": "https://www.awin1.com/pclick.php?p=43751917470&a=3149016&m=106903",
+     "stock": false,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Lata|team rocket|LAT",
+   "juego": "Pokémon",
+   "tipo": "Lata",
+   "coleccion": "Team Rocket",
+   "idioma": "LAT",
+   "nombre": "Lata Team Rocket Pokemon TCG (LAT)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/257137-specific_photo1.jpg?20260119084410",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 29.95,
+     "envio": 0.0,
+     "total": 29.95,
+     "url": "https://www.awin1.com/pclick.php?p=46680819537&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Lata|esplendor paldea|ES",
+   "juego": "Pokémon",
+   "tipo": "Lata",
+   "coleccion": "Esplendor Paldea",
+   "idioma": "ES",
+   "nombre": "Minilata Esplendor de Paldea Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/256283-specific_photo1.jpg?20260109125018",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 17.95,
+     "envio": 0.0,
+     "total": 17.95,
+     "url": "https://www.awin1.com/pclick.php?p=43715878895&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Sobre|brecha paradojica|ES",
+   "juego": "Pokémon",
+   "tipo": "Sobre",
+   "coleccion": "Brecha Paradojica",
+   "idioma": "ES",
+   "nombre": "Sobre Brecha Paradojica Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/252173-specific_photo1.jpg?20260210101221",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 6.95,
+     "envio": 0.0,
+     "total": 6.95,
+     "url": "https://www.awin1.com/pclick.php?p=43234163016&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Sobre|llamas obsidianas|ES",
+   "juego": "Pokémon",
+   "tipo": "Sobre",
+   "coleccion": "Llamas Obsidianas",
+   "idioma": "ES",
+   "nombre": "Sobre Carton Llamas Obsidianas Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/252174-specific_photo1.jpg?20261110124857",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 6.95,
+     "envio": 0.0,
+     "total": 6.95,
+     "url": "https://www.awin1.com/pclick.php?p=46696019756&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "todoconsolas",
+     "precio": 7.95,
+     "envio": 0.0,
+     "total": 7.95,
+     "url": "https://www.awin1.com/pclick.php?p=43655048740&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Sobre|corona astral|ES",
+   "juego": "Pokémon",
+   "tipo": "Sobre",
+   "coleccion": "Corona Astral",
+   "idioma": "ES",
+   "nombre": "Sobre Corona Astral Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/252170-specific_photo1.jpg?20251118155655",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 5.95,
+     "envio": 0.0,
+     "total": 5.95,
+     "url": "https://www.awin1.com/pclick.php?p=44125546858&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "todoconsolas",
+     "precio": 5.95,
+     "envio": 0.0,
+     "total": 5.95,
+     "url": "https://www.awin1.com/pclick.php?p=43977612769&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Sobre|dominio delta|ES",
+   "juego": "Pokémon",
+   "tipo": "Sobre",
+   "coleccion": "Dominio Delta",
+   "idioma": "ES",
+   "nombre": "Sobre Dominio Delta Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/280705-specific_photo1.jpg?20261014094555",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 5.95,
+     "envio": 0.0,
+     "total": 5.95,
+     "url": "https://www.awin1.com/pclick.php?p=46680821058&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Sobre|escarlata y purpura|ES",
+   "juego": "Pokémon",
+   "tipo": "Sobre",
+   "coleccion": "Escarlata y Purpura",
+   "idioma": "ES",
+   "nombre": "Sobre Escarlata y Purpura Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/262401-specific_photo1.jpg?20260316131629",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 6.95,
+     "envio": 0.0,
+     "total": 6.95,
+     "url": "https://www.awin1.com/pclick.php?p=44255473228&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Sobre|evoluciones en paldea|ES",
+   "juego": "Pokémon",
+   "tipo": "Sobre",
+   "coleccion": "Evoluciones en Paldea",
+   "idioma": "ES",
+   "nombre": "Sobre Evoluciones en Paldea Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/254196-specific_photo1.jpg?20251212130609",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 6.95,
+     "envio": 0.0,
+     "total": 6.95,
+     "url": "https://www.awin1.com/pclick.php?p=43447684294&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Sobre|fuerzas temporales|ES",
+   "juego": "Pokémon",
+   "tipo": "Sobre",
+   "coleccion": "Fuerzas Temporales",
+   "idioma": "ES",
+   "nombre": "Sobre Fuerzas Temporales Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/252179-specific_photo1.jpg?20260210095902",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 5.95,
+     "envio": 0.0,
+     "total": 5.95,
+     "url": "https://www.awin1.com/pclick.php?p=43943637442&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Sobre|juntos aventuras|EN",
+   "juego": "Pokémon",
+   "tipo": "Sobre",
+   "coleccion": "Juntos Aventuras",
+   "idioma": "EN",
+   "nombre": "Sobre Juntos de Aventuras Pokemon TCG (EN)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/262402-specific_photo1.jpg?20260316131939",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 9.95,
+     "envio": 0.0,
+     "total": 9.95,
+     "url": "https://www.awin1.com/pclick.php?p=44244511225&a=3149016&m=106903",
+     "stock": false,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Sobre|juntos aventuras|ES",
+   "juego": "Pokémon",
+   "tipo": "Sobre",
+   "coleccion": "Juntos Aventuras",
+   "idioma": "ES",
+   "nombre": "Sobre Juntos de Aventuras Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/265001-specific_photo1.jpg?20260414105324",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 5.95,
+     "envio": 0.0,
+     "total": 5.95,
+     "url": "https://www.awin1.com/pclick.php?p=44925665699&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Sobre|mascarada crepuscular|ES",
+   "juego": "Pokémon",
+   "tipo": "Sobre",
+   "coleccion": "Mascarada Crepuscular",
+   "idioma": "ES",
+   "nombre": "Sobre Mascarada Crepuscular Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/252180-specific_photo1.jpg?20260210100231",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 5.95,
+     "envio": 0.0,
+     "total": 5.95,
+     "url": "https://www.awin1.com/pclick.php?p=43943637243&a=3149016&m=106903",
+     "stock": false,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Sobre|oscuridad absoluta|EN",
+   "juego": "Pokémon",
+   "tipo": "Sobre",
+   "coleccion": "Oscuridad Absoluta",
+   "idioma": "EN",
+   "nombre": "Sobre Oscuridad Absoluta Pokemon TCG (EN)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/280352-specific_photo1.jpg?20261009101616",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 9.95,
+     "envio": 0.0,
+     "total": 9.95,
+     "url": "https://www.awin1.com/pclick.php?p=46276899597&a=3149016&m=106903",
+     "stock": false,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Sobre|oscuridad absoluta|LAT",
+   "juego": "Pokémon",
+   "tipo": "Sobre",
+   "coleccion": "Oscuridad Absoluta",
+   "idioma": "LAT",
+   "nombre": "Sobre Oscuridad Absoluta Pokemon TCG (LAT)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/283362-specific_photo1.jpg?20261110132519",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 6.95,
+     "envio": 0.0,
+     "total": 6.95,
+     "url": "https://www.awin1.com/pclick.php?p=46696020096&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Dragon Ball|Baraja|inicio fs-06|EN",
+   "juego": "Dragon Ball",
+   "tipo": "Baraja",
+   "coleccion": "Inicio FS-06",
+   "idioma": "EN",
+   "nombre": "Baraja de Inicio Dragon Ball Fusion World FS-06 Dragon Ball TCG (EN)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/263386-specific_photo1.jpg?20260326124700",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 14.95,
+     "envio": 0.0,
+     "total": 14.95,
+     "url": "https://www.awin1.com/pclick.php?p=44338027328&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Dragon Ball|Baraja|inicio fs-07|EN",
+   "juego": "Dragon Ball",
+   "tipo": "Baraja",
+   "coleccion": "Inicio FS-07",
+   "idioma": "EN",
+   "nombre": "Baraja de Inicio Dragon Ball Fusion World FS-07 Dragon Ball TCG (EN)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/263385-specific_photo1.jpg?20260326124217",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 14.95,
+     "envio": 0.0,
+     "total": 14.95,
+     "url": "https://www.awin1.com/pclick.php?p=44338027247&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Yu-Gi-Oh!|Colección|legendary collection|EN",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Colección",
+   "coleccion": "Legendary Collection",
+   "idioma": "EN",
+   "nombre": "Coleccion Legendary Collection Yu-Gi-Oh TCG (EN)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/259117-specific_photo1.jpg?20260209162642",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 34.95,
+     "envio": 0.0,
+     "total": 34.95,
+     "url": "https://www.awin1.com/pclick.php?p=43951133904&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Magic|Baraja|fallout|EN",
+   "juego": "Magic",
+   "tipo": "Baraja",
+   "coleccion": "Fallout",
+   "idioma": "EN",
+   "nombre": "Mazo de Commander Fallout Magic the Gathering TCG (EN)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/282279-specific_photo1.jpg?20261030141143",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 59.95,
+     "envio": 0.0,
+     "total": 59.95,
+     "url": "https://www.awin1.com/pclick.php?p=46680820571&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Lorcana|Sobre|archazias island|EN",
+   "juego": "Lorcana",
+   "tipo": "Sobre",
+   "coleccion": "Archazias Island",
+   "idioma": "EN",
+   "nombre": "Sobre Archazias Island Disney Lorcana TCG (EN)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/275724-specific_photo1.jpg?20260818175037",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 5.95,
+     "envio": 0.0,
+     "total": 5.95,
+     "url": "https://www.awin1.com/pclick.php?p=45698419217&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Lorcana|Sobre|azurite sea|EN",
+   "juego": "Lorcana",
+   "tipo": "Sobre",
+   "coleccion": "Azurite Sea",
+   "idioma": "EN",
+   "nombre": "Sobre Azurite Sea Disney Lorcana TCG (EN)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/275722-specific_photo1.jpg?20260818180425",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 5.95,
+     "envio": 0.0,
+     "total": 5.95,
+     "url": "https://www.awin1.com/pclick.php?p=45698419291&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Magic|Sobre|lorwyn eclipsado|EN",
+   "juego": "Magic",
+   "tipo": "Sobre",
+   "coleccion": "Lorwyn Eclipsado",
+   "idioma": "EN",
+   "nombre": "Sobre Cartas Lorwyn Eclipsado Magic the Gathering TCG (EN)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/282278-specific_photo1.jpg?20261030134005",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 5.95,
+     "envio": 0.0,
+     "total": 5.95,
+     "url": "https://www.awin1.com/pclick.php?p=46680820922&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Dragon Ball|Sobre|saiyans pride fb08|EN",
+   "juego": "Dragon Ball",
+   "tipo": "Sobre",
+   "coleccion": "Saiyans Pride FB08",
+   "idioma": "EN",
+   "nombre": "Sobre Dragon Ball Super Fusion World Saiyans Pride FB08 Dragon Ball TCG (EN)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/256287-specific_photo1.jpg?20260109130408",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 5.95,
+     "envio": 0.0,
+     "total": 5.95,
+     "url": "https://www.awin1.com/pclick.php?p=43715877986&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Digimon|Sobre|hackers slumber|EN",
+   "juego": "Digimon",
+   "tipo": "Sobre",
+   "coleccion": "Hackers Slumber",
+   "idioma": "EN",
+   "nombre": "Sobre Hackers Slumber Digimon TCG (EN)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/259119-specific_photo1.jpg?20260209163347",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 5.95,
+     "envio": 0.0,
+     "total": 5.95,
+     "url": "https://www.awin1.com/pclick.php?p=43951133813&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  }
+ ]
+}
