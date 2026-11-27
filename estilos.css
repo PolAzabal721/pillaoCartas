@@ -191,3 +191,10 @@ main { min-width: 0; }
 .seg--3 { grid-template-columns: repeat(4, 1fr); }
 .seg--3 button { padding: 0 4px; }
 .sub-tipo { margin-top: 0; }
+
+/* Buscador centrado en escritorio */
+@media (min-width: 861px) {
+  .cab__in { display: grid; grid-template-columns: 1fr minmax(0, 680px) 1fr; }
+  .busca { grid-column: 2; max-width: none; margin: 0; }
+  .tema { grid-column: 3; justify-self: end; }
+}
