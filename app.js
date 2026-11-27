@@ -53,21 +53,7 @@
 
   function ofertasHtml(p) {
     var ofs = p.ofertas.slice().sort(function (a, b) { return (b.stock - a.stock) || a.total - b.total; });
-    return '<ol class="ofertas">' + ofs.map(function (o, k) {
-      var top = k === 0 && o.stock;
-      return '<li class="of' + (top ? " of--top" : "") + (o.stock ? "" : " of--agot") + '">' +
-        '<div class="of__t"><b translate="no">' + esc(tiendaN(o.tienda)) + "</b>" + (top ? '<span class="etq">Más barato</span>' : "") +
-        (o.tienda === "ebay" ? '<span class="etq etq--gris">Particular o tienda</span>' : "") +
-        "<small>" + (o.stock ? "En stock" : "Agotado") + " · " + (o.envio ? eur(o.precio) + " + " + eur(o.envio) + " de envío" : "Envío incluido") + "</small>" +
-        (o.titulo ? '<small class="of__titulo">' + esc(o.titulo) + "</small>" : "") + "</div>" +
-        '<strong class="of__p">' + eur(o.total) + "</strong>" +
-        '<a class="boton' + (top ? "" : " boton--sec") + '" href="' + esc(o.url) + '" target="_blank" rel="nofollow sponsored noopener">Ir a la tienda<span class="sr"> ' + esc(tiendaN(o.tienda)) + "</span></a></li>";
-    }).join("") + "</ol>";
-  }
-
-  function ofertasHtml(p) {
-    var ofs = p.ofertas.slice().sort(function (a, b) { return (b.stock - a.stock) || a.total - b.total; });
-    return '<ol class="ofertas">' + ofs.map(function (o, k) {
+    return (window.pillaoCampana ? window.pillaoCampana(D.productos.indexOf(p), p) : "") + '<ol class="ofertas">' + ofs.map(function (o, k) {
       var top = k === 0 && o.stock, ps = porSobre(p, o);
       return '<li class="of' + (top ? " of--top" : "") + (o.stock ? "" : " of--agot") + '">' +
         '<div class="of__t"><b translate="no">' + esc(tiendaN(o.tienda)) + "</b>" + (top ? '<span class="etq">Más barato</span>' : "") +
@@ -149,9 +135,10 @@
   });
   document.querySelector(".tema").addEventListener("click", function () {
     var r = document.documentElement, osc = r.dataset.theme ? r.dataset.theme === "dark" : matchMedia("(prefers-color-scheme:dark)").matches;
-    r.dataset.theme = osc ? "light" : "dark"; try { localStorage.setItem("tema", r.dataset.theme); } catch (e) {}
+    r.dataset.theme = osc ? "light" : "dark"; try { if (window.pillaoPrefs && window.pillaoPrefs()) localStorage.setItem("tema", r.dataset.theme); } catch (e) {}
   });
 
+  window.PILLAO = { producto: function (i) { return D && D.productos[i]; }, mejor: mejor, titulo: function (p) { return nombreLimpio(p) + (p.idioma ? " (" + p.idioma + ")" : ""); } };
   fetch("datos/productos.json").then(function (r) { return r.json(); }).then(function (d) {
     D = d;
     var nt = Object.keys(d.tiendas).filter(function (k) { return d.productos.some(function (p) { return tiendas(p).indexOf(k) >= 0; }); }).length;
