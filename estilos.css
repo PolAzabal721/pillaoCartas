@@ -364,3 +364,9 @@ body.hoja-abierta { overflow: hidden; }
   .fm { overflow: visible; }
 }
 @keyframes baja { from { opacity: 0; transform: translateY(-6px); } }
+
+/* El precio más barato de cada producto, con el mismo brillo holográfico que el ranking por sobre */
+.of--top .of__p { background: var(--holo-l); -webkit-background-clip: text; background-clip: text; color: transparent; }
+:root[data-theme="light"] .of--top .of__p { background: none; color: var(--acento); }
+/* En el ordenador el buscador llega hasta el botón de tema */
+@media (min-width: 701px) { .busca { max-width: none; } }
