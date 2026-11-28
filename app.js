@@ -80,6 +80,11 @@
     $("temas").innerHTML = $("juegos-f").innerHTML = oj.map(function (t) {
       return '<button type="button" class="juego" aria-pressed="' + (f.tema === t) + '" data-t="' + esc(t) + '" style="--g:' + color(t) + '"><i></i>' + esc(t) + "<em>" + cj[t] + "</em></button>";
     }).join("");
+    var OK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>';
+    $("jmenu").innerHTML = ["Todos"].concat(oj).map(function (t) {
+      return '<button type="button" role="option" aria-selected="' + (f.tema === t) + '" data-t="' + esc(t) + '"><i style="background:' + (t === "Todos" ? "var(--tinta)" : color(t)) + '"></i>' +
+        (t === "Todos" ? "Todos los juegos" : esc(t)) + "<em>" + (t === "Todos" ? D.productos.length : cj[t]) + "</em>" + (f.tema === t ? OK : "") + "</button>";
+    }).join("");
     var ot = Object.keys(ct).sort(function (a, b) { return ct[b] - ct[a] || a.localeCompare(b, "es"); });
     $("tipos").innerHTML = ["Todos"].concat(ot).map(function (t) {
       return '<button type="button" class="tipo" aria-pressed="' + (f.tipo === t) + '" data-t="' + esc(t) + '">' + (t === "Todos" ? "Todo" : esc(t)) + "</button>";
@@ -115,6 +120,7 @@
   var X_ICO = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>';
   function movil(n) {
     $("cuenta-m").textContent = $("cuenta").textContent;
+    $("jsel-t").textContent = f.tema === "Todos" ? "Juegos" : f.tema; $("jsel-c").style.background = f.tema === "Todos" ? "" : color(f.tema);
     $("ver").textContent = n ? "Ver " + (n === 1 ? "1 producto" : n.toLocaleString("es-ES") + " productos") : "Ningún producto con estos filtros";
     var act = [];
     if (f.tema !== "Todos") act.push(["tema", f.tema]);
@@ -172,11 +178,18 @@
   function eligeJuego(e) {
     var b = e.target.closest(".juego"); if (!b) return;
     f.tema = f.tema === b.dataset.t ? "Todos" : b.dataset.t; mostrar = PAGINA;
-    document.querySelectorAll("#temas .juego, #juegos-f .juego").forEach(function (x) { x.setAttribute("aria-pressed", x.dataset.t === f.tema); });
-    pintar();
+    montarTemas(); pintar();
   }
   $("temas").addEventListener("click", eligeJuego);
   $("juegos-f").addEventListener("click", eligeJuego);
+  function menuJuegos(abre) { $("jmenu").hidden = !abre; $("jsel").setAttribute("aria-expanded", abre); }
+  $("jsel").addEventListener("click", function (e) { e.stopPropagation(); menuJuegos($("jmenu").hidden); });
+  $("jmenu").addEventListener("click", function (e) {
+    var b = e.target.closest("button"); if (!b) return;
+    f.tema = b.dataset.t; mostrar = PAGINA; menuJuegos(false); montarTemas(); pintar(); arriba();
+  });
+  document.addEventListener("click", function (e) { if (!$("jmenu").hidden && !e.target.closest(".jdesp")) menuJuegos(false); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !$("jmenu").hidden) { menuJuegos(false); $("jsel").focus(); } });
   $("tipos").addEventListener("click", function (e) {
     var b = e.target.closest(".tipo"); if (!b) return;
     f.tipo = b.dataset.t; mostrar = PAGINA;

@@ -308,4 +308,25 @@ body.hoja-abierta { overflow: hidden; }
 @media (max-width: 360px) { .seg button { min-width: 38px; padding: 0 8px; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 @media (max-width: 700px) { .sec__cab { gap: 4px; } .fm__n { flex-basis: 100%; margin: 0; align-self: auto; } }
-@media (max-width: 700px) { .fm__juegos { display: none; } }   /* en el móvil, a la espera del desplegable de juegos */
+/* Móvil: los juegos van en un desplegable al lado de «Filtrar y ordenar» */
+.jdesp { display: none; }
+@media (max-width: 700px) {
+  .fm__juegos { display: none; }
+  .jdesp { display: block; position: relative; flex: 1; min-width: 0; }
+  .jsel { width: 100%; height: 42px; border-radius: 14px; border: 1px solid var(--linea); background: var(--carta); color: var(--tinta); font-weight: 700; font-size: .9375rem;
+    display: flex; align-items: center; gap: 8px; padding: 0 12px; cursor: pointer; }
+  .jsel i { width: 10px; height: 10px; border-radius: 50%; flex: none; background: var(--tinta); }
+  .jsel span { flex: 1; text-align: left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .jsel svg { width: 16px; height: 16px; stroke-width: 2.4; flex: none; transition: transform .2s var(--ease); }
+  .jsel[aria-expanded="true"] { border-color: #b57cff; box-shadow: 0 0 0 3px rgb(181 124 255 / .25); }
+  .jsel[aria-expanded="true"] svg { transform: rotate(180deg); }
+  .jmenu { position: absolute; z-index: 40; top: calc(100% + 8px); right: 0; width: max(100%, 240px); background: var(--carta); border: 1px solid var(--linea); border-radius: 16px; padding: 6px;
+    box-shadow: 0 24px 50px rgb(0 0 0 / .55); animation: baja .18s var(--ease); }
+  .jmenu button { width: 100%; height: 46px; display: flex; align-items: center; gap: 10px; padding: 0 10px; border: 0; border-radius: 10px; background: none; color: var(--tinta); font-weight: 600; font-size: .9375rem; cursor: pointer; }
+  .jmenu button[aria-selected="true"] { background: var(--papel-2); }
+  .jmenu i { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+  .jmenu em { margin-left: auto; font-style: normal; color: var(--tinta-3); font-weight: 500; font-size: .8125rem; }
+  .jmenu svg { width: 18px; height: 18px; stroke: var(--acento); stroke-width: 3; flex: none; }
+  .fm { overflow: visible; }
+}
+@keyframes baja { from { opacity: 0; transform: translateY(-6px); } }
