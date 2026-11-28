@@ -50,14 +50,57 @@
 
   function tarjeta(p, i) {
     var b = mejor(p), nt = tiendas(p).length, ps = porSobre(p, b), k = D.productos.indexOf(p);
-    return '<li class="set"><a class="carta" href="' + fichaUrl(p) + '" style="--g:' + color(p.juego) + '"><div class="marco">' +
+    return '<li class="set" data-k="' + k + '"><div class="carta" style="--g:' + color(p.juego) + '">' +
+      '<button type="button" class="carta__abre" aria-expanded="false" aria-label="Ver las ofertas de ' + esc(coleccion(p)) + '"></button><div class="marco">' +
       '<div class="ventana">' + img(p, i < 8 ? "eager" : "lazy") + (b.stock ? "" : '<span class="agot">Agotado</span>') + "</div>" +
       '<div class="txt"><p class="sup"><i></i>' + esc(p.juego) + " · " + esc(p.tipo) + (p.idioma ? '<span class="idi">' + esc(p.idioma) + "</span>" : "") + "</p>" +
-      "<h3>" + esc(coleccion(p)) + '<span class="sr"> (' + esc(p.tipo) + ")</span></h3>" +
+      '<h3><a class="carta__nom" href="' + fichaUrl(p) + '">' + esc(coleccion(p)) + '<span class="sr"> (' + esc(p.tipo) + "), ver ficha</span></a></h3>" +
       '<p class="pr"><strong>' + eur(b.total) + "</strong>" + (ps ? '<span class="ps">' + eur(ps) + "/sobre</span>" : "") +
-      "<small>" + (nt === 1 ? "En " + esc(tiendaN(b.tienda)) : nt + " tiendas") + (p.sobres > 1 ? " · " + p.sobres + " sobres" : "") + "</small></p></div></div></a>" +
+      "<small>" + (nt === 1 ? "En " + esc(tiendaN(b.tienda)) : nt + " tiendas") + (p.sobres > 1 ? " · " + p.sobres + " sobres" : "") + "</small></p></div></div></div>" +
       (window.pillaoCampana ? window.pillaoCampana(k, p, true) : "") + "</li>";
   }
+
+  // ---------- Al pulsar un producto se despliegan sus ofertas debajo de su fila (como en Pillao Juegos) ----------
+  var X_CERRAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>';
+  function ofertasHtml(p) {
+    var ofs = p.ofertas.slice().sort(function (a, b) { return (b.stock - a.stock) || a.total - b.total; });
+    return ofs.map(function (o, n) {
+      var top = n === 0 && o.stock, ps = porSobre(p, o);
+      return '<li class="of' + (top ? " of--top" : "") + (o.stock ? "" : " of--agot") + '"><div class="of__t"><b translate="no">' + esc(tiendaN(o.tienda)) + "</b>" +
+        (top ? '<span class="etq">Más barato</span>' : "") + (o.tienda === "ebay" ? '<span class="etq etq--gris">Particular o tienda</span>' : "") +
+        "<small>" + (o.stock ? "En stock" : "Agotado") + " · " + (o.envio ? eur(o.precio) + " + " + eur(o.envio) + " de envío" : "Envío incluido") + "</small>" +
+        (o.titulo ? '<small class="of__titulo">' + esc(o.titulo) + "</small>" : "") + "</div>" +
+        '<strong class="of__p">' + eur(o.total) + (ps ? '<span class="of__ps">' + eur(ps) + " por sobre</span>" : "") + "</strong>" +
+        '<a class="boton' + (top ? "" : " boton--sec") + '" href="' + esc(o.url) + '" target="_blank" rel="nofollow sponsored noopener">Ir a la tienda<span class="sr"> ' + esc(tiendaN(o.tienda)) + "</span></a></li>";
+    }).join("");
+  }
+  function cerrarDesp() {
+    var d = document.querySelector("#lista .desp"); if (d) d.remove();
+    document.querySelectorAll("#lista .set.abierta").forEach(function (s) { s.classList.remove("abierta"); s.querySelector(".carta__abre").setAttribute("aria-expanded", "false"); });
+  }
+  function abrirDesp(li) {
+    var ya = li.classList.contains("abierta"); cerrarDesp(); if (ya) return;
+    var p = D.productos[+li.dataset.k], nt = tiendas(p).length;
+    var fila = li, top = li.offsetTop;
+    while (fila.nextElementSibling && fila.nextElementSibling.classList.contains("set") && fila.nextElementSibling.offsetTop === top) fila = fila.nextElementSibling;
+    var d = document.createElement("li"); d.className = "desp"; d.id = "desp"; d.style.setProperty("--g", color(p.juego));
+    var hermanos = [].slice.call(li.parentNode.children).filter(function (x) { return x.offsetTop === top; });
+    d.style.setProperty("--x", ((hermanos.indexOf(li) + .5) / hermanos.length * 100).toFixed(2) + "%");
+    d.innerHTML = '<div class="desp__cab"><div><p class="sup"><i></i>' + esc(p.juego) + " · " + esc(p.tipo) + (p.idioma ? " · " + esc(p.idioma) : "") + "</p>" +
+      "<h3>" + esc(coleccion(p)) + "</h3><p class=\"desp__n\">" + p.ofertas.length + " oferta" + (p.ofertas.length > 1 ? "s" : "") + " de " + nt + " tienda" + (nt > 1 ? "s" : "") + ", con el envío incluido</p></div>" +
+      '<a class="desp__ficha" href="' + fichaUrl(p) + '">Ver ficha y gráfico de precios<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>' +
+      '<button type="button" class="desp__x" aria-label="Cerrar">' + X_CERRAR + "</button></div>" +
+      '<ol class="ofertas">' + ofertasHtml(p) + "</ol>";
+    fila.after(d);
+    li.classList.add("abierta"); li.querySelector(".carta__abre").setAttribute("aria-expanded", "true");
+    var r = d.getBoundingClientRect(); if (r.bottom > innerHeight) window.scrollBy({ top: Math.min(r.bottom - innerHeight + 16, li.getBoundingClientRect().top - 80), behavior: "smooth" });
+  }
+  $("lista").addEventListener("click", function (e) {
+    if (e.target.closest(".desp__x")) { var li = document.querySelector("#lista .set.abierta"); cerrarDesp(); if (li) li.querySelector(".carta__abre").focus(); return; }
+    var b = e.target.closest(".carta__abre"); if (b) abrirDesp(b.closest(".set"));
+  });
+  var anchoAntes = innerWidth;
+  window.addEventListener("resize", function () { if (innerWidth !== anchoAntes) { anchoAntes = innerWidth; cerrarDesp(); } });
 
   var TITULO = { precio: "Más baratos ahora", sobre: "Más baratos por sobre", tiendas: "En más tiendas", nombre: "De la A a la Z" };
   function pintar() {
@@ -83,7 +126,7 @@
     var OK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>';
     $("jmenu").innerHTML = ["Todos"].concat(oj).map(function (t) {
       return '<button type="button" role="option" aria-selected="' + (f.tema === t) + '" data-t="' + esc(t) + '"><i style="background:' + (t === "Todos" ? "var(--tinta)" : color(t)) + '"></i>' +
-        (t === "Todos" ? "Todos los juegos" : esc(t)) + "<em>" + (t === "Todos" ? D.productos.length : cj[t]) + "</em>" + (f.tema === t ? OK : "") + "</button>";
+        (t === "Todos" ? "Todas las cartas" : esc(t)) + "<em>" + (t === "Todos" ? D.productos.length : cj[t]) + "</em>" + (f.tema === t ? OK : "") + "</button>";
     }).join("");
     var ot = Object.keys(ct).sort(function (a, b) { return ct[b] - ct[a] || a.localeCompare(b, "es"); });
     $("tipos").innerHTML = ["Todos"].concat(ot).map(function (t) {
@@ -120,7 +163,7 @@
   var X_ICO = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>';
   function movil(n) {
     $("cuenta-m").textContent = $("cuenta").textContent;
-    $("jsel-t").textContent = f.tema === "Todos" ? "Juegos" : f.tema; $("jsel-c").style.background = f.tema === "Todos" ? "" : color(f.tema);
+    $("jsel-t").textContent = f.tema === "Todos" ? "Cartas" : f.tema; $("jsel-c").style.background = f.tema === "Todos" ? "" : color(f.tema);
     $("ver").textContent = n ? "Ver " + (n === 1 ? "1 producto" : n.toLocaleString("es-ES") + " productos") : "Ningún producto con estos filtros";
     var act = [];
     if (f.tema !== "Todos") act.push(["tema", f.tema]);

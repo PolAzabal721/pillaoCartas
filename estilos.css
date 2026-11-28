@@ -154,6 +154,35 @@ body.buscando .sec { padding-top: 20px; }
 .vacio { grid-column: 1 / -1; text-align: center; padding: 64px 16px; color: var(--tinta-2); }
 .mas { display: flex; margin: 32px auto 0; }
 
+/* Producto: al pulsarlo se abren sus ofertas; el nombre lleva a la ficha */
+.carta { position: relative; cursor: pointer; }
+.carta__abre { position: absolute; inset: 0; z-index: 1; width: 100%; border: 0; background: none; border-radius: 20px; cursor: pointer; }
+.carta__abre:focus-visible { outline: 2px solid var(--foco); outline-offset: 4px; }
+.carta:has(.carta__abre:hover) { background: var(--holo); transform: translateY(-4px) rotate(-.6deg); }
+.carta__nom { position: relative; z-index: 2; text-decoration: none; }
+.carta__nom:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.set.abierta .carta { background: var(--holo); transform: none; }
+.set.abierta::after { content: ""; position: absolute; left: 50%; bottom: -31px; width: 18px; height: 18px; margin-left: -9px; background: var(--carta); border-left: 1px solid #b57cff; border-top: 1px solid #b57cff; transform: rotate(45deg); z-index: 3; }
+.desp { grid-column: 1 / -1; background: var(--carta); border: 1px solid #b57cff; border-radius: 20px; padding: 18px 18px 16px; animation: baja .22s var(--ease); scroll-margin: 90px; }
+.desp__cab { display: flex; align-items: flex-start; gap: 16px; margin-bottom: 14px; }
+.desp__cab > div { flex: 1; min-width: 0; }
+.desp__cab h3 { margin: 0; font: 800 1.35rem/1.15 var(--f-titulo); letter-spacing: -.01em; }
+.desp__n { margin: 4px 0 0; color: var(--tinta-2); font-size: .875rem; }
+.desp .sup i { background: var(--g); }
+.desp__ficha { flex: none; display: inline-flex; align-items: center; gap: 4px; min-height: 40px; padding: 0 14px; border-radius: 12px; border: 1px solid var(--linea); font-weight: 700; font-size: .875rem; text-decoration: none; color: var(--tinta); }
+.desp__ficha:hover { border-color: #b57cff; }
+.desp__ficha svg { width: 16px; height: 16px; }
+.desp__x { flex: none; width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--linea); background: none; color: var(--tinta); display: grid; place-items: center; cursor: pointer; }
+.desp__x svg { width: 18px; height: 18px; }
+@media (max-width: 700px) {
+  .desp { padding: 14px 12px 12px; border-radius: 18px; }
+  .desp__cab { flex-wrap: wrap; gap: 10px; }
+  .desp__cab > div { flex-basis: calc(100% - 52px); }
+  .desp__cab h3 { font-size: 1.1rem; }
+  .desp__ficha { order: 3; width: 100%; justify-content: center; }
+  .set.abierta::after { bottom: -21px; }
+}
+
 /* Botones (también en las fichas) */
 .boton { display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 44px; padding: 0 18px; border-radius: 12px; border: 1px solid var(--tinta);
   background: var(--tinta); color: var(--papel); font-weight: 700; font-size: .9375rem; text-decoration: none; cursor: pointer; white-space: nowrap; transition: background .15s, transform .1s, box-shadow .15s; }
