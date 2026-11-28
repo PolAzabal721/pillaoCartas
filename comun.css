@@ -207,3 +207,5 @@ body.av-abierto { overflow: hidden; }
 .precio-fila .campana { width: 56px; height: 56px; min-height: 0; padding: 0; justify-content: center; gap: 0; position: relative; flex: none; }
 .precio-fila .campana svg { width: 26px; height: 26px; }
 .precio-fila .campana > span:not(.n) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+@media (min-width: 1600px) { html { zoom: 1.15; } }   /* pantallas grandes: todo un 15 % más grande */
