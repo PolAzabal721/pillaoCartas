@@ -70,10 +70,11 @@
   <section class="sec" id="productos" aria-labelledby="titulo-lista">
     <div class="sec__cab">
       <h2 id="titulo-lista">Más baratos ahora</h2>
-      <div class="tipos" id="tipos" role="group" aria-label="Filtrar por tipo de producto"></div>
+      <div class="tipos" id="tipos" hidden></div>
+      <p class="fm__n" id="cuenta-m" aria-live="polite"></p>
     </div>
-    <div class="ajustes">
-      <p class="cuenta" id="cuenta" aria-live="polite"></p>
+    <div class="ajustes" hidden>
+      <p class="cuenta" id="cuenta"></p>
       <div class="seg idioma seg--movil" role="radiogroup" aria-label="Idioma de las cartas">
         <button type="button" role="radio" aria-checked="true" data-v="todos">Todos</button><button type="button" role="radio" aria-checked="false" data-v="ES">ES</button><button type="button" role="radio" aria-checked="false" data-v="EN">EN</button><button type="button" role="radio" aria-checked="false" data-v="LAT">LAT</button>
       </div>
@@ -84,7 +85,7 @@
     </div>
     <div class="fm">
       <button type="button" class="fm__bt" id="filtrar" aria-haspopup="dialog" aria-controls="hoja"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>Filtrar y ordenar<i id="nf" hidden></i></button>
-      <p class="fm__n" id="cuenta-m"></p>
+      <div class="fm__juegos" id="juegos-f" role="group" aria-label="Filtrar por juego"></div>
     </div>
     <div class="activos" id="activos"></div>
     <ul class="rejilla" id="lista"></ul>

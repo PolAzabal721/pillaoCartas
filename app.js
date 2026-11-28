@@ -77,7 +77,7 @@
     var cj = {}, ct = {};
     D.productos.forEach(function (p) { cj[p.juego] = (cj[p.juego] || 0) + 1; ct[p.tipo] = (ct[p.tipo] || 0) + 1; });
     var oj = Object.keys(cj).sort(function (a, b) { return cj[b] - cj[a] || a.localeCompare(b, "es"); });
-    $("temas").innerHTML = oj.map(function (t) {
+    $("temas").innerHTML = $("juegos-f").innerHTML = oj.map(function (t) {
       return '<button type="button" class="juego" aria-pressed="' + (f.tema === t) + '" data-t="' + esc(t) + '" style="--g:' + color(t) + '"><i></i>' + esc(t) + "<em>" + cj[t] + "</em></button>";
     }).join("");
     var ot = Object.keys(ct).sort(function (a, b) { return ct[b] - ct[a] || a.localeCompare(b, "es"); });
@@ -108,7 +108,7 @@
     }
   }
 
-  // ---------- Móvil: «Filtrar y ordenar», filtros activos y hoja ----------
+  // ---------- «Filtrar y ordenar», juegos, filtros activos y hoja (móvil y ordenador) ----------
   var IDI_N = { ES: "Español", EN: "Inglés", LAT: "Latino" };
   var X_ICO = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>';
   var IDI_N = { ES: "Español", EN: "Inglés", LAT: "Latino" };
@@ -169,12 +169,14 @@
   $("stock-h").addEventListener("change", function () { f.stock = this.checked; $("f-stock").checked = f.stock; mostrar = PAGINA; pintar(); });
 
   function arriba() { var s = $("productos"); if (s.getBoundingClientRect().top < 0) s.scrollIntoView({ block: "start" }); }
-  $("temas").addEventListener("click", function (e) {
+  function eligeJuego(e) {
     var b = e.target.closest(".juego"); if (!b) return;
     f.tema = f.tema === b.dataset.t ? "Todos" : b.dataset.t; mostrar = PAGINA;
-    this.querySelectorAll(".juego").forEach(function (x) { x.setAttribute("aria-pressed", x.dataset.t === f.tema); });
+    document.querySelectorAll("#temas .juego, #juegos-f .juego").forEach(function (x) { x.setAttribute("aria-pressed", x.dataset.t === f.tema); });
     pintar();
-  });
+  }
+  $("temas").addEventListener("click", eligeJuego);
+  $("juegos-f").addEventListener("click", eligeJuego);
   $("tipos").addEventListener("click", function (e) {
     var b = e.target.closest(".tipo"); if (!b) return;
     f.tipo = b.dataset.t; mostrar = PAGINA;

@@ -239,7 +239,7 @@ body.buscando .sec { padding-top: 20px; }
 }
 
 /* ---------- Filtros del móvil: botón «Filtrar y ordenar», filtros activos y hoja ---------- */
-.fm, .activos { display: none; }
+
 .hoja[data-solo] .hoja__sec:not([data-sec]) { display: none; }
 .hoja[data-solo="tipo"] .hoja__sec:not([data-sec="tipo"]), .hoja[data-solo="idioma"] .hoja__sec:not([data-sec="idioma"]), .hoja[data-solo="orden"] .hoja__sec:not([data-sec="orden"]) { display: none; }
 .hoja[data-solo] .hoja__borrar, .hoja[data-solo] .hoja__pie { display: none; }
@@ -275,20 +275,37 @@ body.buscando .sec { padding-top: 20px; }
 .hoja__ver { width: 100%; height: 52px; border-radius: 14px; border: 0; font: 800 1rem var(--f-texto); color: #15132b; cursor: pointer;
   background: linear-gradient(100deg, #7af0ff, #b57cff 35%, #ff8ad8 65%, #ffe27a); }
 body.hoja-abierta { overflow: hidden; }
+.sec__cab { margin-bottom: 14px; }
+.fm__n { margin: 0 0 0 auto; align-self: flex-end; color: var(--tinta-3); font-size: .875rem; font-variant-numeric: tabular-nums; }
+.fm { display: flex; align-items: center; gap: 10px; margin: 0 0 12px; }
+.fm__bt { flex: none; height: 46px; padding: 0 16px; border-radius: 14px; border: 1.5px solid transparent; font-weight: 700; font-size: .9375rem; display: inline-flex; align-items: center; gap: 8px; color: var(--tinta); cursor: pointer;
+  background: linear-gradient(var(--carta), var(--carta)) padding-box, var(--holo-l) border-box; }
+.fm__bt svg { width: 18px; height: 18px; }
+.fm__bt i { font-style: normal; background: var(--tinta); color: var(--papel); border-radius: 8px; padding: 1px 7px; font-size: .75rem; }
+.fm__juegos { display: flex; gap: 8px; min-width: 0; overflow-x: auto; scrollbar-width: none; padding: 2px 0; }
+.fm__juegos .juego { flex: none; min-height: 42px; }
+.activos { display: flex; gap: 8px; margin: 0 0 20px; overflow-x: auto; scrollbar-width: none; }
+.activos:empty { display: none; }
+.activos button { flex: none; display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 10px 0 12px; border-radius: 999px; border: 0; background: var(--papel-2); color: var(--tinta); font-weight: 600; font-size: .8125rem; cursor: pointer; }
+.activos button:hover { background: color-mix(in srgb, var(--papel-2) 80%, var(--tinta)); }
+.activos button svg { width: 13px; height: 13px; stroke-width: 2.6; opacity: .75; }
+.activos .borrar { background: none; color: var(--acento); font-weight: 700; padding: 0 4px; }
+.activos .borrar:hover { background: none; text-decoration: underline; }
+/* En el ordenador la hoja sale por la derecha */
+@media (min-width: 701px) {
+  .hoja { left: auto; top: 0; width: 440px; max-height: none; border-radius: 24px 0 0 24px; padding: 22px 24px 0; animation-name: hojaLado; }
+  .hoja::before { display: none; }
+  .hoja[data-solo] { top: auto; bottom: auto; }
+  @keyframes hojaLado { from { transform: translateX(100%); } }
+}
 @media (max-width: 700px) {
-  .sec__cab .tipos, .ajustes { display: none; }
   .sec__cab { margin-bottom: 12px; }
-  .fm { display: flex; align-items: center; gap: 10px; margin: 0 0 12px; }
-  .fm__bt { height: 46px; padding: 0 16px; border-radius: 14px; border: 1.5px solid transparent; font-weight: 700; font-size: .9375rem; display: inline-flex; align-items: center; gap: 8px; color: var(--tinta); cursor: pointer;
-    background: linear-gradient(var(--carta), var(--carta)) padding-box, var(--holo-l) border-box; }
-  .fm__bt svg { width: 18px; height: 18px; }
-  .fm__bt i { font-style: normal; background: var(--tinta); color: var(--papel); border-radius: 8px; padding: 1px 7px; font-size: .75rem; }
-  .fm__n { display: block; margin: 0 0 0 auto; color: var(--tinta-3); font-size: .875rem; font-variant-numeric: tabular-nums; }
-  .activos { display: flex; gap: 8px; margin: 0 -16px 18px; padding: 0 16px; overflow-x: auto; scrollbar-width: none; }
-  .activos:empty { display: none; }
-  .activos button { flex: none; display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 10px 0 12px; border-radius: 999px; border: 0; background: var(--papel-2); color: var(--tinta); font-weight: 600; font-size: .8125rem; cursor: pointer; }
-  .activos button svg { width: 13px; height: 13px; stroke-width: 2.6; opacity: .75; }
-  .activos .borrar { background: none; color: var(--acento); font-weight: 700; padding: 0 4px; }
+  .fm { margin: 0 -16px 12px; padding: 0 16px; }
+  .fm__bt { height: 42px; padding: 0 14px; }
+  .fm__juegos { margin-right: -16px; padding-right: 16px; }
+  .activos { margin: 0 -16px 18px; padding: 0 16px; }
 }
 @media (max-width: 360px) { .seg button { min-width: 38px; padding: 0 8px; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+@media (max-width: 700px) { .sec__cab { gap: 4px; } .fm__n { flex-basis: 100%; margin: 0; align-self: auto; } }
+@media (max-width: 700px) { .fm__juegos { display: none; } }   /* en el móvil, a la espera del desplegable de juegos */

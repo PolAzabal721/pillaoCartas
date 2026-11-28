@@ -1,7 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#4fd8bd"/>
-  <g transform="translate(8 14.5) scale(1.2)" stroke="#032019" stroke-width="2.2" stroke-linejoin="round">
-    <rect x="3" y="5" width="16" height="22" rx="3" transform="rotate(-10 11 16)" fill="#032019"/>
-    <rect x="20" y="3" width="16" height="22" rx="3" transform="rotate(8 28 14)" fill="#ffffff"/>
+  <defs>
+    <linearGradient id="h" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7af0ff"/><stop offset=".3" stop-color="#b57cff"/><stop offset=".55" stop-color="#ff8ad8"/><stop offset=".8" stop-color="#ffe27a"/><stop offset="1" stop-color="#8dffb8"/>
+    </linearGradient>
+    <linearGradient id="b" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="c"><rect x="14" y="9" width="30" height="42" rx="6"/></clipPath>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#15132b"/>
+  <rect x="24" y="13" width="30" height="42" rx="6" fill="#2a2650" stroke="#6b6699" stroke-width="2" transform="rotate(10 39 34)"/>
+  <g transform="rotate(-8 29 30)">
+    <rect x="14" y="9" width="30" height="42" rx="6" fill="url(#h)"/>
+    <g clip-path="url(#c)"><rect x="4" y="22" width="52" height="8" fill="url(#b)" transform="rotate(-35 30 26)"/></g>
   </g>
 </svg>
