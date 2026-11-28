@@ -57,7 +57,8 @@ svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; 
 .tema .luna { display: none; }
 :root[data-theme="light"] .tema .sol { display: none; } :root[data-theme="light"] .tema .luna { display: block; }
 
-/* Interruptor de idioma (Todos / ES / EN / LAT) */
+/* Interruptor de idioma (ya no sale en la cabecera: el idioma está en «Filtrar y ordenar») */
+.cab__der .seg { display: none; }
 .seg { display: flex; gap: 3px; padding: 4px; background: var(--carta); border: 1px solid var(--linea); border-radius: 12px; }
 .seg button { min-width: 44px; height: 34px; padding: 0 11px; border: 0; border-radius: 9px; background: transparent; cursor: pointer; font-size: .8125rem; font-weight: 700; color: var(--tinta-2); transition: background .15s, color .15s; }
 .seg button:hover { color: var(--tinta); }
@@ -323,6 +324,10 @@ body.hoja-abierta { overflow: hidden; }
 /* En el ordenador la hoja sale por la derecha */
 @media (min-width: 701px) {
   .hoja { left: auto; top: 0; width: 440px; max-height: none; border-radius: 24px 0 0 24px; padding: 22px 24px 0; animation-name: hojaLado; }
+  .hoja:not([hidden]):not([data-solo]) { display: flex; flex-direction: column; }
+  .hoja:not([data-solo]) .hoja__stock { margin-top: auto; }
+  .hoja:not([data-solo]) .hoja__sec:last-of-type { margin-bottom: 18px; }
+  .hoja__pie { padding-bottom: 24px; }
   .hoja::before { display: none; }
   .hoja[data-solo] { top: auto; bottom: auto; }
   @keyframes hojaLado { from { transform: translateX(100%); } }
