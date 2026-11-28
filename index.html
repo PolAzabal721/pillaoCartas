@@ -82,10 +82,31 @@
       </select></label>
       <label class="interruptor"><input type="checkbox" id="f-stock"><span aria-hidden="true"></span>Solo en stock</label>
     </div>
+    <div class="fm">
+      <button type="button" class="fm__bt" id="filtrar" aria-haspopup="dialog" aria-controls="hoja"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>Filtrar y ordenar<i id="nf" hidden></i></button>
+      <p class="fm__n" id="cuenta-m"></p>
+    </div>
+    <div class="activos" id="activos"></div>
     <ul class="rejilla" id="lista"></ul>
     <button class="boton boton--sec mas" id="mas" type="button" hidden>Ver más productos</button>
   </section>
 </main>
+<div class="hoja-velo" id="hoja-velo" hidden></div>
+<div class="hoja" id="hoja" role="dialog" aria-modal="true" aria-labelledby="hoja-t" hidden>
+  <div class="hoja__cab"><h2 id="hoja-t">Filtrar y ordenar</h2><button type="button" class="hoja__borrar" id="borrar">Borrar todo</button></div>
+  <div class="hoja__sec" data-sec="orden"><h3>Ordenar por</h3>
+  <div class="hoja__orden" id="orden-h" role="radiogroup" aria-label="Ordenar por">
+    <button type="button" role="radio" data-v="precio"><span aria-hidden="true">💸</span>Más baratos</button><button type="button" role="radio" data-v="sobre"><span aria-hidden="true">📦</span>Precio por sobre</button><button type="button" role="radio" data-v="tiendas"><span aria-hidden="true">🏪</span>Más tiendas</button><button type="button" role="radio" data-v="nombre"><span aria-hidden="true">🔤</span>A-Z</button>
+  </div></div>
+  <div class="hoja__sec" data-sec="idioma"><h3>Idioma de las cartas</h3>
+  <div class="hoja__op idioma" role="radiogroup" aria-label="Idioma de las cartas">
+    <button type="button" role="radio" aria-checked="true" data-v="todos">Todos</button><button type="button" role="radio" aria-checked="false" data-v="ES">ES</button><button type="button" role="radio" aria-checked="false" data-v="EN">EN</button><button type="button" role="radio" aria-checked="false" data-v="LAT">LAT</button>
+  </div></div>
+  <div class="hoja__sec" data-sec="tipo"><h3>Tipo de producto</h3>
+  <div class="hoja__op" id="tipos-h" role="group" aria-label="Tipo de producto"></div></div>
+  <label class="hoja__stock hoja__sec" data-sec="stock">Solo en stock<input type="checkbox" id="stock-h"><span aria-hidden="true"></span></label>
+  <div class="hoja__pie"><button type="button" class="hoja__ver" id="ver">Ver productos</button></div>
+</div>
 
 <footer class="pie"><div class="pie-in">
     <div class="pie-izq">

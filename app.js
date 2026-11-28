@@ -68,8 +68,9 @@
     $("lista").innerHTML = lista.length ? lista.slice(0, mostrar).map(tarjeta).join("") :
       '<li class="vacio"><p>No hay ningún producto con esa búsqueda.</p><button type="button" class="boton" id="limpiar">Ver todos los productos</button></li>';
     $("mas").hidden = lista.length <= mostrar;
+    movil(lista.length);
     var l = $("limpiar");
-    if (l) l.onclick = function () { f.q = ""; f.tema = "Todos"; f.tipo = "Todos"; f.idioma = "todos"; f.stock = false; $("q").value = ""; $("f-stock").checked = false; marcarIdioma(); montarTemas(); mostrar = PAGINA; pintar(); };
+    if (l) l.onclick = function () { $("q").value = ""; f.q = ""; borrarTodo(); };
   }
 
   function montarTemas() {
@@ -82,6 +83,9 @@
     var ot = Object.keys(ct).sort(function (a, b) { return ct[b] - ct[a] || a.localeCompare(b, "es"); });
     $("tipos").innerHTML = ["Todos"].concat(ot).map(function (t) {
       return '<button type="button" class="tipo" aria-pressed="' + (f.tipo === t) + '" data-t="' + esc(t) + '">' + (t === "Todos" ? "Todo" : esc(t)) + "</button>";
+    }).join("");
+    $("tipos-h").innerHTML = ["Todos"].concat(ot).map(function (t) {
+      return '<button type="button" aria-pressed="' + (f.tipo === t) + '" data-t="' + esc(t) + '">' + (t === "Todos" ? "Todo" : esc(t)) + "<em>" + (t === "Todos" ? D.productos.length : ct[t]) + "</em></button>";
     }).join("");
   }
 
@@ -103,6 +107,66 @@
       $("ranking").hidden = false;
     }
   }
+
+  // ---------- Móvil: «Filtrar y ordenar», filtros activos y hoja ----------
+  var IDI_N = { ES: "Español", EN: "Inglés", LAT: "Latino" };
+  var X_ICO = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>';
+  var IDI_N = { ES: "Español", EN: "Inglés", LAT: "Latino" };
+  var X_ICO = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>';
+  function movil(n) {
+    $("cuenta-m").textContent = $("cuenta").textContent;
+    $("ver").textContent = n ? "Ver " + (n === 1 ? "1 producto" : n.toLocaleString("es-ES") + " productos") : "Ningún producto con estos filtros";
+    var act = [];
+    if (f.tema !== "Todos") act.push(["tema", f.tema]);
+    if (f.tipo !== "Todos") act.push(["tipo", f.tipo]);
+    if (f.idioma !== "todos") act.push(["idioma", IDI_N[f.idioma] || f.idioma]);
+    if (f.stock) act.push(["stock", "En stock"]);
+    var nf = act.length + (f.orden !== "precio");
+    $("nf").hidden = !nf; $("nf").textContent = nf;
+    $("activos").innerHTML = act.length ? act.map(function (a) {
+      return '<button type="button" data-quita="' + a[0] + '" aria-label="Quitar ' + esc(a[1]) + '">' + esc(a[1]) + X_ICO + "</button>";
+    }).join("") + (act.length > 1 ? '<button type="button" class="borrar" data-quita="todo">Borrar todo</button>' : "") : "";
+    document.querySelectorAll("#orden-h button").forEach(function (x) { x.setAttribute("aria-checked", x.dataset.v === f.orden); });
+    document.querySelectorAll("#tipos-h button").forEach(function (x) { x.setAttribute("aria-pressed", x.dataset.t === f.tipo); });
+    $("stock-h").checked = f.stock;
+  }
+  function borrarTodo() {
+    f.tema = "Todos"; f.tipo = "Todos"; f.idioma = "todos"; f.stock = false; f.orden = "precio";
+    $("f-stock").checked = false; $("orden").value = "precio"; marcarIdioma(); montarTemas(); mostrar = PAGINA; pintar();
+  }
+  $("activos").addEventListener("click", function (e) {
+    var b = e.target.closest("[data-quita]"); if (!b) return;
+    var k = b.dataset.quita;
+    if (k === "todo") return borrarTodo();
+    if (k === "tema") f.tema = "Todos"; else if (k === "tipo") f.tipo = "Todos"; else if (k === "idioma") f.idioma = "todos"; else if (k === "stock") { f.stock = false; $("f-stock").checked = false; }
+    marcarIdioma(); montarTemas(); mostrar = PAGINA; pintar();
+  });
+  var ultimoFoco = null;
+  var TIT = { tipo: "Tipo de producto", idioma: "Idioma de las cartas", orden: "Ordenar por" };
+  function hoja(abre, solo) {
+    if (abre) { if (solo) $("hoja").dataset.solo = solo; else delete $("hoja").dataset.solo; $("hoja-t").textContent = solo ? TIT[solo] : "Filtrar y ordenar"; }
+    $("hoja").hidden = $("hoja-velo").hidden = !abre;
+    document.body.classList.toggle("hoja-abierta", abre);
+    $("filtrar").setAttribute("aria-expanded", abre);
+    if (abre) { ultimoFoco = document.activeElement; ($("hoja").querySelector(solo ? '[data-sec="' + solo + '"] button' : "#ver") || $("ver")).focus({ preventScroll: true }); }
+    else { if (ultimoFoco) ultimoFoco.focus({ preventScroll: true }); arriba(); }
+  }
+  $("filtrar").addEventListener("click", function () { hoja(true); });
+  $("hoja-velo").addEventListener("click", function () { hoja(false); });
+  $("ver").addEventListener("click", function () { hoja(false); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !$("hoja").hidden) hoja(false); });
+  $("borrar").addEventListener("click", borrarTodo);
+  $("orden-h").addEventListener("click", function (e) {
+    var b = e.target.closest("button"); if (!b) return;
+    f.orden = b.dataset.v; $("orden").value = f.orden; mostrar = PAGINA; pintar();
+  });
+  $("tipos-h").addEventListener("click", function (e) {
+    var b = e.target.closest("button"); if (!b) return;
+    f.tipo = b.dataset.t; mostrar = PAGINA;
+    document.querySelectorAll("#tipos .tipo").forEach(function (x) { x.setAttribute("aria-pressed", x.dataset.t === f.tipo); });
+    pintar();
+  });
+  $("stock-h").addEventListener("change", function () { f.stock = this.checked; $("f-stock").checked = f.stock; mostrar = PAGINA; pintar(); });
 
   function arriba() { var s = $("productos"); if (s.getBoundingClientRect().top < 0) s.scrollIntoView({ block: "start" }); }
   $("temas").addEventListener("click", function (e) {
