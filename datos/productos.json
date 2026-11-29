@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-27T14:17:58+00:00",
+ "actualizado": "2026-11-29T00:22:49+00:00",
  "tiendas": {
   "todoconsolas": {
    "nombre": "Todo Consolas",
@@ -12,23 +12,146 @@
  },
  "productos": [
   {
-   "id": "Pokémon|Blíster|caos creciente|EN",
+   "id": "Pokémon|Baraja|mega lucario ex|EN",
    "juego": "Pokémon",
-   "tipo": "Blíster",
-   "coleccion": "Caos Creciente",
+   "tipo": "Baraja",
+   "coleccion": "Mega Lucario EX",
    "idioma": "EN",
-   "nombre": "Blister Caos Creciente Pokemon TCG (EN)",
-   "img": "https://images.todoconsolas.com/specific_photos/1600/279650-specific_photo1.jpg?20261001083927",
+   "nombre": "Baraja de Combate Mega Lucario EX Pokemon TCG (EN)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/279651-specific_photo1.jpg?20261001083709",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 13.28,
+     "envio": 23.64,
+     "total": 36.92,
+     "url": "https://www.ebay.es/itm/336698629627?_skw=Pok%C3%A9mon+Mega+Lucario+EX+Baraja&hash=item4e64cd5dfb%3Ag%3AILYAAeSwFuJqXhNq&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "stock": true,
+     "titulo": "Mazo de batalla de la Liga de JCC Pokémon Mega Lucario ex baraja de 60 cartas lámina inglesa 2024"
+    },
+    {
+     "tienda": "todoconsolas",
+     "precio": 36.95,
+     "envio": 0.0,
+     "total": 36.95,
+     "url": "https://www.awin1.com/pclick.php?p=46203893037&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 24.9,
+     "envio": 23.58,
+     "total": 48.48,
+     "url": "https://www.ebay.es/itm/920010256441?_skw=Pok%C3%A9mon+Mega+Lucario+EX+Baraja&hash=itemd634e27039%3Ag%3ApPgAAeSwOoxqw6Uk&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7ntPwFQMwlgewdE8%2B3OwZflie04hrENyuQ4TMUojBDqFCDN5K8zpLcAiFGILcvtDf%2Bjx%2FX9FLwf1U6%2BRn5f7nZ5tVg6RrGOkPDW21kycNzr2IvZVl59UqlFOm1O%2Bz6gyjKKBk7ZnLmXB7OW6MWkwC%2FA8m%2BsFkwUW8sFRxuVq9ruUjwMCRi6RMRUe8zMnhy08BWi4sbBX3%2BrQwWz60%2B9uUN2Rp8yzwffDbA%2B%2BaagXKiJaP3OoMJBdLnRkQt1Qu45fSg44%2BlTPLPAT2teYxYldccpMKHzT5%2FgtOK8gZbP%2BS76hm%2FU7BtJ12gqQ9Gn9G%2BU4JQ%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "stock": true,
+     "titulo": "Mazo de Batalla Liga Pokémon Mega Lucario ex Inglés 60 Cartas Edades 6+"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 39.99,
+     "envio": 23.99,
+     "total": 63.98,
+     "url": "https://www.ebay.es/itm/278398186907?_skw=Pok%C3%A9mon+Mega+Lucario+EX+Baraja&hash=item40d1d3359b%3Ag%3ASOoAAeSw1AlqskxT&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "stock": true,
+     "titulo": "Pokemon TCG Mega Lucario ex League Battle Deck Inglés ES Nuevo EMBALAJE ORIGINAL Pokémon"
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Baraja|mega lucario ex|ES",
+   "juego": "Pokémon",
+   "tipo": "Baraja",
+   "coleccion": "Mega Lucario EX",
+   "idioma": "ES",
+   "nombre": "Baraja de Combate Mega Lucario EX Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/279649-specific_photo1.jpg?20261001083339",
    "sobres": null,
    "ofertas": [
     {
      "tienda": "todoconsolas",
-     "precio": 15.95,
+     "precio": 36.95,
      "envio": 0.0,
-     "total": 15.95,
-     "url": "https://www.awin1.com/pclick.php?p=46203893014&a=3149016&m=106903",
+     "total": 36.95,
+     "url": "https://www.awin1.com/pclick.php?p=46203889739&a=3149016&m=106903",
      "stock": true,
      "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 28.98,
+     "envio": 16.77,
+     "total": 45.75,
+     "url": "https://www.ebay.es/itm/406999666311?_skw=Pok%C3%A9mon+Mega+Lucario+EX+Baraja&hash=item5ec3120e87%3Ag%3Avv0AAeSwUMpqLphT&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "stock": true,
+     "titulo": "JCC Pokémon: Mega Lucario ex League Battle Deck nuevo"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 34.95,
+     "envio": 14.99,
+     "total": 49.94,
+     "url": "https://www.ebay.es/itm/298441276649?_skw=Pok%C3%A9mon+Mega+Lucario+EX+Baraja&hash=item457c7c7ce9%3Ag%3A91AAAeSwtkVq5FMY&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "stock": true,
+     "titulo": "Pokémon - Liga Lucha Deck: Mega Lucario ex"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 44.25,
+     "envio": 15.58,
+     "total": 59.83,
+     "url": "https://www.ebay.es/itm/880003012145?_skw=Pok%C3%A9mon+Mega+Lucario+EX+Baraja&hash=itemcce4445631%3Ag%3AXOYAAeSw80RqJN49&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "stock": true,
+     "titulo": "Mega Lucario Ex + Hariyama Pokemon TCG - Mazo Prefabricado Listo para Torneo"
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Blíster|corona astral|ES",
+   "juego": "Pokémon",
+   "tipo": "Blíster",
+   "coleccion": "Corona Astral",
+   "idioma": "ES",
+   "nombre": "Blister Corona Astral Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/252176-specific_photo1.jpg?20251118161925",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 9.5,
+     "envio": 10.89,
+     "total": 20.39,
+     "url": "https://www.ebay.es/itm/336281219347?_skw=Pok%C3%A9mon+Corona+Astral+Bl%C3%ADster&hash=item4e4bec3113%3Ag%3A1SYAAeSw4KVoicLM&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kFOpntC5xe9PNbbKYY6FhwYsn4NIYVnrUKQiVxWUL99jb%2Fgl7LJz0WNAPwNCL0kA8LbJrvfegOndaiWMCBSgZf41Lzrh5dCpTQWMVaYPJMeN1YOE332uSlzopQl6HDTGktsk%2BMqufDgQGjvGsZOz9MkGFwZcNzCNWPlYydFDdW4tyY%2Fj3C7XNp9ncU%2FnF2cwVYyVuI1%2Bu9aKkv4XiY3xpZxWnoz0jBKR4db7RIVkba%2FKAvyork1vno58JS9geDg26ygkOJP0si0XVQky7zOrQT%2Fi0qsZuezozramGQJQZth8HCwZ9bPKba4UhWBcNu0xo%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "stock": true,
+     "titulo": "Pokémon Corona Astral STELLAR CORONA PREMIUM CHECKLANE BLISTER Moneda Dragonita"
+    },
+    {
+     "tienda": "todoconsolas",
+     "precio": 22.95,
+     "envio": 0.0,
+     "total": 22.95,
+     "url": "https://www.awin1.com/pclick.php?p=43234163013&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 21.89,
+     "envio": 14.9,
+     "total": 36.79,
+     "url": "https://www.ebay.es/itm/358715941262?_skw=Pok%C3%A9mon+Corona+Astral+Bl%C3%ADster&hash=item538522e18e%3Ag%3AaXEAAeSwvcdrCmGP&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lmFvuDyqIFlvhvaAb%2BM319ciBj14YPs8OH7gPexh86ZJyPuHswiorP00g5sKBzM5gVI4aXAglklSzurKaeafL4BsV3zYIh8JF9udj7rbbJY7D76QmQ6x0lgd0JtV6d6Vb5oO2%2FMvjPc9jbhLBsO3uE%2FedDSft2srBex8XayAwcQVZKRt85p3MwY7HIO5PvxOF8mUIxIh6nLu50NNq3C%2Fdzt8tbLBUR%2Fa81XXMMMwixEhf6yp%2FowdW8VEEcmgUVdfjEaGK%2Bbz5ZBxbaki93vxdiv5gcvIHgmH1g1xj0VXCs0s8KcqnM%2FcMP2ZAV0n1%2Fnqw%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "stock": true,
+     "titulo": "Pokémon-Escarlata y Violeta Corona Astral SCR Latias Blister 3 Sobres (ES)"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 21.89,
+     "envio": 14.9,
+     "total": 36.79,
+     "url": "https://www.ebay.es/itm/358715941299?_skw=Pok%C3%A9mon+Corona+Astral+Bl%C3%ADster&hash=item538522e1b3%3Ag%3ArosAAeSwrkBrCmGK&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "stock": true,
+     "titulo": "Pokémon-Escarlata y Violeta Corona Astral SCR Tinkaton Blister 3 Bustos (ES)"
     }
    ]
   },
@@ -43,6 +166,15 @@
    "sobres": null,
    "ofertas": [
     {
+     "tienda": "ebay",
+     "precio": 18.0,
+     "envio": 8.0,
+     "total": 26.0,
+     "url": "https://www.ebay.es/itm/407293260570?_skw=Pok%C3%A9mon+Dominio+Delta+Bl%C3%ADster&hash=item5ed491f31a%3Ag%3Amc0AAeSwEY5q0VEo&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "stock": true,
+     "titulo": "Pokémon Dominio Delta - Blister 3 sobres + Promoción - Preventa 6/11 - TI"
+    },
+    {
      "tienda": "todoconsolas",
      "precio": 29.95,
      "envio": 0.0,
@@ -53,12 +185,69 @@
     },
     {
      "tienda": "ebay",
-     "precio": 52.25,
-     "envio": 6.95,
-     "total": 59.2,
-     "url": "https://www.ebay.es/itm/128200341324?_skw=Pok%C3%A9mon+Dominio+Delta+Sobre&hash=item1dd955f74c:i:128200341324",
+     "precio": 24.9,
+     "envio": 19.0,
+     "total": 43.9,
+     "url": "https://www.ebay.es/itm/168835739163?_skw=Pok%C3%A9mon+Dominio+Delta+Bl%C3%ADster&hash=item274f64ee1b%3Ag%3ARZcAAeSwsYZq6jMa&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
      "stock": true,
-     "titulo": "Blister 3 Sobres Cartas Megaevolucion Dominio Delta Pokemon"
+     "titulo": "POKÉMON MEGAEVOLUTION DOMINIO DELTA - BLÍSTER 3 SOBRES"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 24.9,
+     "envio": 19.0,
+     "total": 43.9,
+     "url": "https://www.ebay.es/itm/168835739163?_skw=Pok%C3%A9mon+Dominio+Delta+Sobre&hash=item274f64ee1b%3Ag%3ARZcAAeSwsYZq6jMa&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "stock": true,
+     "titulo": "POKÉMON MEGAEVOLUTION DOMINIO DELTA - BLÍSTER 3 SOBRES"
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Blíster|fuerzas temporales|ES",
+   "juego": "Pokémon",
+   "tipo": "Blíster",
+   "coleccion": "Fuerzas Temporales",
+   "idioma": "ES",
+   "nombre": "Blister Fuerzas Temporales Pokemon TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/252178-specific_photo1.jpg?20251118162405",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 19.95,
+     "envio": 0.0,
+     "total": 19.95,
+     "url": "https://www.awin1.com/pclick.php?p=43234162878&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 12.29,
+     "envio": 15.36,
+     "total": 27.65,
+     "url": "https://www.ebay.es/itm/840088928444?_skw=Pok%C3%A9mon+Fuerzas+Temporales+Bl%C3%ADster&hash=itemc39933c0bc%3Ag%3ABLgAAeSwY1hq6f9A&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "stock": true,
+     "titulo": "Pokemon Escarlata y Violeta: Fuerzas Temporales Blister Booster Pack BELLIBOLT con Moneda"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 10.23,
+     "envio": 20.89,
+     "total": 31.12,
+     "url": "https://www.ebay.es/itm/236864360870?_skw=Pok%C3%A9mon+Fuerzas+Temporales+Bl%C3%ADster&hash=item37263751a6%3Ag%3AE04AAeSwbMNqJbgo&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "stock": true,
+     "titulo": "Pack Blister Pokémon Fuerzas Temporales - Promoción Carvanha y Moneda - Nuevo Precintado - ¡Como Nuevo!"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 12.16,
+     "envio": 20.95,
+     "total": 33.11,
+     "url": "https://www.ebay.es/itm/236864277522?_skw=Pok%C3%A9mon+Fuerzas+Temporales+Bl%C3%ADster&hash=item3726360c12%3Ag%3AW4AAAeSwv8dqJan0&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "stock": true,
+     "titulo": "JCC Pokémon Fuerzas Temporales Blister Pack Bellibolt Promo Booster 10 Cartas 6+"
     }
    ]
   },
@@ -83,10 +272,10 @@
     },
     {
      "tienda": "ebay",
-     "precio": 39.7,
-     "envio": 15.41,
-     "total": 55.11,
-     "url": "https://www.ebay.es/itm/147393382140?_skw=Pok%C3%A9mon+Fuerzas+Temporales+Bundle&hash=item22515486fc:g:8ZoAAeSw7ldrBd8R",
+     "precio": 39.82,
+     "envio": 15.45,
+     "total": 55.27,
+     "url": "https://www.ebay.es/itm/147393382140?_skw=Pok%C3%A9mon+Fuerzas+Temporales+Bundle&hash=item22515486fc%3Ag%3A8ZoAAeSw7ldrBd8R&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
      "stock": true,
      "titulo": "Pokemon TCG ESPAÑOL Escarlata y Violeta Fuerzas Temporales Booster Bundle"
     }
@@ -107,7 +296,7 @@
      "precio": 30.61,
      "envio": 0.0,
      "total": 30.61,
-     "url": "https://www.ebay.es/itm/880143143915?_skw=Pok%C3%A9mon+Cyclizar+EX+Colecci%C3%B3n&hash=itemccec9e93eb:g:UEMAAeSwvPRrAtTd",
+     "url": "https://www.ebay.es/itm/880143143915?_skw=Pok%C3%A9mon+Cyclizar+EX+Colecci%C3%B3n&hash=itemccec9e93eb%3Ag%3AUEMAAeSwvPRrAtTd&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
      "stock": true,
      "titulo": "Pokémon: Colección Cyclizar ex"
     },
@@ -137,7 +326,7 @@
      "precio": 29.99,
      "envio": 5.99,
      "total": 35.98,
-     "url": "https://www.ebay.es/itm/267496590829?_skw=Pok%C3%A9mon+Houndstone+EX+Colecci%C3%B3n&hash=item3e480a0ded:g:USAAAeSw5aJpLO4A",
+     "url": "https://www.ebay.es/itm/267496590829?_skw=Pok%C3%A9mon+Houndstone+EX+Colecci%C3%B3n&hash=item3e480a0ded%3Ag%3AUSAAAeSw5aJpLO4A&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
      "stock": true,
      "titulo": "Colección Houndstone ex | JCC Pokémon TCG | Español | 290-50527"
     },
@@ -163,6 +352,24 @@
    "sobres": null,
    "ofertas": [
     {
+     "tienda": "ebay",
+     "precio": 53.11,
+     "envio": 21.97,
+     "total": 75.08,
+     "url": "https://www.ebay.es/itm/366702796838?_skw=Pok%C3%A9mon+Mega+Greninja+EX+Colecci%C3%B3n&hash=item556130a026%3Ag%3AGmoAAeSwm%7EFqvaEf&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "stock": true,
+     "titulo": "JCC Pokémon Mega Greninja EX Colección Premium"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 47.57,
+     "envio": 28.15,
+     "total": 75.72,
+     "url": "https://www.ebay.es/itm/800978608487?_skw=Pok%C3%A9mon+Mega+Greninja+EX+Colecci%C3%B3n&hash=itemba7e0ba167%3Ag%3A91UAAeSwAe9q5TAa&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "stock": true,
+     "titulo": "Pokemon Mega Greninja EX Colección Premium 8 Paquetes - NUEVO + SE ENVÍA AL DÍA SIGUIENTE"
+    },
+    {
      "tienda": "todoconsolas",
      "precio": 79.95,
      "envio": 0.0,
@@ -173,12 +380,12 @@
     },
     {
      "tienda": "ebay",
-     "precio": 64.84,
-     "envio": 19.99,
-     "total": 84.83,
-     "url": "https://www.ebay.es/itm/407327831469?_skw=Pok%C3%A9mon+Mega+Greninja+EX+Colecci%C3%B3n&hash=item5ed6a175ad:g:0TgAAeSwDZlrAlmj",
+     "precio": 49.79,
+     "envio": 31.62,
+     "total": 81.41,
+     "url": "https://www.ebay.es/itm/960180614068?_skw=Pok%C3%A9mon+Mega+Greninja+EX+Colecci%C3%B3n&hash=itemdf8f3973b4%3Ag%3AU4EAAeSwrJZq8773&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
      "stock": true,
-     "titulo": "Colección Premium Lenticular Mega Greninja ex POKEMON TCG"
+     "titulo": "JCC Pokémon Mega Greninja EX Colección Premium Inglés 2016 Promo Greninja"
     }
    ]
   },
@@ -206,9 +413,27 @@
      "precio": 49.49,
      "envio": 20.0,
      "total": 69.49,
-     "url": "https://www.ebay.es/itm/236510062594?_skw=Pok%C3%A9mon+Mega+Venusaur+EX+Colecci%C3%B3n&hash=item3711192802:g:WWgAAeSwlfxpMqeC",
+     "url": "https://www.ebay.es/itm/236510062594?_skw=Pok%C3%A9mon+Mega+Venusaur+EX+Colecci%C3%B3n&hash=item3711192802%3Ag%3AWWgAAeSwlfxpMqeC&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
      "stock": true,
      "titulo": "Pokémon - Colección Mega Venusaur EX"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 55.0,
+     "envio": 15.0,
+     "total": 70.0,
+     "url": "https://www.ebay.es/itm/287662815541?_skw=Pok%C3%A9mon+Mega+Venusaur+EX+Colecci%C3%B3n&hash=item42fa0a3935%3Ag%3Aq9QAAeSwGj5q2ITy&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "stock": true,
+     "titulo": "POKEMON - COLECCIÓN PREMIUM MEGA VENUSAUR EX"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 85.38,
+     "envio": 19.99,
+     "total": 105.37,
+     "url": "https://www.ebay.es/itm/398294129447?_skw=Pok%C3%A9mon+Mega+Venusaur+EX+Colecci%C3%B3n&hash=item5cbc2e1b27%3Ag%3Av6cAAeSwmE9qgmMv&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "stock": true,
+     "titulo": "JCC Pokémon Mega Venusaur EX Premium Collection"
     }
    ]
   },
@@ -227,9 +452,27 @@
      "precio": 49.49,
      "envio": 20.0,
      "total": 69.49,
-     "url": "https://www.ebay.es/itm/236804666236?_skw=Pok%C3%A9mon+Mega+Zygarde+EX+Colecci%C3%B3n&hash=item3722a8737c:g:ONQAAeSwBi5p-h1d",
+     "url": "https://www.ebay.es/itm/236804666236?_skw=Pok%C3%A9mon+Mega+Zygarde+EX+Colecci%C3%B3n&hash=item3722a8737c%3Ag%3AONQAAeSwBi5p-h1d&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
      "stock": true,
      "titulo": "Pokémon Colección Premium Mega Zygarde-EX, Edición Coleccionistas 2025"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 60.0,
+     "envio": 9.99,
+     "total": 69.99,
+     "url": "https://www.ebay.es/itm/287190958853?_skw=Pok%C3%A9mon+Mega+Zygarde+EX+Colecci%C3%B3n&hash=item42ddea4305%3Ag%3AawsAAeSwz6BprvNF&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "stock": true,
+     "titulo": "POKEMON Mega Evolution Mega Zygarde ex colección premium - INGLÉS INGLÉS INGLÉS"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 61.9,
+     "envio": 13.5,
+     "total": 75.4,
+     "url": "https://www.ebay.es/itm/358529007281?_skw=Pok%C3%A9mon+Mega+Zygarde+EX+Colecci%C3%B3n&hash=item5379fe7eb1%3Ag%3AD7MAAeSwzrlp%7EF%7Ee&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "stock": true,
+     "titulo": "Pokémon Mega Zygarde Ex Premium Collection Eng Inglés ENVÍO RÁPIDO"
     },
     {
      "tienda": "todoconsolas",
@@ -266,9 +509,27 @@
      "precio": 64.99,
      "envio": 1.99,
      "total": 66.98,
-     "url": "https://www.ebay.es/itm/267852181302?_skw=Pok%C3%A9mon+Torneo+Colecci%C3%B3n&hash=item3e5d3bef36:g:VAYAAeSwo~Jppghv",
+     "url": "https://www.ebay.es/itm/267852181302?_skw=Pok%C3%A9mon+Torneo+Colecci%C3%B3n&hash=item3e5d3bef36%3Ag%3AVAYAAeSwo%7EJppghv&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
      "stock": true,
      "titulo": "Colección torneo prémium Lylia | JCC Pokémon TCG | Español | 100-10407"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 71.39,
+     "envio": 14.9,
+     "total": 86.29,
+     "url": "https://www.ebay.es/itm/358778173715?_skw=Pok%C3%A9mon+Torneo+Colecci%C3%B3n&hash=item5388d87913%3Ag%3A70QAAeSwUV5q6r-Q&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "stock": true,
+     "titulo": "Colección Pokémon Torneo Premium Sofora (IT)"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 82.39,
+     "envio": 14.9,
+     "total": 97.29,
+     "url": "https://www.ebay.es/itm/358911420146?_skw=Pok%C3%A9mon+Torneo+Colecci%C3%B3n&hash=item5390c9a6f2%3Ag%3A8Y0AAeSwoD1q%7E9XE&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "stock": true,
+     "titulo": "Colección Pokémon Torneo Premium Mary (IT)"
     }
    ]
   },
@@ -296,7 +557,7 @@
      "precio": 32.99,
      "envio": 5.99,
      "total": 38.98,
-     "url": "https://www.ebay.es/itm/267511702119?_skw=Pok%C3%A9mon+Zacian+EX+Paul+Colecci%C3%B3n&hash=item3e48f0a267:g:~5MAAeSwR6BpPqya",
+     "url": "https://www.ebay.es/itm/267511702119?_skw=Pok%C3%A9mon+Zacian+EX+Paul+Colecci%C3%B3n&hash=item3e48f0a267%3Ag%3A%7E5MAAeSwR6BpPqya&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
      "stock": true,
      "titulo": "Colección Zacian ex de Paul | JCC Pokémon TCG | Español 100-10162 : C : ES : 45"
     }
@@ -313,11 +574,20 @@
    "sobres": 9,
    "ofertas": [
     {
+     "tienda": "todoconsolas",
+     "precio": 59.95,
+     "envio": 0.0,
+     "total": 59.95,
+     "url": "https://www.awin1.com/pclick.php?p=46680820381&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    },
+    {
      "tienda": "ebay",
      "precio": 70.0,
      "envio": 15.0,
      "total": 85.0,
-     "url": "https://www.ebay.es/itm/860148025528?_skw=Pok%C3%A9mon+Dominio+Delta+elite+trainer+box&hash=itemc844d148b8:g:lCkAAeSwQrtq-qgk",
+     "url": "https://www.ebay.es/itm/860148025528?_skw=Pok%C3%A9mon+Dominio+Delta+elite+trainer+box&hash=itemc844d148b8%3Ag%3AlCkAAeSwQrtq-qgk&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
      "stock": true,
      "titulo": "Pokémon ETB Dominio Delta Español Sellada | Elite Trainer Box | Megaevolución"
     },
@@ -326,7 +596,7 @@
      "precio": 83.0,
      "envio": 5.5,
      "total": 88.5,
-     "url": "https://www.ebay.es/itm/287752664572?_skw=Pok%C3%A9mon+Dominio+Delta+elite+trainer+box&hash=item42ff6535fc:g:WfUAAeSwgNBrBFAd",
+     "url": "https://www.ebay.es/itm/287752664572?_skw=Pok%C3%A9mon+Dominio+Delta+elite+trainer+box&hash=item42ff6535fc%3Ag%3AWfUAAeSwgNBrBFAd&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
      "stock": true,
      "titulo": "Pokémon ETB Dominio Delta Español Sellada | Elite Trainer Box | Megaevolución"
     },
@@ -335,18 +605,9 @@
      "precio": 80.0,
      "envio": 14.99,
      "total": 94.99,
-     "url": "https://www.ebay.es/itm/377635503367?_skw=Pok%C3%A9mon+Dominio+Delta+elite+trainer+box&hash=item57ecd47d07:g:MYcAAeSws~hq81kd",
+     "url": "https://www.ebay.es/itm/377635503367?_skw=Pok%C3%A9mon+Dominio+Delta+elite+trainer+box&hash=item57ecd47d07%3Ag%3AMYcAAeSws%7Ehq81kd&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
      "stock": true,
      "titulo": "Pokémon ETB Dominio Delta Español Sellada | Elite Trainer Box | Megaevolución"
-    },
-    {
-     "tienda": "todoconsolas",
-     "precio": 59.95,
-     "envio": 0.0,
-     "total": 59.95,
-     "url": "https://www.awin1.com/pclick.php?p=46680820381&a=3149016&m=106903",
-     "stock": false,
-     "titulo": null
     }
    ]
   },
@@ -374,7 +635,7 @@
      "precio": 41.99,
      "envio": 5.99,
      "total": 47.98,
-     "url": "https://www.ebay.es/itm/267492380508?_skw=Pok%C3%A9mon+2025+Lata&hash=item3e47c9cf5c:g:E80AAeSwHWhpJ7Ss",
+     "url": "https://www.ebay.es/itm/267492380508?_skw=Pok%C3%A9mon+2025+Lata&hash=item3e47c9cf5c%3Ag%3AE80AAeSwHWhpJ7Ss&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
      "stock": true,
      "titulo": "Lata Leyendas Azules | Dialga ex o Kyogre ex | JCC Pokémon | Español | 100-10144"
     },
@@ -383,9 +644,135 @@
      "precio": 41.99,
      "envio": 5.99,
      "total": 47.98,
-     "url": "https://www.ebay.es/itm/267492380508?_skw=Pok%C3%A9mon+Leyendas+Azules+Lata&hash=item3e47c9cf5c:g:E80AAeSwHWhpJ7Ss",
+     "url": "https://www.ebay.es/itm/267492380508?_skw=Pok%C3%A9mon+Leyendas+Azules+Lata&hash=item3e47c9cf5c%3Ag%3AE80AAeSwHWhpJ7Ss&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
      "stock": true,
      "titulo": "Lata Leyendas Azules | Dialga ex o Kyogre ex | JCC Pokémon | Español | 100-10144"
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Lata|mega charizard|LAT",
+   "juego": "Pokémon",
+   "tipo": "Lata",
+   "coleccion": "Mega Charizard",
+   "idioma": "LAT",
+   "nombre": "Lata Mega Charizard Pokemon TCG (LAT)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/279646-specific_photo1.jpg?20260930135006",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 39.95,
+     "envio": 0.0,
+     "total": 39.95,
+     "url": "https://www.awin1.com/pclick.php?p=46203893019&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 67.44,
+     "envio": 17.69,
+     "total": 85.13,
+     "url": "https://www.ebay.es/itm/377564671653?_skw=Pok%C3%A9mon+Mega+Charizard+Lata&hash=item57e89baea5%3Ag%3APhMAAeSwnMhqzO76&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "stock": true,
+     "titulo": "Pokemon Mega Charizard Tin"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 71.92,
+     "envio": 16.32,
+     "total": 88.24,
+     "url": "https://www.ebay.es/itm/860155403388?_skw=Pok%C3%A9mon+Mega+Charizard+Lata&hash=itemc84541dc7c%3Ag%3AeMEAAeSwFJpq%7EcLf&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "stock": true,
+     "titulo": "Pokemon 2026 - Lata - Black Star Promo - #029 Mega Charizard X ex - PSA 10"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 89.31,
+     "envio": 0.0,
+     "total": 89.31,
+     "url": "https://www.ebay.es/itm/920188143600?_skw=Pok%C3%A9mon+Mega+Charizard+Lata&hash=itemd63f7cc7f0%3Ag%3As0kAAeSwAd5rCHRB&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "stock": true,
+     "titulo": "x2 Pokémon TCG: Mega Charizard ex Tin Set Bundle (One of each X + Y) New/Sealed"
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Lata|slashing legends|EN",
+   "juego": "Pokémon",
+   "tipo": "Lata",
+   "coleccion": "Slashing Legends",
+   "idioma": "EN",
+   "nombre": "Lata Slashing Legends Pokemon TCG (EN)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/257136-specific_photo1.jpg?20260119084239",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 27.95,
+     "envio": 0.0,
+     "total": 27.95,
+     "url": "https://www.awin1.com/pclick.php?p=43751917470&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 46.37,
+     "envio": 19.06,
+     "total": 65.43,
+     "url": "https://www.ebay.es/itm/267838976323?_skw=Pok%C3%A9mon+Slashing+Legends+Lata&hash=item3e5c727143%3Ag%3A04IAAeSwl2Jq8j48&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lISx2ZlpucEvbz0j%2B6Yi9Y%2BTxgXU1Gz%2BMeYEbTSaLYg3zIod4%2FNY0uhqex9ZHEQGUYJZUmXUfd%2By7lZJkjDiGttGbCkYzQ9YBx5y72%2Bkmq5pQORjHRX8Ny%2BFlGpp4WCkIO4yaiFyAnhifmf3Y2wVGapdrNNbYzf%2Bt5ZczmnG3xAJuMAXeFE1AkViGQCm89xx9QkiTpDpcReLNOLjBw7HF5c4%2Fv3oTYZLcwcIZcPft%2FoI9sjFQ9jnub16ciZ6L%2Bfb2FK3%2B5LyDzfdDY7GkZYT%2F3YlGrqOV013X6iDcywhKk1rECyVa1FAt8BQJfurjaRNU%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "stock": true,
+     "titulo": "Juego de cartas coleccionables Pokémon Slashing Legends Tin Zacian y Koraidon inglés 40 cartas 2025"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 38.73,
+     "envio": 29.53,
+     "total": 68.26,
+     "url": "https://www.ebay.es/itm/278390540385?_skw=Pok%C3%A9mon+Slashing+Legends+Lata&hash=item40d15e8861%3Ag%3AX4wAAeSwJMFqruEj&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "stock": true,
+     "titulo": "JCC Pokémon Slashing Legends Koraidon EX Coleccionistas Lata 5 Booster Pack Eng 2023"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 37.61,
+     "envio": 31.67,
+     "total": 69.28,
+     "url": "https://www.ebay.es/itm/257612554981?_skw=Pok%C3%A9mon+Slashing+Legends+Lata&hash=item3bfae7a2e5%3Ag%3AH4cAAeSwJxVqToup&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "stock": true,
+     "titulo": "Pokémon Slashing Legends Tin [Koraidon ex]"
+    }
+   ]
+  },
+  {
+   "id": "Pokémon|Lata|team rocket|LAT",
+   "juego": "Pokémon",
+   "tipo": "Lata",
+   "coleccion": "Team Rocket",
+   "idioma": "LAT",
+   "nombre": "Lata Team Rocket Pokemon TCG (LAT)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/257137-specific_photo1.jpg?20260119084410",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 29.95,
+     "envio": 0.0,
+     "total": 29.95,
+     "url": "https://www.awin1.com/pclick.php?p=46680819537&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 50.56,
+     "envio": 15.12,
+     "total": 65.68,
+     "url": "https://www.ebay.es/itm/960153713476?_skw=Pok%C3%A9mon+Team+Rocket+Lata&hash=itemdf8d9efb44%3Ag%3ArV8AAeSwQqFq60kE&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "stock": true,
+     "titulo": "JCC Pokémon Team Rocket’s Persian Ex Tin Nuevo Precintado"
     }
    ]
   },
@@ -405,48 +792,6 @@
      "envio": 0.0,
      "total": 34.95,
      "url": "https://www.awin1.com/pclick.php?p=45406292159&a=3149016&m=106903",
-     "stock": false,
-     "titulo": null
-    }
-   ]
-  },
-  {
-   "id": "Pokémon|Baraja|mega lucario ex|EN",
-   "juego": "Pokémon",
-   "tipo": "Baraja",
-   "coleccion": "Mega Lucario EX",
-   "idioma": "EN",
-   "nombre": "Baraja de Combate Mega Lucario EX Pokemon TCG (EN)",
-   "img": "https://images.todoconsolas.com/specific_photos/1600/279651-specific_photo1.jpg?20261001083709",
-   "sobres": null,
-   "ofertas": [
-    {
-     "tienda": "todoconsolas",
-     "precio": 36.95,
-     "envio": 0.0,
-     "total": 36.95,
-     "url": "https://www.awin1.com/pclick.php?p=46203893037&a=3149016&m=106903",
-     "stock": true,
-     "titulo": null
-    }
-   ]
-  },
-  {
-   "id": "Pokémon|Baraja|mega lucario ex|ES",
-   "juego": "Pokémon",
-   "tipo": "Baraja",
-   "coleccion": "Mega Lucario EX",
-   "idioma": "ES",
-   "nombre": "Baraja de Combate Mega Lucario EX Pokemon TCG (ES)",
-   "img": "https://images.todoconsolas.com/specific_photos/1600/279649-specific_photo1.jpg?20261001083339",
-   "sobres": null,
-   "ofertas": [
-    {
-     "tienda": "todoconsolas",
-     "precio": 36.95,
-     "envio": 0.0,
-     "total": 36.95,
-     "url": "https://www.awin1.com/pclick.php?p=46203889739&a=3149016&m=106903",
      "stock": true,
      "titulo": null
     }
@@ -495,21 +840,21 @@
    ]
   },
   {
-   "id": "Pokémon|Blíster|corona astral|ES",
+   "id": "Pokémon|Blíster|caos creciente|EN",
    "juego": "Pokémon",
    "tipo": "Blíster",
-   "coleccion": "Corona Astral",
-   "idioma": "ES",
-   "nombre": "Blister Corona Astral Pokemon TCG (ES)",
-   "img": "https://images.todoconsolas.com/specific_photos/1600/252176-specific_photo1.jpg?20251118161925",
+   "coleccion": "Caos Creciente",
+   "idioma": "EN",
+   "nombre": "Blister Caos Creciente Pokemon TCG (EN)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/279650-specific_photo1.jpg?20261001083927",
    "sobres": null,
    "ofertas": [
     {
      "tienda": "todoconsolas",
-     "precio": 22.95,
+     "precio": 15.95,
      "envio": 0.0,
-     "total": 22.95,
-     "url": "https://www.awin1.com/pclick.php?p=43234163013&a=3149016&m=106903",
+     "total": 15.95,
+     "url": "https://www.awin1.com/pclick.php?p=46203893014&a=3149016&m=106903",
      "stock": true,
      "titulo": null
     }
@@ -558,27 +903,6 @@
    ]
   },
   {
-   "id": "Pokémon|Blíster|fuerzas temporales|ES",
-   "juego": "Pokémon",
-   "tipo": "Blíster",
-   "coleccion": "Fuerzas Temporales",
-   "idioma": "ES",
-   "nombre": "Blister Fuerzas Temporales Pokemon TCG (ES)",
-   "img": "https://images.todoconsolas.com/specific_photos/1600/252178-specific_photo1.jpg?20251118162405",
-   "sobres": null,
-   "ofertas": [
-    {
-     "tienda": "todoconsolas",
-     "precio": 19.95,
-     "envio": 0.0,
-     "total": 19.95,
-     "url": "https://www.awin1.com/pclick.php?p=43234162878&a=3149016&m=106903",
-     "stock": true,
-     "titulo": null
-    }
-   ]
-  },
-  {
    "id": "Pokémon|Blíster|heroes ascendentes|LAT",
    "juego": "Pokémon",
    "tipo": "Blíster",
@@ -595,27 +919,6 @@
      "total": 27.95,
      "url": "https://www.awin1.com/pclick.php?p=45182736323&a=3149016&m=106903",
      "stock": true,
-     "titulo": null
-    }
-   ]
-  },
-  {
-   "id": "Pokémon|Blíster|mascarada crepuscular|ES",
-   "juego": "Pokémon",
-   "tipo": "Blíster",
-   "coleccion": "Mascarada Crepuscular",
-   "idioma": "ES",
-   "nombre": "Blister Mascarada Crepuscular Pokemon TCG (ES)",
-   "img": "https://images.todoconsolas.com/specific_photos/1600/252172-specific_photo1.jpg?20251118160319",
-   "sobres": null,
-   "ofertas": [
-    {
-     "tienda": "todoconsolas",
-     "precio": 19.95,
-     "envio": 0.0,
-     "total": 19.95,
-     "url": "https://www.awin1.com/pclick.php?p=43234163093&a=3149016&m=106903",
-     "stock": false,
      "titulo": null
     }
    ]
@@ -657,7 +960,7 @@
      "envio": 0.0,
      "total": 19.95,
      "url": "https://www.awin1.com/pclick.php?p=45313163770&a=3149016&m=106903",
-     "stock": false,
+     "stock": true,
      "titulo": null
     }
    ]
@@ -720,7 +1023,7 @@
      "envio": 0.0,
      "total": 34.95,
      "url": "https://www.awin1.com/pclick.php?p=45406293228&a=3149016&m=106903",
-     "stock": false,
+     "stock": true,
      "titulo": null
     }
    ]
@@ -741,7 +1044,7 @@
      "envio": 0.0,
      "total": 39.95,
      "url": "https://www.awin1.com/pclick.php?p=43715878434&a=3149016&m=106903",
-     "stock": false,
+     "stock": true,
      "titulo": null
     }
    ]
@@ -825,7 +1128,7 @@
      "envio": 0.0,
      "total": 29.95,
      "url": "https://www.awin1.com/pclick.php?p=45406293252&a=3149016&m=106903",
-     "stock": false,
+     "stock": true,
      "titulo": null
     }
    ]
@@ -846,7 +1149,7 @@
      "envio": 0.0,
      "total": 34.95,
      "url": "https://www.awin1.com/pclick.php?p=45321766302&a=3149016&m=106903",
-     "stock": false,
+     "stock": true,
      "titulo": null
     }
    ]
@@ -951,7 +1254,7 @@
      "envio": 0.0,
      "total": 57.95,
      "url": "https://www.awin1.com/pclick.php?p=45406293230&a=3149016&m=106903",
-     "stock": false,
+     "stock": true,
      "titulo": null
     }
    ]
@@ -972,7 +1275,7 @@
      "envio": 0.0,
      "total": 84.95,
      "url": "https://www.awin1.com/pclick.php?p=44499520570&a=3149016&m=106903",
-     "stock": false,
+     "stock": true,
      "titulo": null
     }
    ]
@@ -1035,7 +1338,7 @@
      "envio": 0.0,
      "total": 59.95,
      "url": "https://www.awin1.com/pclick.php?p=46948445458&a=3149016&m=106903",
-     "stock": false,
+     "stock": true,
      "titulo": null
     }
    ]
@@ -1056,7 +1359,7 @@
      "envio": 0.0,
      "total": 67.95,
      "url": "https://www.awin1.com/pclick.php?p=43447684339&a=3149016&m=106903",
-     "stock": false,
+     "stock": true,
      "titulo": null
     }
    ]
@@ -1098,7 +1401,7 @@
      "envio": 0.0,
      "total": 64.95,
      "url": "https://www.awin1.com/pclick.php?p=43447684000&a=3149016&m=106903",
-     "stock": false,
+     "stock": true,
      "titulo": null
     }
    ]
@@ -1140,7 +1443,7 @@
      "envio": 0.0,
      "total": 249.95,
      "url": "https://www.awin1.com/pclick.php?p=45406288901&a=3149016&m=106903",
-     "stock": false,
+     "stock": true,
      "titulo": null
     }
    ]
@@ -1161,7 +1464,7 @@
      "envio": 0.0,
      "total": 249.95,
      "url": "https://www.awin1.com/pclick.php?p=45406293107&a=3149016&m=106903",
-     "stock": false,
+     "stock": true,
      "titulo": null
     }
    ]
@@ -1224,7 +1527,7 @@
      "envio": 0.0,
      "total": 16.95,
      "url": "https://www.awin1.com/pclick.php?p=45406293239&a=3149016&m=106903",
-     "stock": false,
+     "stock": true,
      "titulo": null
     }
    ]
@@ -1245,27 +1548,6 @@
      "envio": 0.0,
      "total": 29.95,
      "url": "https://www.awin1.com/pclick.php?p=43794319008&a=3149016&m=106903",
-     "stock": true,
-     "titulo": null
-    }
-   ]
-  },
-  {
-   "id": "Pokémon|Lata|mega charizard|LAT",
-   "juego": "Pokémon",
-   "tipo": "Lata",
-   "coleccion": "Mega Charizard",
-   "idioma": "LAT",
-   "nombre": "Lata Mega Charizard Pokemon TCG (LAT)",
-   "img": "https://images.todoconsolas.com/specific_photos/1600/279646-specific_photo1.jpg?20260930135006",
-   "sobres": null,
-   "ofertas": [
-    {
-     "tienda": "todoconsolas",
-     "precio": 39.95,
-     "envio": 0.0,
-     "total": 39.95,
-     "url": "https://www.awin1.com/pclick.php?p=46203893019&a=3149016&m=106903",
      "stock": true,
      "titulo": null
     }
@@ -1350,48 +1632,6 @@
      "envio": 0.0,
      "total": 22.95,
      "url": "https://www.awin1.com/pclick.php?p=45802842127&a=3149016&m=106903",
-     "stock": false,
-     "titulo": null
-    }
-   ]
-  },
-  {
-   "id": "Pokémon|Lata|slashing legends|EN",
-   "juego": "Pokémon",
-   "tipo": "Lata",
-   "coleccion": "Slashing Legends",
-   "idioma": "EN",
-   "nombre": "Lata Slashing Legends Pokemon TCG (EN)",
-   "img": "https://images.todoconsolas.com/specific_photos/1600/257136-specific_photo1.jpg?20260119084239",
-   "sobres": null,
-   "ofertas": [
-    {
-     "tienda": "todoconsolas",
-     "precio": 27.95,
-     "envio": 0.0,
-     "total": 27.95,
-     "url": "https://www.awin1.com/pclick.php?p=43751917470&a=3149016&m=106903",
-     "stock": false,
-     "titulo": null
-    }
-   ]
-  },
-  {
-   "id": "Pokémon|Lata|team rocket|LAT",
-   "juego": "Pokémon",
-   "tipo": "Lata",
-   "coleccion": "Team Rocket",
-   "idioma": "LAT",
-   "nombre": "Lata Team Rocket Pokemon TCG (LAT)",
-   "img": "https://images.todoconsolas.com/specific_photos/1600/257137-specific_photo1.jpg?20260119084410",
-   "sobres": null,
-   "ofertas": [
-    {
-     "tienda": "todoconsolas",
-     "precio": 29.95,
-     "envio": 0.0,
-     "total": 29.95,
-     "url": "https://www.awin1.com/pclick.php?p=46680819537&a=3149016&m=106903",
      "stock": true,
      "titulo": null
     }
@@ -1599,7 +1839,7 @@
      "envio": 0.0,
      "total": 9.95,
      "url": "https://www.awin1.com/pclick.php?p=44244511225&a=3149016&m=106903",
-     "stock": false,
+     "stock": true,
      "titulo": null
     }
    ]
@@ -1641,7 +1881,7 @@
      "envio": 0.0,
      "total": 5.95,
      "url": "https://www.awin1.com/pclick.php?p=43943637243&a=3149016&m=106903",
-     "stock": false,
+     "stock": true,
      "titulo": null
     }
    ]
@@ -1662,7 +1902,7 @@
      "envio": 0.0,
      "total": 9.95,
      "url": "https://www.awin1.com/pclick.php?p=46276899597&a=3149016&m=106903",
-     "stock": false,
+     "stock": true,
      "titulo": null
     }
    ]
@@ -1685,6 +1925,93 @@
      "url": "https://www.awin1.com/pclick.php?p=46696020096&a=3149016&m=106903",
      "stock": true,
      "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Yu-Gi-Oh!|Colección|legendary collection|EN",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Colección",
+   "coleccion": "Legendary Collection",
+   "idioma": "EN",
+   "nombre": "Coleccion Legendary Collection Yu-Gi-Oh TCG (EN)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/259117-specific_photo1.jpg?20260209162642",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 34.95,
+     "envio": 0.0,
+     "total": 34.95,
+     "url": "https://www.awin1.com/pclick.php?p=43951133904&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 38.67,
+     "envio": 23.56,
+     "total": 62.23,
+     "url": "https://www.ebay.es/itm/377578134083?_skw=Yu-Gi-Oh%21+Legendary+Collection+Colecci%C3%B3n&hash=item57e9691a43%3Ag%3AkYAAAeSw-F1q09JQ&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "stock": true,
+     "titulo": "Yu-Gi-Oh! Legendary Collection 25 Aniversario/Pack 6 Juego Completo"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 81.87,
+     "envio": 0.0,
+     "total": 81.87,
+     "url": "https://www.ebay.es/itm/336919224510?_skw=Yu-Gi-Oh%21+Legendary+Collection+Colecci%C3%B3n&hash=item4e71f360be%3Ag%3A7bkAAeSwh7RrCRk-&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "stock": true,
+     "titulo": "Yu-Gi-Oh Legendary Collection LC02 LC03 LC06 paquete sin abrir conjunto"
+    }
+   ]
+  },
+  {
+   "id": "Magic|Baraja|fallout|EN",
+   "juego": "Magic",
+   "tipo": "Baraja",
+   "coleccion": "Fallout",
+   "idioma": "EN",
+   "nombre": "Mazo de Commander Fallout Magic the Gathering TCG (EN)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/282279-specific_photo1.jpg?20261030141143",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 59.95,
+     "envio": 0.0,
+     "total": 59.95,
+     "url": "https://www.awin1.com/pclick.php?p=46680820571&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 49.65,
+     "envio": 17.21,
+     "total": 66.86,
+     "url": "https://www.ebay.es/itm/298704717353?_skw=Magic+Fallout+Baraja&hash=item458c304629%3Ag%3ATGgAAeSwbZtqtbJv&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "stock": true,
+     "titulo": "¡Ciencia! Mazo Commander Fallout Magic The Gathering Nuevo Sellado Inglés Magic The Gathering"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 46.47,
+     "envio": 28.81,
+     "total": 75.28,
+     "url": "https://www.ebay.es/itm/860146808463?_skw=Magic+Fallout+Baraja&hash=itemc844beb68f%3Ag%3AxiEAAeSwMrpq-hxs&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "stock": true,
+     "titulo": "Magic: The Gathering Universes Beyond Fallout Commander Deck Science! Dr. Li"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 69.42,
+     "envio": 13.54,
+     "total": 82.96,
+     "url": "https://www.ebay.es/itm/147670367906?_skw=Magic+Fallout+Baraja&hash=item2261d6fea2%3Ag%3A%7ExcAAeSw1hlq7wi4&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "stock": true,
+     "titulo": "Mazo Magic: The Gathering Fallout Commander - ¡Ciencia!"
     }
    ]
   },
@@ -1731,42 +2058,21 @@
    ]
   },
   {
-   "id": "Yu-Gi-Oh!|Colección|legendary collection|EN",
-   "juego": "Yu-Gi-Oh!",
-   "tipo": "Colección",
-   "coleccion": "Legendary Collection",
-   "idioma": "EN",
-   "nombre": "Coleccion Legendary Collection Yu-Gi-Oh TCG (EN)",
-   "img": "https://images.todoconsolas.com/specific_photos/1600/259117-specific_photo1.jpg?20260209162642",
-   "sobres": null,
-   "ofertas": [
-    {
-     "tienda": "todoconsolas",
-     "precio": 34.95,
-     "envio": 0.0,
-     "total": 34.95,
-     "url": "https://www.awin1.com/pclick.php?p=43951133904&a=3149016&m=106903",
-     "stock": true,
-     "titulo": null
-    }
-   ]
-  },
-  {
-   "id": "Magic|Baraja|fallout|EN",
+   "id": "Magic|Caja de sobres|el hobbit|EN",
    "juego": "Magic",
-   "tipo": "Baraja",
-   "coleccion": "Fallout",
+   "tipo": "Caja de sobres",
+   "coleccion": "El Hobbit",
    "idioma": "EN",
-   "nombre": "Mazo de Commander Fallout Magic the Gathering TCG (EN)",
-   "img": "https://images.todoconsolas.com/specific_photos/1600/282279-specific_photo1.jpg?20261030141143",
-   "sobres": null,
+   "nombre": "Caja de Cartas El Hobbit Magic the Gathering TCG (EN)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/284883-specific_photo1.jpg?20261127092751",
+   "sobres": 36,
    "ofertas": [
     {
      "tienda": "todoconsolas",
-     "precio": 59.95,
+     "precio": 69.95,
      "envio": 0.0,
-     "total": 59.95,
-     "url": "https://www.awin1.com/pclick.php?p=46680820571&a=3149016&m=106903",
+     "total": 69.95,
+     "url": "https://www.awin1.com/pclick.php?p=46989094985&a=3149016&m=106903",
      "stock": true,
      "titulo": null
     }
@@ -1809,6 +2115,27 @@
      "envio": 0.0,
      "total": 5.95,
      "url": "https://www.awin1.com/pclick.php?p=45698419291&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "Magic|Sobre|el hobbit|ES",
+   "juego": "Magic",
+   "tipo": "Sobre",
+   "coleccion": "El Hobbit",
+   "idioma": "ES",
+   "nombre": "Sobre Cartas El Hobbit Magic the Gathering TCG (ES)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/284882-specific_photo1.jpg?20261127092310",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 6.95,
+     "envio": 0.0,
+     "total": 6.95,
+     "url": "https://www.awin1.com/pclick.php?p=46989095276&a=3149016&m=106903",
      "stock": true,
      "titulo": null
     }
