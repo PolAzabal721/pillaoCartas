@@ -54,7 +54,7 @@
       '<button type="button" class="carta__abre" aria-expanded="false" aria-label="Ver las ofertas de ' + esc(coleccion(p)) + '"></button><div class="marco">' +
       '<div class="ventana">' + img(p, i < 8 ? "eager" : "lazy") + (b.stock ? "" : '<span class="agot">Agotado</span>') + "</div>" +
       '<div class="txt"><p class="sup"><i></i>' + esc(p.juego) + " · " + esc(p.tipo) + (p.idioma ? '<span class="idi">' + esc(p.idioma) + "</span>" : "") + "</p>" +
-      '<h3><a class="carta__nom" href="' + fichaUrl(p) + '">' + esc(coleccion(p)) + '<span class="sr"> (' + esc(p.tipo) + "), ver ficha</span></a></h3>" +
+      '<h3><span class="carta__nom">' + esc(coleccion(p)) + '<span class="sr"> (' + esc(p.tipo) + ")</span></span></h3>" +
       '<p class="pr"><strong>' + eur(b.total) + "</strong>" + (ps ? '<span class="ps">' + eur(ps) + "/sobre</span>" : "") +
       "<small>" + (nt === 1 ? "En " + esc(tiendaN(b.tienda)) : nt + " tiendas") + (p.sobres > 1 ? " · " + p.sobres + " sobres" : "") + "</small></p></div></div></div>" +
       (window.pillaoCampana ? window.pillaoCampana(k, p, true) : "") + "</li>";
@@ -86,8 +86,8 @@
     var d = document.createElement("li"); d.className = "desp"; d.id = "desp"; d.style.setProperty("--g", color(p.juego));
     var hermanos = [].slice.call(li.parentNode.children).filter(function (x) { return x.offsetTop === top; });
     d.style.setProperty("--x", ((hermanos.indexOf(li) + .5) / hermanos.length * 100).toFixed(2) + "%");
-    d.innerHTML = '<div class="desp__cab"><div><p class="sup"><i></i>' + esc(p.juego) + " · " + esc(p.tipo) + (p.idioma ? " · " + esc(p.idioma) : "") + "</p>" +
-      "<h3>" + esc(coleccion(p)) + "</h3><p class=\"desp__n\">" + p.ofertas.length + " oferta" + (p.ofertas.length > 1 ? "s" : "") + " de " + nt + " tienda" + (nt > 1 ? "s" : "") + ", con el envío incluido</p></div>" +
+    d.innerHTML = '<div class="desp__cab">' + (p.img ? '<a class="desp__foto" href="' + fichaUrl(p) + '" tabindex="-1" aria-hidden="true"><img src="' + esc(p.img) + '" alt="" referrerpolicy="no-referrer"></a>' : "") + '<div><p class="sup"><i></i>' + esc(p.juego) + " · " + esc(p.tipo) + (p.idioma ? " · " + esc(p.idioma) : "") + "</p>" +
+      "<h3><a class=\"desp__nom\" href=\"" + fichaUrl(p) + "\">" + esc(coleccion(p)) + "</a></h3><p class=\"desp__n\">" + p.ofertas.length + " oferta" + (p.ofertas.length > 1 ? "s" : "") + " de " + nt + " tienda" + (nt > 1 ? "s" : "") + ", con el envío incluido</p></div>" +
       '<a class="desp__ficha" href="' + fichaUrl(p) + '">Ver ficha y gráfico de precios<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>' +
       '<button type="button" class="desp__x" aria-label="Cerrar">' + X_CERRAR + "</button></div>" +
       '<ol class="ofertas">' + ofertasHtml(p) + "</ol>";

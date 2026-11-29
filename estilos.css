@@ -160,8 +160,7 @@ body.buscando .sec { padding-top: 20px; }
 .carta__abre { position: absolute; inset: 0; z-index: 1; width: 100%; border: 0; background: none; border-radius: 20px; cursor: pointer; }
 .carta__abre:focus-visible { outline: 2px solid var(--foco); outline-offset: 4px; }
 .carta:has(.carta__abre:hover) { background: var(--holo); transform: translateY(-4px) rotate(-.6deg); }
-.carta__nom { position: relative; z-index: 2; text-decoration: none; }
-.carta__nom:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.carta__nom { text-decoration: none; pointer-events: none; }
 .set.abierta .carta { background: var(--holo); transform: none; }
 .set.abierta::after { content: ""; position: absolute; left: 50%; bottom: -31px; width: 18px; height: 18px; margin-left: -9px; background: var(--carta); border-left: 1px solid #b57cff; border-top: 1px solid #b57cff; transform: rotate(45deg); z-index: 3; }
 .desp { grid-column: 1 / -1; background: var(--carta); border: 1px solid #b57cff; border-radius: 20px; padding: 18px 18px 16px; animation: baja .22s var(--ease); scroll-margin: 90px; }
@@ -370,3 +369,9 @@ body.hoja-abierta { overflow: hidden; }
 :root[data-theme="light"] .of--top .of__p { background: none; color: var(--acento); }
 /* En el ordenador el buscador llega hasta el botón de tema */
 @media (min-width: 701px) { .busca { max-width: none; } }
+
+.desp__foto{flex:0 0 auto;width:84px;height:84px;border-radius:12px;background:#fff;display:grid;place-items:center;overflow:hidden}
+.desp__foto img{max-width:90%;max-height:90%;object-fit:contain}
+.desp__nom{color:inherit;text-decoration:none}.desp__nom:hover{text-decoration:underline;text-underline-offset:4px}
+@media (max-width:600px){.desp__foto{width:64px;height:64px}}
+@media (max-width:640px){.desp__cab>div{flex-basis:calc(100% - 130px)}}
