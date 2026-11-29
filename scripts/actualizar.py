@@ -106,6 +106,38 @@ def clave(nombre):
     return (juego, tipo, col.lower(), idioma), q
 
 
+FORMAS_RUTA = os.path.join(RAIZ, "datos", "formas.json")
+try: FORMAS = json.load(open(FORMAS_RUTA))
+except (OSError, ValueError): FORMAS = {}
+
+
+def es_carton(img):
+    """Mira la foto: el sobre en cartón tiene arriba la pestaña para colgarlo (más estrecha que el resto);
+    el sobre suelto acaba arriba en el cierre, tan ancho como el sobre. Se guarda en datos/formas.json para no repetirlo."""
+    if not img: return False
+    if img in FORMAS: return FORMAS[img]
+    try:
+        from PIL import Image
+        im = Image.open(io.BytesIO(pedir(img, cab={"User-Agent": "Mozilla/5.0"}, tiempo=30))).convert("L"); im.thumbnail((200, 200))
+        w, h = im.size; px = im.load()
+        filas = []
+        for y in range(h):
+            xs = [x for x in range(w) if px[x, y] < 235]
+            filas.append(max(xs) - min(xs) if xs else 0)
+        ys = [y for y, a in enumerate(filas) if a]
+        arriba, alto, ancho = ys[0], ys[-1] - ys[0], max(filas)
+        a1, a3 = filas[arriba + int(alto * .01)] / ancho, filas[arriba + int(alto * .03)] / ancho
+        r = .6 <= a1 <= .86 and a3 <= .87
+    except Exception as e:
+        print("No pude mirar la foto", img, e); return False
+    FORMAS[img] = r
+    return r
+
+
+try: CORRECCIONES = json.load(open(os.path.join(RAIZ, "datos", "correcciones.json"), encoding="utf-8"))
+except (OSError, ValueError): CORRECCIONES = {}
+
+
 def procesar(filas):
     fichas, ebay = {}, []
     for x in filas:
@@ -116,6 +148,11 @@ def procesar(filas):
         if x["tienda"] == "ebay": ebay.append((x, precio)); continue
         # Todo Consolas llama igual al sobre suelto y al sobre en cartón: lo distinguimos por su descripción
         if x.get("desc") and que(n, TIPOS) == "Sobre" and re.search(r"cart[oó]n|sleeved|blister|bl[ií]ster", x["desc"], re.I):
+            n = re.sub(r"\bsobre\b", "Sobre Cartón", n, count=1, flags=re.I)
+        # Productos que la tienda llama igual que otro: se corrigen a mano en datos/correcciones.json («id de Awin»: «nombre bueno»)
+        pid = (re.search(r"[?&]p=(\d+)", x.get("url") or "") or [None, None])[1]
+        if pid and pid in CORRECCIONES: n = CORRECCIONES[pid]
+        elif que(n, TIPOS) == "Sobre" and es_carton(x.get("img")):
             n = re.sub(r"\bsobre\b", "Sobre Cartón", n, count=1, flags=re.I)
         k, _ = clave(n)
         if any(o["tienda"] == x["tienda"] for o in fichas.get(k, {}).get("ofertas", [])):
@@ -191,4 +228,5 @@ if __name__ == "__main__":
     os.makedirs(os.path.dirname(SALIDA), exist_ok=True)
     json.dump(datos, open(SALIDA, "w"), ensure_ascii=False, indent=1)
     guardar_historial(datos)
+    json.dump(FORMAS, open(FORMAS_RUTA, "w"), separators=(",", ":"))
     print(f"{len(datos['productos'])} productos ·", {t: sum(1 for p in datos['productos'] for o in p['ofertas'] if o['tienda'] == t) for t in TIENDAS})
