@@ -19,6 +19,7 @@ jobs:
           AWIN_TODOCONSOLAS_FEED: ${{ secrets.AWIN_TODOCONSOLAS_FEED }}
           EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
           EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
+          TRADEDOUBLER_TOKEN: ${{ secrets.TRADEDOUBLER_TOKEN }}
           EPN_CAMPID: ${{ secrets.EPN_CAMPID }}
         run: python3 scripts/actualizar.py
       - name: Fichas, páginas de tienda y sitemap

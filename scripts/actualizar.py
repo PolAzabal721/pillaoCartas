@@ -2,6 +2,7 @@
 
 Fuentes (sin pedir permiso a nadie):
   - Todo Consolas: feed de Awin (afiliados aprobados).           Secreto: AWIN_TODOCONSOLAS_FEED
+  - MediaMarkt: feed de Tradedoubler.                              Secreto: TRADEDOUBLER_TOKEN
   - eBay España: API Browse (solo artículos nuevos, precio fijo).  Secretos: EBAY_CLIENT_ID, EBAY_CLIENT_SECRET
 
 Solo producto sellado de juegos de cartas (sobres, blísters, ETB, latas, colecciones, barajas, cajas). Sin accesorios, manga ni películas.
@@ -15,14 +16,14 @@ EPN_CAMPID = (os.environ.get("EPN_CAMPID") or "").strip()  # afiliado de eBay Pa
 
 RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 SALIDA = os.path.join(RAIZ, "datos", "productos.json")
-TIENDAS = {"todoconsolas": {"nombre": "Todo Consolas", "afiliado": True}, "ebay": {"nombre": "eBay", "afiliado": False}}
+TIENDAS = {"todoconsolas": {"nombre": "Todo Consolas", "afiliado": True}, "mediamarkt": {"nombre": "MediaMarkt", "afiliado": True}, "ebay": {"nombre": "eBay", "afiliado": True}}
 JUEGOS = [("Pokémon", r"pok[eé]mon"), ("One Piece", r"one piece"), ("Lorcana", r"lorcana"), ("Magic", r"magic:? the gathering|\bmtg\b"),
           ("Yu-Gi-Oh!", r"yu-?gi-?oh"), ("Dragon Ball", r"dragon ball"), ("Digimon", r"digimon")]
 TIPOS = [("Caja de sobres", r"\b(caja|booster box|display)\b"), ("Elite Trainer Box", r"\b(etb|elite trainer)\b"), ("Blíster", r"\bbl[ií]ster\b"),
          ("Lata", r"\b(lata|minilata|tin)\b"), ("Bundle", r"\bbundle\b"), ("Colección", r"\bcolecci[oó]n\b|\bcollection\b"),
-         ("Baraja", r"\b(baraja|mazo|deck|starter)\b"), ("Sobre", r"\bsobres?\b|\bbooster\b")]
+         ("Baraja", r"\b(baraja|mazo|deck|starter)\b"), ("Sobre en cartón", r"\bcart[oó]n\b|sleeved|blister booster"), ("Sobre", r"\bsobres?\b|\bbooster\b")]
 FUERA = re.compile(r"manga|dvd|blu-?ray|pel[ií]cula|steelbook|portafolio|portfolio|archivador|carpeta|fundas?|porta ?mazo|tapete|alfombrilla|"
-                   r"rat[oó]n|auricular|figura|peluche|camiseta|taza|cromos|panini|pulsera|reacondicionado|abiert|doble|lote|\bpack de\b|\b\d+ ?x\b|&|opened|proxy|replica|r[eé]plica|custom|coreano|korean|chino|chinese", re.I)
+                   r"rat[oó]n|auricular|figura|peluche|camiseta|taza|cromos|panini|pulsera|reacondicionado|abiert|doble|lote|\bpack de\b|\b\d+ ?x\b|&|opened|proxy|replica|r[eé]plica|custom|coreano|korean|chino|chinese|cartas? suelta|single|\bpsa\b|\bbgs\b|\bcgc\b|graded|gradead|\b\d{1,3}/\d{2,3}\b|full art|alt art|secret rare|\bholo\b|reverse|promo\b", re.I)
 IDIOMA = [("ES", r"\(es\)|espa[nñ]ol|spanish|\bspa\b"), ("EN", r"\(en\)|ingl[eé]s|english|\beng?\b"), ("JP", r"japon[eé]s|japanese|\bjp\b|\bjap\b"),
           ("LAT", r"\(lat\)|latam"), ("IT", r"\bita\b|italiano"), ("FR", r"franc[eé]s|french|\bfr\b"), ("DE", r"alem[aá]n|german|\bde\b")]
 
@@ -56,13 +57,28 @@ def descargar():
             n = r.get("product_name", "")
             if sellado(n):
                 filas.append({"tienda": "todoconsolas", "nombre": n, "precio": r.get("search_price"), "url": r.get("aw_deep_link"),
-                              "img": r.get("merchant_image_url") or r.get("aw_image_url"), "ean": r.get("ean"), "stock": r.get("in_stock"), "cat": r.get("merchant_category")})
+                              "img": r.get("merchant_image_url") or r.get("aw_image_url"), "ean": r.get("ean"), "stock": r.get("in_stock"), "cat": r.get("merchant_category"), "envio": r.get("delivery_cost")})
+    t = (os.environ.get("TRADEDOUBLER_TOKEN") or "").strip()
+    if t:
+        try:
+            d = json.loads(descomprimir(pedir(f"https://api.tradedoubler.com/1.0/productsUnlimited.json;compress=zip;fid=24915?token={t}")))
+        except Exception as e:
+            print("MediaMarkt (Tradedoubler) falla, sigo sin ella:", e); d = {}
+        for p in d.get("products", []):
+            n = p.get("name", "")
+            if not sellado(n): continue
+            of = (p.get("offers") or [{}])[0]; pr = (of.get("priceHistory") or [{}])[0].get("price", {})
+            filas.append({"tienda": "mediamarkt", "nombre": n, "precio": pr.get("value"), "url": of.get("productUrl"), "envio": 0,
+                          "img": (p.get("productImage") or {}).get("url"), "stock": "0" if "out" in str(of.get("availability", "")).lower() else "1"})
+        print("MediaMarkt:", sum(1 for x in filas if x["tienda"] == "mediamarkt"), "productos de cartas")
     cid, sec = (os.environ.get("EBAY_CLIENT_ID") or "").strip(), (os.environ.get("EBAY_CLIENT_SECRET") or "").strip()
     if cid and sec:
         tok = json.loads(pedir("https://api.ebay.com/identity/v1/oauth2/token",
                                ("grant_type=client_credentials&scope=" + urllib.parse.quote("https://api.ebay.com/oauth/api_scope")).encode(),
                                {"Authorization": "Basic " + base64.b64encode(f"{cid}:{sec}".encode()).decode(), "Content-Type": "application/x-www-form-urlencoded"}))["access_token"]
-        consultas = sorted({clave(x["nombre"])[1] for x in filas if x["tienda"] == "todoconsolas"})
+        consultas = sorted({clave(x["nombre"])[1] for x in filas if x["tienda"] in ("todoconsolas", "mediamarkt")} |
+                           {f"{j} {t}" for j in ("Pokemon", "One Piece", "Lorcana", "Magic the Gathering", "Yu-Gi-Oh", "Dragon Ball", "Digimon")
+                            for t in ("sobre", "sobre carton", "elite trainer box", "caja sobres", "blister", "lata")})
         for q in consultas:
             u = "https://api.ebay.com/buy/browse/v1/item_summary/search?" + urllib.parse.urlencode(
                 {"q": q, "limit": "40", "filter": "conditions:{NEW},deliveryCountry:ES,buyingOptions:{FIXED_PRICE}"})
@@ -99,7 +115,9 @@ def procesar(filas):
         if x["tienda"] == "ebay": ebay.append((x, precio)); continue
         k, _ = clave(n)
         f = fichas.setdefault(k, {"juego": k[0], "tipo": k[1], "coleccion": coleccion(n), "idioma": k[3], "nombre": n, "img": x.get("img"), "ofertas": []})
-        f["ofertas"].append({"tienda": x["tienda"], "precio": precio, "envio": 0.0, "total": precio, "url": x.get("url"),
+        try: envio = round(float(str(x.get("envio")).replace(",", ".")), 2)
+        except (TypeError, ValueError): envio = 2.95  # envío normal de Todo Consolas
+        f["ofertas"].append({"tienda": x["tienda"], "precio": precio, "envio": envio, "total": round(precio + envio, 2), "url": x.get("url"),
                              "stock": str(x.get("stock")) not in ("0", "False", "false"), "titulo": None})
     # eBay: un anuncio va a la ficha de su mismo juego, tipo e idioma cuyo nombre de colección sale entero en el título
     for x, precio in ebay:
@@ -110,6 +128,16 @@ def procesar(filas):
                 envio = float(x.get("envio") or 0)
                 f["ofertas"].append({"tienda": "ebay", "precio": precio, "envio": envio, "total": round(precio + envio, 2), "url": x.get("url"), "stock": True, "titulo": t})
                 break
+        else:
+            # Sin ficha: si su colección es una que ya conocemos (de otro tipo o idioma), se le abre ficha propia
+            limpio = re.sub(r"[^a-z0-9 ]", "", t.lower())
+            cols = sorted({(f["juego"], f["coleccion"]) for f in fichas.values() if f["juego"] == jg and f["coleccion"] and len(f["coleccion"]) >= 4},
+                          key=lambda c: -len(c[1]))
+            col = next((c for j, c in cols if all(w in limpio for w in re.sub(r"[^a-z0-9 ]", "", c.lower()).split())), None)
+            if jg and tp and col and idi:
+                k = (jg, tp, col.lower(), idi); envio = float(x.get("envio") or 0)
+                f = fichas.setdefault(k, {"juego": jg, "tipo": tp, "coleccion": col, "idioma": idi, "nombre": f"{tp} {col} {jg} ({idi})", "img": x.get("img"), "ofertas": []})
+                f["ofertas"].append({"tienda": "ebay", "precio": precio, "envio": envio, "total": round(precio + envio, 2), "url": x.get("url"), "stock": True, "titulo": t})
     salida = []
     for k, f in fichas.items():
         tiendas = [o for o in f["ofertas"] if o["tienda"] != "ebay"]
@@ -117,7 +145,7 @@ def procesar(filas):
         eb = sorted([o for o in f["ofertas"] if o["tienda"] == "ebay" and o["total"] >= 0.5 * ref and (not ref or o["total"] <= 2.5 * ref)], key=lambda o: o["total"])[:3]
         ofertas = sorted(tiendas + eb, key=lambda o: (not o["stock"], o["total"]))
         m = re.search(r"(\d+)\s*sobres", f["nombre"], re.I)
-        sobres = int(m.group(1)) if m else {"Sobre": 1, "Elite Trainer Box": 9, "Caja de sobres": 36}.get(f["tipo"])
+        sobres = int(m.group(1)) if m else {"Sobre": 1, "Sobre en cartón": 1, "Elite Trainer Box": 9, "Caja de sobres": 36}.get(f["tipo"])
         salida.append({"id": "|".join(map(str, k)), "juego": f["juego"], "tipo": f["tipo"], "coleccion": f["coleccion"], "idioma": f["idioma"],
                        "nombre": f["nombre"], "img": f["img"], "sobres": sobres, "ofertas": ofertas})
     salida.sort(key=lambda p: (p["juego"] != "Pokémon", -len({o["tienda"] for o in p["ofertas"]}), p["nombre"]))
