@@ -57,7 +57,8 @@ def descargar():
             n = r.get("product_name", "")
             if sellado(n):
                 filas.append({"tienda": "todoconsolas", "nombre": n, "precio": r.get("search_price"), "url": r.get("aw_deep_link"),
-                              "img": r.get("merchant_image_url") or r.get("aw_image_url"), "ean": r.get("ean"), "stock": r.get("in_stock"), "cat": r.get("merchant_category"), "envio": r.get("delivery_cost")})
+                              "img": r.get("merchant_image_url") or r.get("aw_image_url"), "ean": r.get("ean"), "stock": r.get("in_stock"), "cat": r.get("merchant_category"), "envio": r.get("delivery_cost"),
+                              "desc": " ".join(r.get(c) or "" for c in ("description", "product_short_description", "specifications", "merchant_product_category_path"))})
     t = (os.environ.get("TRADEDOUBLER_TOKEN") or "").strip()
     if t:
         try:
@@ -113,7 +114,12 @@ def procesar(filas):
         n = x.get("nombre") or ""
         if not precio or not sellado(n): continue
         if x["tienda"] == "ebay": ebay.append((x, precio)); continue
+        # Todo Consolas llama igual al sobre suelto y al sobre en cartón: lo distinguimos por su descripción
+        if x.get("desc") and que(n, TIPOS) == "Sobre" and re.search(r"cart[oó]n|sleeved|blister|bl[ií]ster", x["desc"], re.I):
+            n = re.sub(r"\bsobre\b", "Sobre Cartón", n, count=1, flags=re.I)
         k, _ = clave(n)
+        if any(o["tienda"] == x["tienda"] for o in fichas.get(k, {}).get("ofertas", [])):
+            print("Repetido en", x["tienda"], "(misma ficha):", n, x.get("url")); continue
         f = fichas.setdefault(k, {"juego": k[0], "tipo": k[1], "coleccion": coleccion(n), "idioma": k[3], "nombre": n, "img": x.get("img"), "ofertas": []})
         try: envio = round(float(str(x.get("envio")).replace(",", ".")), 2)
         except (TypeError, ValueError): envio = 2.95  # envío normal de Todo Consolas

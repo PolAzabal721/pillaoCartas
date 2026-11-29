@@ -56,7 +56,7 @@
       '<div class="txt"><p class="sup"><i></i>' + esc(p.juego) + " · " + esc(p.tipo) + (p.idioma ? '<span class="idi">' + esc(p.idioma) + "</span>" : "") + "</p>" +
       '<h3><span class="carta__nom">' + esc(coleccion(p)) + '<span class="sr"> (' + esc(p.tipo) + ")</span></span></h3>" +
       '<p class="pr"><strong>' + eur(b.total) + "</strong>" + (ps ? '<span class="ps">' + eur(ps) + "/sobre</span>" : "") +
-      "<small>" + (nt === 1 ? "En " + esc(tiendaN(b.tienda)) : nt + " tiendas") + (p.sobres > 1 ? " · " + p.sobres + " sobres" : "") + "</small></p></div></div></div>" +
+      "<small>" + (b.envio ? eur(b.precio) + " + " + eur(b.envio) + " envío · " : "") + (nt === 1 ? "En " + esc(tiendaN(b.tienda)) : nt + " tiendas") + (p.sobres > 1 ? " · " + p.sobres + " sobres" : "") + "</small></p></div></div></div>" +
       (window.pillaoCampana ? window.pillaoCampana(k, p, true) : "") + "</li>";
   }
 
