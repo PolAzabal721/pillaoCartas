@@ -87,6 +87,7 @@ def descargar():
             for it in r.get("itemSummaries", []):
                 filas.append({"tienda": "ebay", "nombre": it.get("title"), "precio": (it.get("price") or {}).get("value"), "url": it.get("itemAffiliateWebUrl") or it.get("itemWebUrl"),
                               "img": (it.get("image") or {}).get("imageUrl"), "stock": "1", "cat": "ebay: " + q,
+                              "fotos": [i.get("imageUrl") for i in [it.get("image") or {}] + (it.get("additionalImages") or [])[:2] if i.get("imageUrl")],
                               "envio": ((it.get("shippingOptions") or [{}])[0].get("shippingCost") or {}).get("value")})
     return filas
 
@@ -109,6 +110,27 @@ def clave(nombre):
 FORMAS_RUTA = os.path.join(RAIZ, "datos", "formas.json")
 try: FORMAS = json.load(open(FORMAS_RUTA))
 except (OSError, ValueError): FORMAS = {}
+
+
+def mejor_foto(urls):
+    """De las fotos de un anuncio de eBay (hasta 3), la que mejor se ve: fondo limpio alrededor, buena luz y nítida."""
+    urls = [re.sub(r"/s-l\d+\.", "/s-l500.", u) for u in urls if u][:3]
+    if len(urls) < 2: return urls[0] if urls else None
+    def nota(u):
+        if u in FORMAS: return FORMAS[u]
+        try:
+            from PIL import Image, ImageFilter, ImageStat
+            im = Image.open(io.BytesIO(pedir(u, cab={"User-Agent": "Mozilla/5.0"}, tiempo=30))).convert("L"); im.thumbnail((160, 160))
+            w, h = im.size; px = im.load()
+            borde = [px[x, y] for x in range(w) for y in (0, 1, h - 2, h - 1)] + [px[x, y] for y in range(h) for x in (0, 1, w - 2, w - 1)]
+            limpio = sum(1 for v in borde if v > 225) / len(borde)          # fondo blanco = foto de producto
+            luz = min(ImageStat.Stat(im).mean[0], 200) / 200               # nada de fotos oscuras
+            nitidez = min(ImageStat.Stat(im.filter(ImageFilter.FIND_EDGES)).mean[0], 30) / 30
+            r = round(limpio * 2 + luz + nitidez, 3)
+        except Exception: r = 0
+        FORMAS[u] = r
+        return r
+    return max(urls, key=nota)
 
 
 def es_carton(img):
@@ -179,8 +201,17 @@ def procesar(filas):
             col = next((c for j, c in cols if all(w in limpio for w in re.sub(r"[^a-z0-9 ]", "", c.lower()).split())), None)
             if jg and tp and col and idi:
                 k = (jg, tp, col.lower(), idi); envio = float(x.get("envio") or 0)
-                f = fichas.setdefault(k, {"juego": jg, "tipo": tp, "coleccion": col, "idioma": idi, "nombre": f"{tp} {col} {jg} ({idi})", "img": x.get("img"), "ofertas": []})
+                f = fichas.setdefault(k, {"juego": jg, "tipo": tp, "coleccion": col, "idioma": idi, "nombre": f"{tp} {col} {jg} ({idi})", "img": x.get("img"), "fotos": x.get("fotos"), "ofertas": []})
                 f["ofertas"].append({"tienda": "ebay", "precio": precio, "envio": envio, "total": round(precio + envio, 2), "url": x.get("url"), "stock": True, "titulo": t})
+    # Fotos: la de una tienda de verdad siempre gana a la de un anuncio de eBay (fotos caseras, lotes…):
+    # misma colección y tipo en otro idioma, y si no, la de eBay en grande
+    de_tienda = {}
+    for f in fichas.values():
+        if f["img"] and "ebayimg" not in f["img"]:
+            de_tienda.setdefault((f["juego"], f["coleccion"].lower(), f["tipo"]), f["img"])
+    for f in fichas.values():
+        if not f["img"] or "ebayimg" in f["img"]:
+            f["img"] = de_tienda.get((f["juego"], f["coleccion"].lower(), f["tipo"])) or mejor_foto(f.get("fotos") or [f["img"]])
     salida = []
     for k, f in fichas.items():
         tiendas = [o for o in f["ofertas"] if o["tienda"] != "ebay"]
