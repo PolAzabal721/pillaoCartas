@@ -248,7 +248,8 @@ body.buscando .sec { padding-top: 20px; }
   .tipos { margin: 0 -16px; padding: 0 16px; width: calc(100% + 32px); flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
   .tipo { flex: none; }
   .ajustes { gap: 10px 12px; }
-  .ajustes .seg--movil { display: flex; }
+  .ajustes .seg--movil { display: flex; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; max-width: 100%; }
+  .ajustes .seg--movil button { flex: none; }
   .orden__t { display: none; }
   .ajustes .seg button { min-width: 0; padding: 0 9px; }
   .cuenta { flex-basis: 100%; order: 3; }

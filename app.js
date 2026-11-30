@@ -9,7 +9,7 @@
   var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); };
   var norm = function (s) { return String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); };
 
-  var IDIOMA = { ES: "Español", EN: "Inglés", LAT: "Latino", JP: "Japonés" };
+  var IDIOMA = { ES: "Español", EN: "Inglés", LAT: "Latino", JP: "Japonés", KO: "Coreano", ZH: "Chino" };
   function tema(p) { return p.juego; }
   function nombreLimpio(p) {
     var n = String(p.coleccion || p.nombre).replace(/^Coleccion\s+/i, "").replace(/\bTcg\b/i, "").trim();
@@ -181,9 +181,9 @@
   }
 
   // ---------- «Filtrar y ordenar», juegos, filtros activos y hoja (móvil y ordenador) ----------
-  var IDI_N = { ES: "Español", EN: "Inglés", LAT: "Latino" };
+  var IDI_N = { ES: "Español", EN: "Inglés", LAT: "Latino", JP: "Japonés", KO: "Coreano", ZH: "Chino" };
   var X_ICO = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>';
-  var IDI_N = { ES: "Español", EN: "Inglés", LAT: "Latino" };
+  var IDI_N = { ES: "Español", EN: "Inglés", LAT: "Latino", JP: "Japonés", KO: "Coreano", ZH: "Chino" };
   var X_ICO = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>';
   function movil(n) {
     $("cuenta-m").textContent = $("cuenta").textContent;
