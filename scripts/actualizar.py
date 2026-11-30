@@ -195,8 +195,12 @@ def procesar(filas):
         elif que(n, TIPOS) == "Sobre" and es_carton(x.get("img")):
             n = re.sub(r"\bsobre\b", "Sobre Cartón", n, count=1, flags=re.I)
         k, _ = clave(n)
-        if any(o["tienda"] == x["tienda"] for o in fichas.get(k, {}).get("ofertas", [])):
-            print("Repetido en", x["tienda"], "(misma ficha):", n, x.get("url")); continue
+        # Una sola oferta por tienda: la más barata con stock (si la nueva es mejor, sustituye a la que había)
+        prev = next((o for o in fichas.get(k, {}).get("ofertas", []) if o["tienda"] == x["tienda"]), None)
+        if prev:
+            st = str(x.get("stock")) not in ("0", "False", "false")
+            if (not st, precio) >= (not prev["stock"], prev["precio"]): continue
+            fichas[k]["ofertas"].remove(prev)
         f = fichas.setdefault(k, {"juego": k[0], "tipo": k[1], "coleccion": coleccion(n), "idioma": k[3], "nombre": n, "img": x.get("img"), "ofertas": []})
         try: envio = round(float(str(x.get("envio")).replace(",", ".")), 2)
         except (TypeError, ValueError): envio = 2.95  # envío normal de Todo Consolas
