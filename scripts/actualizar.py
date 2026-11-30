@@ -107,7 +107,7 @@ def descargar():
              lambda u: (lambda p: len(p) >= 3 and p[0] in TCG)(urllib.parse.urlparse(u).path.strip("/").split("/"))),
             ("dracotienda", ["https://dracotienda.com/1_index_sitemap.xml"],
              lambda u: u.endswith(".html") and bool(CARTA.search(u.rsplit("/", 1)[-1])) and not re.search(r"puzzle|funda|tapete|dados|portamazo|carpeta", u, re.I)),
-            ("nipponstore", ["https://nipponstore.es/sitemap.xml"], lambda u: "/producto/" in u and bool(CARTA.search(u))),
+            ("nipponstore", ["https://nipponstore.es/sitemap.xml"], lambda u: "/comprar/" in u and bool(CARTA.search(u))),
             ("tcgfactory", ["https://tcgfactory.com/1_es_0_sitemap.xml"], lambda u: u.endswith(".html") and bool(CARTA.search(u.rsplit("/", 1)[-1]))),
             ("todohits", ["https://todohits.com/sitemap.xml"], lambda u: "/products/" in u and bool(CARTA.search(u))),
             ("cardzone", ["https://cardzone.es/sitemap.xml"], lambda u: "/products/" in u and bool(CARTA.search(u))),
