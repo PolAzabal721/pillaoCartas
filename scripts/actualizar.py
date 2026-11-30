@@ -22,7 +22,7 @@ JUEGOS = [("Pokémon", r"pok[eé]mon"), ("One Piece", r"one piece"), ("Lorcana",
 TIPOS = [("Caja de sobres", r"\b(caja|booster box|display)\b"), ("Elite Trainer Box", r"\b(etb|elite trainer)\b"), ("Blíster", r"\bbl[ií]ster\b"),
          ("Lata", r"\b(lata|minilata|tin)\b"), ("Bundle", r"\bbundle\b"), ("Colección", r"\bcolecci[oó]n\b|\bcollection\b"),
          ("Baraja", r"\b(baraja|mazo|deck|starter)\b"), ("Sobre en cartón", r"\bcart[oó]n\b|sleeved|blister booster"), ("Sobre", r"\bsobres?\b|\bbooster\b")]
-FUERA = re.compile(r"manga|dvd|blu-?ray|pel[ií]cula|steelbook|portafolio|portfolio|archivador|carpeta|fundas?|porta ?mazo|tapete|alfombrilla|"
+FUERA = re.compile(r"manga|papeler|mochila|estuche escolar|dvd|blu-?ray|pel[ií]cula|steelbook|portafolio|portfolio|archivador|carpeta|fundas?|porta ?mazo|tapete|alfombrilla|"
                    r"rat[oó]n|auricular|figura|peluche|camiseta|taza|cromos|panini|pulsera|reacondicionado|abiert|doble|lote|\bpack de\b|\b\d+ ?x\b|&|opened|proxy|replica|r[eé]plica|custom|coreano|korean|chino|chinese|cartas? suelta|single|\bpsa\b|\bbgs\b|\bcgc\b|graded|gradead|\b\d{1,3}/\d{2,3}\b|full art|alt art|secret rare|\bholo\b|reverse|promo\b", re.I)
 IDIOMA = [("ES", r"\(es\)|espa[nñ]ol|spanish|\bspa\b"), ("EN", r"\(en\)|ingl[eé]s|english|\beng?\b"), ("JP", r"japon[eé]s|japanese|\bjp\b|\bjap\b"),
           ("LAT", r"\(lat\)|latam"), ("IT", r"\bita\b|italiano"), ("FR", r"franc[eé]s|french|\bfr\b"), ("DE", r"alem[aá]n|german|\bde\b")]
