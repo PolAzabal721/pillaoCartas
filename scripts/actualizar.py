@@ -117,6 +117,13 @@ def descargar():
              lambda u: "/juguetes/" in u and bool(CARTA.search(u)) and bool(re.search(r"sobre|caja|baraja|lata|blister|coleccion|booster|etb|mazo", u, re.I))),
         ])
         n0 = len(filas); filas += [x for x in web if sellado(x["nombre"])]
+        # Para revisar el filtro: unos cuantos descartados de cada tienda y por qué
+        vistos = {}
+        for x in web:
+            if sellado(x["nombre"]) or vistos.get(x["tienda"], 0) >= 25: continue
+            vistos[x["tienda"]] = vistos.get(x["tienda"], 0) + 1
+            n = x["nombre"]; fu = FUERA.search(n)
+            print("  descartado", x["tienda"], "|", n[:90], "|", "sin juego" if not que(n, JUEGOS) else "sin tipo" if not que(n, TIPOS) else "fuera: " + (fu.group(0) if fu else "?"))
         print("Tiendas web:", len(filas) - n0, "productos de cartas (de", len(web), "fichas leídas)")
     except Exception as e:
         print("Tiendas web fallan, sigo sin ellas:", e)
