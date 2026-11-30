@@ -19,7 +19,9 @@ EPN_CAMPID = (os.environ.get("EPN_CAMPID") or "").strip()  # afiliado de eBay Pa
 RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 SALIDA = os.path.join(RAIZ, "datos", "productos.json")
 TIENDAS = {"todoconsolas": {"nombre": "Todo Consolas", "afiliado": True}, "mediamarkt": {"nombre": "MediaMarkt", "afiliado": True}, "miravia": {"nombre": "Miravia", "afiliado": True}, "ebay": {"nombre": "eBay", "afiliado": True},
-           "game": {"nombre": "GAME", "afiliado": False}, "tcgacademy": {"nombre": "TCG Academy", "afiliado": False}, "dracotienda": {"nombre": "Draco Tienda", "afiliado": False}}
+           "game": {"nombre": "GAME", "afiliado": False}, "tcgacademy": {"nombre": "TCG Academy", "afiliado": False}, "dracotienda": {"nombre": "Draco Tienda", "afiliado": False},
+           "nipponstore": {"nombre": "Nippon Store", "afiliado": False}, "tcgfactory": {"nombre": "TCG Factory", "afiliado": False},
+           "todohits": {"nombre": "Todo Hits", "afiliado": False}, "cardzone": {"nombre": "CardZone", "afiliado": False}}
 JUEGOS = [("Pokémon", r"pok[eé]mon"), ("One Piece", r"one piece"), ("Lorcana", r"lorcana"), ("Magic", r"magic:? the gathering|\bmtg\b"),
           ("Yu-Gi-Oh!", r"yu-?gi-?oh"), ("Dragon Ball", r"dragon ball"), ("Digimon", r"digimon")]
 TIPOS = [("Caja de sobres", r"\b(caja|booster box|display)\b"), ("Elite Trainer Box", r"\b(etb|elite trainer)\b"), ("Blíster", r"\bbl[ií]ster\b"),
@@ -105,6 +107,10 @@ def descargar():
              lambda u: (lambda p: len(p) >= 3 and p[0] in TCG)(urllib.parse.urlparse(u).path.strip("/").split("/"))),
             ("dracotienda", ["https://dracotienda.com/1_index_sitemap.xml"],
              lambda u: u.endswith(".html") and bool(CARTA.search(u.rsplit("/", 1)[-1])) and not re.search(r"puzzle|funda|tapete|dados|portamazo|carpeta", u, re.I)),
+            ("nipponstore", ["https://nipponstore.es/sitemap.xml"], lambda u: "/producto/" in u and bool(CARTA.search(u))),
+            ("tcgfactory", ["https://tcgfactory.com/1_es_0_sitemap.xml"], lambda u: u.endswith(".html") and bool(CARTA.search(u.rsplit("/", 1)[-1]))),
+            ("todohits", ["https://todohits.com/sitemap.xml"], lambda u: "/products/" in u and bool(CARTA.search(u))),
+            ("cardzone", ["https://cardzone.es/sitemap.xml"], lambda u: "/products/" in u and bool(CARTA.search(u))),
         ])
         n0 = len(filas); filas += [x for x in web if sellado(x["nombre"])]
         print("Tiendas web:", len(filas) - n0, "productos de cartas (de", len(web), "fichas leídas)")
