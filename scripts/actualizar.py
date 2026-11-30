@@ -59,19 +59,18 @@ def descargar():
                 filas.append({"tienda": "todoconsolas", "nombre": n, "precio": r.get("search_price"), "url": (r.get("aw_deep_link") or "") + ("&clickref=cartas" if r.get("aw_deep_link") else ""),
                               "img": r.get("merchant_image_url") or r.get("aw_image_url"), "ean": r.get("ean"), "stock": r.get("in_stock"), "cat": r.get("merchant_category"), "envio": r.get("delivery_cost"),
                               "desc": " ".join(r.get(c) or "" for c in ("description", "product_short_description", "specifications", "merchant_product_category_path"))})
-    t = (os.environ.get("TRADEDOUBLER_TOKEN") or "").strip()
-    if t:
-        try:
-            d = json.loads(descomprimir(pedir(f"https://api.tradedoubler.com/1.0/productsUnlimited.json;compress=zip;fid=24915?token={t}")))
-        except Exception as e:
-            print("MediaMarkt (Tradedoubler) falla, sigo sin ella:", e); d = {}
-        for p in d.get("products", []):
-            n = p.get("name", "")
-            if not sellado(n): continue
-            of = (p.get("offers") or [{}])[0]; pr = (of.get("priceHistory") or [{}])[0].get("price", {})
-            filas.append({"tienda": "mediamarkt", "nombre": n, "precio": pr.get("value"), "url": of.get("productUrl"), "envio": 0,
-                          "img": (p.get("productImage") or {}).get("url"), "stock": "0" if "out" in str(of.get("availability", "")).lower() else "1"})
-        print("MediaMarkt:", sum(1 for x in filas if x["tienda"] == "mediamarkt"), "productos de cartas")
+    # MediaMarkt (Tradedoubler): lo baja Pillao Juegos y deja los LEGO y las cartas en data/mediamarkt-otros.json
+    # (Tradedoubler solo deja bajar el feed unas pocas veces al día; así no se pisan las tres webs)
+    try:
+        d = json.loads(pedir("https://raw.githubusercontent.com/PolAzabal721/GameCheaper/main/data/mediamarkt-otros.json", tiempo=120))
+    except Exception as e:
+        print("MediaMarkt (copia de Pillao Juegos) falla, sigo sin ella:", e); d = {}
+    for p in d.get("productos", []):
+        n = p.get("nombre", "")
+        if not sellado(n): continue
+        filas.append({"tienda": "mediamarkt", "nombre": n, "precio": p.get("precio"), "url": (p.get("url") or "") + "&epi=cartas", "envio": 0, "img": p.get("img"), "ean": p.get("ean"),
+                      "stock": "InStock" if p.get("stock") else "0", "cat": p.get("cat", "")})
+    print("MediaMarkt:", sum(1 for x in filas if x["tienda"] == "mediamarkt"), "productos")
     m = (os.environ.get("ADMITAD_MIRAVIA_FEED") or "").strip()
     if m:
         # Feed enorme (casi 900.000 productos): se baja a disco y se lee línea a línea; solo la categoría de cartas coleccionables y producto sellado
