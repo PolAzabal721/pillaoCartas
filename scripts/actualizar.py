@@ -21,7 +21,8 @@ SALIDA = os.path.join(RAIZ, "datos", "productos.json")
 TIENDAS = {"todoconsolas": {"nombre": "Todo Consolas", "afiliado": True}, "mediamarkt": {"nombre": "MediaMarkt", "afiliado": True}, "miravia": {"nombre": "Miravia", "afiliado": True}, "ebay": {"nombre": "eBay", "afiliado": True},
            "game": {"nombre": "GAME", "afiliado": False}, "tcgacademy": {"nombre": "TCG Academy", "afiliado": False}, "dracotienda": {"nombre": "Draco Tienda", "afiliado": False},
            "nipponstore": {"nombre": "Nippon Store", "afiliado": False}, "tcgfactory": {"nombre": "TCG Factory", "afiliado": False},
-           "todohits": {"nombre": "Todo Hits", "afiliado": False}, "cardzone": {"nombre": "CardZone", "afiliado": False}}
+           "todohits": {"nombre": "Todo Hits", "afiliado": False}, "cardzone": {"nombre": "CardZone", "afiliado": False},
+           "elcorteingles": {"nombre": "El Corte Inglés", "afiliado": False}}
 JUEGOS = [("Pokémon", r"pok[eé]mon"), ("One Piece", r"one piece"), ("Lorcana", r"lorcana"), ("Magic", r"magic:? the gathering|\bmtg\b"),
           ("Yu-Gi-Oh!", r"yu-?gi-?oh"), ("Dragon Ball", r"dragon ball"), ("Digimon", r"digimon")]
 TIPOS = [("Caja de sobres", r"\b(caja|booster box|display)\b"), ("Elite Trainer Box", r"\b(etb|elite trainer)\b"), ("Blíster", r"\bbl[ií]ster\b"),
@@ -112,6 +113,8 @@ def descargar():
             ("tcgfactory", ["https://tcgfactory.com/1_es_0_sitemap.xml"], lambda u: u.endswith(".html") and bool(CARTA.search(u.rsplit("/", 1)[-1]))),
             ("todohits", ["https://todohits.com/sitemap.xml"], lambda u: "/products/" in u and bool(CARTA.search(u))),
             ("cardzone", ["https://cardzone.es/sitemap.xml"], lambda u: "/products/" in u and bool(CARTA.search(u))),
+            ("elcorteingles", ["https://www.elcorteingles.es/sgfm/statics-front/front-msh3-eci-es/contents/sitemap-variants/sitemap.xml.gz"],
+             lambda u: "/juguetes/" in u and bool(CARTA.search(u)) and bool(re.search(r"sobre|caja|baraja|lata|blister|coleccion|booster|etb|mazo", u, re.I))),
         ])
         n0 = len(filas); filas += [x for x in web if sellado(x["nombre"])]
         print("Tiendas web:", len(filas) - n0, "productos de cartas (de", len(web), "fichas leídas)")
