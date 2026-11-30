@@ -18,7 +18,8 @@ EPN_CAMPID = (os.environ.get("EPN_CAMPID") or "").strip()  # afiliado de eBay Pa
 
 RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 SALIDA = os.path.join(RAIZ, "datos", "productos.json")
-TIENDAS = {"todoconsolas": {"nombre": "Todo Consolas", "afiliado": True}, "mediamarkt": {"nombre": "MediaMarkt", "afiliado": True}, "miravia": {"nombre": "Miravia", "afiliado": True}, "ebay": {"nombre": "eBay", "afiliado": True}}
+TIENDAS = {"todoconsolas": {"nombre": "Todo Consolas", "afiliado": True}, "mediamarkt": {"nombre": "MediaMarkt", "afiliado": True}, "miravia": {"nombre": "Miravia", "afiliado": True}, "ebay": {"nombre": "eBay", "afiliado": True},
+           "game": {"nombre": "GAME", "afiliado": False}, "tcgacademy": {"nombre": "TCG Academy", "afiliado": False}, "dracotienda": {"nombre": "Draco Tienda", "afiliado": False}}
 JUEGOS = [("Pokémon", r"pok[eé]mon"), ("One Piece", r"one piece"), ("Lorcana", r"lorcana"), ("Magic", r"magic:? the gathering|\bmtg\b"),
           ("Yu-Gi-Oh!", r"yu-?gi-?oh"), ("Dragon Ball", r"dragon ball"), ("Digimon", r"digimon")]
 TIPOS = [("Caja de sobres", r"\b(caja|booster box|display)\b"), ("Elite Trainer Box", r"\b(etb|elite trainer)\b"), ("Blíster", r"\bbl[ií]ster\b"),
@@ -26,7 +27,7 @@ TIPOS = [("Caja de sobres", r"\b(caja|booster box|display)\b"), ("Elite Trainer 
          ("Baraja", r"\b(baraja|mazo|deck|starter)\b"), ("Sobre en cartón", r"\bcart[oó]n\b|sleeved|blister booster"), ("Sobre", r"\bsobres?\b|\bbooster\b")]
 FUERA = re.compile(r"manga|papeler|mochila|estuche escolar|dvd|blu-?ray|pel[ií]cula|steelbook|portafolio|portfolio|archivador|carpeta|fundas?|porta ?mazo|tapete|alfombrilla|"
                    r"rat[oó]n|auricular|figura|peluche|camiseta|taza|cromos|panini|pulsera|reacondicionado|abiert|doble|lote|\bpack de\b|\b\d+ ?x\b|&|opened|proxy|replica|r[eé]plica|custom|coreano|korean|chino|chinese|cartas? suelta|single|\bpsa\b|\bbgs\b|\bcgc\b|graded|gradead|\b\d{1,3}/\d{2,3}\b|full art|alt art|secret rare|\bholo\b|reverse|promo\b", re.I)
-IDIOMA = [("ES", r"\(es\)|espa[nñ]ol|spanish|\bspa\b"), ("EN", r"\(en\)|ingl[eé]s|english|\beng?\b"), ("JP", r"japon[eé]s|japanese|\bjp\b|\bjap\b"),
+IDIOMA = [("ES", r"\(es\)|espa[nñ]ol|castellano|spanish|\bspa\b"), ("EN", r"\(en\)|ingl[eé]s|english|\beng?\b"), ("JP", r"japon[eé]s|japanese|\bjp\b|\bjap\b"),
           ("LAT", r"\(lat\)|latam"), ("IT", r"\bita\b|italiano"), ("FR", r"franc[eé]s|french|\bfr\b"), ("DE", r"alem[aá]n|german|\bde\b")]
 
 
@@ -92,6 +93,23 @@ def descargar():
             print("Miravia:", len(filas) - n0, "productos de cartas")
         except Exception as e:
             print("Miravia (Admitad) falla, sigo sin ella:", e)
+    # GAME, TCG Academy y Draco Tienda: sin feed, se leen sus fichas públicas (sus robots.txt lo permiten)
+    try:
+        from tiendas_web import leer_todas
+        CARTA = re.compile(r"pokemon|magic|lorcana|one-piece|dragon-ball|yu-?gi-?oh|digimon", re.I)
+        TCG = {"pokemon", "magic-the-gathering", "lorcana", "one-piece", "dragon-ball", "yugioh", "digimon"}
+        web = leer_todas([
+            ("game", ["https://www.game.es/sitemap/sitemap_productos.xml"],
+             lambda u: bool(re.search(r"(sobre|cartas|tcg|booster|caja-de-entrenador|baraja|lata)", u, re.I)) and bool(CARTA.search(u))),
+            ("tcgacademy", ["https://www.tcgacademy.es/sitemap.xml"],
+             lambda u: (lambda p: len(p) >= 3 and p[0] in TCG)(urllib.parse.urlparse(u).path.strip("/").split("/"))),
+            ("dracotienda", ["https://dracotienda.com/1_index_sitemap.xml"],
+             lambda u: u.endswith(".html") and bool(CARTA.search(u.rsplit("/", 1)[-1])) and not re.search(r"puzzle|funda|tapete|dados|portamazo|carpeta", u, re.I)),
+        ])
+        n0 = len(filas); filas += [x for x in web if sellado(x["nombre"])]
+        print("Tiendas web:", len(filas) - n0, "productos de cartas (de", len(web), "fichas leídas)")
+    except Exception as e:
+        print("Tiendas web fallan, sigo sin ellas:", e)
     cid, sec = (os.environ.get("EBAY_CLIENT_ID") or "").strip(), (os.environ.get("EBAY_CLIENT_SECRET") or "").strip()
     if cid and sec:
         tok = json.loads(pedir("https://api.ebay.com/identity/v1/oauth2/token",
@@ -209,7 +227,7 @@ def procesar(filas):
             fichas[k]["ofertas"].remove(prev)
         f = fichas.setdefault(k, {"juego": k[0], "tipo": k[1], "coleccion": coleccion(n), "idioma": k[3], "nombre": n, "img": x.get("img"), "ofertas": []})
         try: envio = round(float(str(x.get("envio")).replace(",", ".")), 2)
-        except (TypeError, ValueError): envio = 2.95  # envío normal de Todo Consolas
+        except (TypeError, ValueError): envio = 2.95 if x["tienda"] == "todoconsolas" else 0  # envío normal de Todo Consolas; el resto, sin dato
         f["ofertas"].append({"tienda": x["tienda"], "precio": precio, "envio": envio, "total": round(precio + envio, 2), "url": x.get("url"),
                              "stock": str(x.get("stock")) not in ("0", "False", "false"), "titulo": None})
     # eBay: un anuncio va a la ficha de su mismo juego, tipo e idioma cuyo nombre de colección sale entero en el título
