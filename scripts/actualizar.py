@@ -16,7 +16,7 @@ EPN_CAMPID = (os.environ.get("EPN_CAMPID") or "").strip()  # afiliado de eBay Pa
 
 RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 SALIDA = os.path.join(RAIZ, "datos", "productos.json")
-TIENDAS = {"todoconsolas": {"nombre": "Todo Consolas", "afiliado": True}, "mediamarkt": {"nombre": "MediaMarkt", "afiliado": True}, "ebay": {"nombre": "eBay", "afiliado": True}}
+TIENDAS = {"todoconsolas": {"nombre": "Todo Consolas", "afiliado": True}, "mediamarkt": {"nombre": "MediaMarkt", "afiliado": True}, "miravia": {"nombre": "Miravia", "afiliado": True}, "ebay": {"nombre": "eBay", "afiliado": True}}
 JUEGOS = [("Pokémon", r"pok[eé]mon"), ("One Piece", r"one piece"), ("Lorcana", r"lorcana"), ("Magic", r"magic:? the gathering|\bmtg\b"),
           ("Yu-Gi-Oh!", r"yu-?gi-?oh"), ("Dragon Ball", r"dragon ball"), ("Digimon", r"digimon")]
 TIPOS = [("Caja de sobres", r"\b(caja|booster box|display)\b"), ("Elite Trainer Box", r"\b(etb|elite trainer)\b"), ("Blíster", r"\bbl[ií]ster\b"),
@@ -72,6 +72,25 @@ def descargar():
             filas.append({"tienda": "mediamarkt", "nombre": n, "precio": pr.get("value"), "url": of.get("productUrl"), "envio": 0,
                           "img": (p.get("productImage") or {}).get("url"), "stock": "0" if "out" in str(of.get("availability", "")).lower() else "1"})
         print("MediaMarkt:", sum(1 for x in filas if x["tienda"] == "mediamarkt"), "productos de cartas")
+    m = (os.environ.get("ADMITAD_MIRAVIA_FEED") or "").strip()
+    if m:
+        # Feed enorme (casi 900.000 productos): se baja a disco y se lee línea a línea; solo la categoría de cartas coleccionables y producto sellado
+        try:
+            import tempfile, shutil
+            tmp = tempfile.NamedTemporaryFile(delete=False, suffix=".csv")
+            with urllib.request.urlopen(urllib.request.Request(m, headers={"User-Agent": "PillaoCartas/1.0"}), timeout=1200) as r: shutil.copyfileobj(r, tmp)
+            tmp.close(); n0 = len(filas)
+            with open(tmp.name, encoding="utf-8", errors="replace", newline="") as fh:
+                d = csv.Sniffer().sniff(fh.read(5000)).delimiter; fh.seek(0)
+                for x in csv.DictReader(fh, delimiter=d):
+                    n, cat = (x.get("name") or "").replace("&apos;", "'"), x.get("category_name") or x.get("categoryId") or ""
+                    if "Trading Card" not in cat or not sellado(n): continue
+                    filas.append({"tienda": "miravia", "nombre": n, "precio": x.get("price"), "url": x.get("url"), "img": x.get("picture"), "envio": 0,
+                                  "stock": "1" if (x.get("available") or "").lower() in ("available", "true", "1") else "0"})
+            os.unlink(tmp.name)
+            print("Miravia:", len(filas) - n0, "productos de cartas")
+        except Exception as e:
+            print("Miravia (Admitad) falla, sigo sin ella:", e)
     cid, sec = (os.environ.get("EBAY_CLIENT_ID") or "").strip(), (os.environ.get("EBAY_CLIENT_SECRET") or "").strip()
     if cid and sec:
         tok = json.loads(pedir("https://api.ebay.com/identity/v1/oauth2/token",

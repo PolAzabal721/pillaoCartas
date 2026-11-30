@@ -11,7 +11,7 @@ concurrency: { group: actualizar, cancel-in-progress: false }
 jobs:
   actualizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - name: Bajar y procesar
@@ -21,6 +21,7 @@ jobs:
           EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
           TRADEDOUBLER_TOKEN: ${{ secrets.TRADEDOUBLER_TOKEN }}
           EPN_CAMPID: ${{ secrets.EPN_CAMPID }}
+          ADMITAD_MIRAVIA_FEED: ${{ secrets.ADMITAD_MIRAVIA_FEED }}
         run: pip install -q pillow && python3 scripts/actualizar.py
       - name: Fichas, páginas de tienda y sitemap
         run: python3 scripts/generar.py --aqui cartas --sin-ejemplo
