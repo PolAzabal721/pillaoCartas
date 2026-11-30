@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T14:20:02+00:00",
+ "actualizado": "2026-11-30T14:43:49+00:00",
  "tiendas": {
   "todoconsolas": {
    "nombre": "Todo Consolas",
@@ -46,15 +46,6 @@
      "url": "https://www.awin1.com/pclick.php?p=46203893037&a=3149016&m=106903&clickref=cartas",
      "stock": true,
      "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 24.9,
-     "envio": 23.58,
-     "total": 48.48,
-     "url": "https://www.ebay.es/itm/920010256441?_skw=Pok%C3%A9mon+Mega+Lucario+EX+Baraja&hash=itemd634e27039%3Ag%3ApPgAAeSwOoxqw6Uk&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7ntPwFQMwlgewdE8%2B3OwZflie04hrENyuQ4TMUojBDqFCDN5K8zpLcAiFGILcvtDf%2Bjx%2FX9FLwf1U6%2BRn5f7nZ5tVg6RrGOkPDW21kycNzr2IvZVl59UqlFOm1O%2Bz6gyjKnpcjoiMxF%2BNWVxO%2Fx7kZGao%2Fe3um1Jvf5nG4MVQAnqKocI2YQks%2BPaDNYBOV77l43EPS%2Ffm3HyFkIUEclp5LXxULV62Vkx8uUe1cqc%2FcL%2B%2BbOoNN4Zq7c36a7OnKq3w1IW6wUGaCFnk7WMt%2BBR4dOLmOY%2FhAcgJAGgw7p8lHp%2F7EXpdmanat4qmTsf4s45dY%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
-     "stock": true,
-     "titulo": "Mazo de Batalla Liga Pokémon Mega Lucario ex Inglés 60 Cartas Edades 6+"
     },
     {
      "tienda": "ebay",
@@ -130,7 +121,7 @@
      "precio": 9.5,
      "envio": 10.89,
      "total": 20.39,
-     "url": "https://www.ebay.es/itm/336281219347?_skw=Pok%C3%A9mon+Corona+Astral+Bl%C3%ADster&hash=item4e4bec3113%3Ag%3A1SYAAeSw4KVoicLM&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kFOpntC5xe9PNbbKYY6FhwYsn4NIYVnrUKQiVxWUL99jb%2Fgl7LJz0WNAPwNCL0kA8LbJrvfegOndaiWMCBSgZf41Lzrh5dCpTQWMVaYPJMeN1YOE332uSlzopQl6HDTGlbJ2Xiwe5m5w4WSlQpg1lP%2Fg7lqR9YasJ4PPPCLkVsYfkOml%2FfpzCJQqnysyXLhagQxbHx%2B1vuYIjoJE2vXuQ1aMfRKZzZs%2BZMYB%2BSDXbA5UMtcIyeTKa6o9OG1yiChjG%2FjD8uzoJVPyuQnSKMHiL6gnTnh3l951v2wRnAYzK3dHLMY0%2FGr5VW6hmHSiDZFMw%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
+     "url": "https://www.ebay.es/itm/336281219347?_skw=Pok%C3%A9mon+Corona+Astral+Bl%C3%ADster&hash=item4e4bec3113%3Ag%3A1SYAAeSw4KVoicLM&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kFOpntC5xe9PNbbKYY6FhwYsn4NIYVnrUKQiVxWUL99jb%2Fgl7LJz0WNAPwNCL0kA8LbJrvfegOndaiWMCBSgZf41Lzrh5dCpTQWMVaYPJMeN1YOE332uSlzopQl6HDTGk1DdlBTdF3Kc7LImTmAJsg7jDp9DwwL36Cs42EvfjNq%2FQSZQCft35K%2FVZ%2B8QVvMa3wJKVCZUkPJkHp0D7%2FcPhArfktQUSPeswkKx7POoGTDZfGAk3JKWnVOLbP71fKsS9mx0cazil%2BgHnG4%2FNel7v1o1kCcCx3XiYU3iMWMkuU3jBj30EI0NUmkHh9gpwjEE8%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
      "stock": true,
      "titulo": "Pokémon Corona Astral STELLAR CORONA PREMIUM CHECKLANE BLISTER Moneda Dragonita"
     },
@@ -148,7 +139,7 @@
      "precio": 21.89,
      "envio": 14.9,
      "total": 36.79,
-     "url": "https://www.ebay.es/itm/358715941262?_skw=Pok%C3%A9mon+Corona+Astral+Bl%C3%ADster&hash=item538522e18e%3Ag%3AqpUAAeSwJX1rDXca&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lmFvuDyqIFlvhvaAb%2BM319ciBj14YPs8OH7gPexh86ZJyPuHswiorP00g5sKBzM5gVI4aXAglklSzurKaeafL4BsV3zYIh8JF9udj7rbbJY7D76QmQ6x0lgd0JtV6d6VbbTjp92A%2BVEi3VS6RkTKC%2BOSbREgGBexi%2BWfaC9kyiaELj7zeGMAAAUoT%2BIT1NH27vlXxFmbUWqqaiCAi8V1HHi4Ka1hvHqUj2D9uL3BdyWgQF4KMIlR%2FKRo8%2FWo7I7Kk5DPQJfgIuhbGzVUG5sy0hYY%2F4gcYz2gH%2B6F1lihB%2FJcJdwHulRuhoEdN0EQmoNZI%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
+     "url": "https://www.ebay.es/itm/358715941262?_skw=Pok%C3%A9mon+Corona+Astral+Bl%C3%ADster&hash=item538522e18e%3Ag%3AqpUAAeSwJX1rDXca&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lmFvuDyqIFlvhvaAb%2BM319ciBj14YPs8OH7gPexh86ZJyPuHswiorP00g5sKBzM5gVI4aXAglklSzurKaeafL4BsV3zYIh8JF9udj7rbbJY7D76QmQ6x0lgd0JtV6d6VY%2BHNj0SuRlrzec7hnYHz%2BUHYAhX0HE%2B6lrPBbuVlV5Pp5ene5Aq2kluGEzLmLZYivIEz4ceXAbTkrTB0sWCUBCgvWLsD4xN0pqJBH%2FurD1CSoy5p053sk8N%2BR8GqllTYfiyIJnJXttXupCTmFM51JlUSd8T%2BTaBYKi7v72QE0njSNOMqIrnaSCaORNSraElYY%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
      "stock": true,
      "titulo": "Pokémon-Escarlata y Violeta Corona Astral SCR Latias Blister 3 Sobres (ES)"
     },
@@ -205,7 +196,7 @@
      "precio": 52.25,
      "envio": 6.95,
      "total": 59.2,
-     "url": "https://www.ebay.es/itm/128200341324?_skw=Pok%C3%A9mon+Dominio+Delta+Sobre&hash=item1dd955f74c%3Ai%3A128200341324&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mRPx1gOhCORtw3nzz8o3ftj9xqlV7ZqGt2JMmkJ62a6%2B59Hm2vmJfl3%2FFzK6oOHypH6c7wKr2JG4gKrJE3PVgCcmic%2FO0PfafnW0E9ncKbjdnSo3K3Z9jmr2%2BrpOm1WFWYej%2BnsxVilsP%2Bw0%2BD7yx2f9APPw5Pjl310tFht4%2BTOzcHzuWZtWVq%2BH0UKAE6bAFK1nWwy0EuoNk%2BD8tkND05pZyOlPSnK4ks5FobHXXnQNeiMDZ21eoXLxgiv1kFPgCCsGwgyV%2FYqjoeB4MoHygL%2FgcuQ%2B8KcKLpa50IMuNzNrPBReHeCcehQYznfpY5Ios%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
+     "url": "https://www.ebay.es/itm/128200341324?_skw=Pok%C3%A9mon+Dominio+Delta+Sobre&hash=item1dd955f74c%3Ai%3A128200341324&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mRPx1gOhCORtw3nzz8o3ftj9xqlV7ZqGt2JMmkJ62a6%2B59Hm2vmJfl3%2FFzK6oOHypH6c7wKr2JG4gKrJE3PVgCcmic%2FO0PfafnW0E9ncKbjdnSo3K3Z9jmr2%2BrpOm1WFVV%2FZtaIf44tMgUfF5ylWzRVphQouF962Rg2blRNNVl9SmVs7gEarT3GRbZqfHo59Xs%2FdqIkm%2FKVrpVepX3MonNuq0tM6wTDftLE92b6Z1fD8rTS%2BMuND5Sov1ZypKeocqRHVakAIkt%2B%2FyNvNSDsjacx40ZHuQYMONT1V0Kxy%2BaVHsyGP5N1XY7wxIjgvu%2F0IM%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
      "stock": true,
      "titulo": "Blister 3 Sobres Cartas Megaevolucion Dominio Delta Pokemon"
     }
@@ -244,7 +235,7 @@
      "precio": 29.66,
      "envio": 15.95,
      "total": 45.61,
-     "url": "https://www.ebay.es/itm/398415345461?_skw=Pok%C3%A9mon+Fuerzas+Temporales+Bl%C3%ADster&hash=item5cc367b735%3Ag%3AaewAAeSwLcNqsJOJ&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lKxEnBaUn1IiRblllF89ssUnzAgn0jHcNDQCbGSHqEbtYEmeftXaj%2BNUgt1tcPWldrguRJJdWNdmXaJlKnk9DlcE3zZ4ncieP0K8n94ja9QVH9FPiszd9WNMwh4hVlsL4trCll77rZ8qXd45VhFsRW0p%2Bi5GvpKXvSQ0sjuvmjGvWn4xO5D0RQWxIR4VMauQyaajMaOS9QsckjnO2gFYuTIIqjiOTKXCJo23132YDJaCS6NKU3gKiyMs9VnLg2lyC1Y7kexvygnX8RjRrDsAWAsdcdxwuey026iEPhv66OUFLRIIkN%2BlSJRl1DagjH5v4%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
+     "url": "https://www.ebay.es/itm/398415345461?_skw=Pok%C3%A9mon+Fuerzas+Temporales+Bl%C3%ADster&hash=item5cc367b735%3Ag%3AaewAAeSwLcNqsJOJ&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lKxEnBaUn1IiRblllF89ssUnzAgn0jHcNDQCbGSHqEbtYEmeftXaj%2BNUgt1tcPWldrguRJJdWNdmXaJlKnk9DlcE3zZ4ncieP0K8n94ja9QVH9FPiszd9WNMwh4hVlsL7KCD2cpogR4ROAbb%2F6i78mBJFtINGzl7OQlm0g5xEwqc%2BdxIc%2F5NPXmbjhuGFBmS1JOg7UJTUzRnjfZ7Y%2Fyq0b%2BoKXjbtqyhDWk3WcpaUQX99iIbhoSjQSqBG%2FdiZVXhIMuJU9fesInL5QDqYJK9DFcKFQSXk%2FNYJiNS7J2fi7gmBxNbAgTcAZw2csqELWe%2B0%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
      "stock": true,
      "titulo": "💥 Pokemon TCG Fuerzas Temporales Blister Booster Pack Moneda Bellibolt Nuevo Precintado."
     }
@@ -751,7 +742,7 @@
      "precio": 46.37,
      "envio": 19.06,
      "total": 65.43,
-     "url": "https://www.ebay.es/itm/267838976323?_skw=Pok%C3%A9mon+Slashing+Legends+Lata&hash=item3e5c727143%3Ag%3A04IAAeSwl2Jq8j48&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lISx2ZlpucEvbz0j%2B6Yi9Y%2BTxgXU1Gz%2BMeYEbTSaLYg3zIod4%2FNY0uhqex9ZHEQGUYJZUmXUfd%2By7lZJkjDiGttGbCkYzQ9YBx5y72%2Bkmq5pQORjHRX8Ny%2BFlGpp4WCkKDwYHE6vtCmo9X%2FAU2eTL4lGnuGGdlpkwfl%2BPaEW33m1Gtfi8uhNkI8x0uBgb%2FGuDrPo1z2%2BMTQlkQNlKL7ThDnUMfjzHMnHt00ptC5dtwx2ITEetv1l8g7%2FPSx%2FcrMwjbwdXV1A%2BdH9e%2Bdjfbq5DrMsE7r5qOQsBoGzCapq%2BIZvOBWD44IpJk5eawHIwqnJY%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
+     "url": "https://www.ebay.es/itm/267838976323?_skw=Pok%C3%A9mon+Slashing+Legends+Lata&hash=item3e5c727143%3Ag%3A04IAAeSwl2Jq8j48&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lISx2ZlpucEvbz0j%2B6Yi9Y%2BTxgXU1Gz%2BMeYEbTSaLYg3zIod4%2FNY0uhqex9ZHEQGUYJZUmXUfd%2By7lZJkjDiGttGbCkYzQ9YBx5y72%2Bkmq5pQORjHRX8Ny%2BFlGpp4WCkIuQbns5TsKeDRIvnUJXjML0BYUYolvQxsiYxMonUYsVfMUb7wWNdPfPkQiu4kUuJ6%2FfMezMir%2FE8c%2BB7PAKrjEbDM2sJ88nKBnKsulw%2BetlVAcfKuxk4SV6V3AjBNaw6vrgMnhKUlAAQmCE1N6icjFtn1rUGn7qEZG6cAkgwaoq2wqHG2BHP0IdhkoH4OZnOo%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
      "stock": true,
      "titulo": "Juego de cartas coleccionables Pokémon Slashing Legends Tin Zacian y Koraidon inglés 40 cartas 2025"
     },
@@ -763,15 +754,6 @@
      "url": "https://www.ebay.es/itm/278390540385?_skw=Pok%C3%A9mon+Slashing+Legends+Lata&hash=item40d15e8861%3Ag%3AX4wAAeSwJMFqruEj&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
      "stock": true,
      "titulo": "JCC Pokémon Slashing Legends Koraidon EX Coleccionistas Lata 5 Booster Pack Eng 2023"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 37.61,
-     "envio": 31.67,
-     "total": 69.28,
-     "url": "https://www.ebay.es/itm/257612554981?_skw=Pok%C3%A9mon+Slashing+Legends+Lata&hash=item3bfae7a2e5%3Ag%3AH4cAAeSwJxVqToup&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
-     "stock": true,
-     "titulo": "Pokémon Slashing Legends Tin [Koraidon ex]"
     }
    ]
   },
@@ -931,7 +913,7 @@
      "precio": 16.59,
      "envio": 23.35,
      "total": 39.94,
-     "url": "https://www.ebay.es/itm/398290129413?_skw=Pok%C3%A9mon+Mega+Lucario+EX+Baraja&hash=item5cbbf11205%3Ag%3AZzsAAeSw0hNqgObX&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7ktY7ct2mKks6WA8nislFIfeZHBEZdc8VwRJQqhC3qfcUcWgAOO8pVzQngs32JpbwYOotRZ8XWqMqyuhTxUyvmkvhvbkbQMWBwvedzMfw%2FSkODtV6IqRlgWhDrr629h5hf4WKJWZ5cBDAQR0DFEHV%2Fk77tHBzHLLCzgJte4fbQjm4Sm8Tsg511Z1%2FebLNm0vqUrANkFwCN3c8HKsuHVihxVpeY8Iz%2B9%2Ff1OIPpUdtcCU0JXTEtBhPvgUvnvxyEi2I5SaEtU%2FnpWPs7XGzAiFuJo6UIXExM25N%2BiJ31V%2F2rQRu2g1ciOE0E8yEWnu7zwvKY%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
+     "url": "https://www.ebay.es/itm/398290129413?_skw=Pok%C3%A9mon+Mega+Lucario+EX+Baraja&hash=item5cbbf11205%3Ag%3AZzsAAeSw0hNqgObX&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7ktY7ct2mKks6WA8nislFIfeZHBEZdc8VwRJQqhC3qfcUcWgAOO8pVzQngs32JpbwYOotRZ8XWqMqyuhTxUyvmkvhvbkbQMWBwvedzMfw%2FSkODtV6IqRlgWhDrr629h5heL9ceZnzrlu3cL3%2B8BOLQJfpMS2V4ocNLv5SnvqHgfjS8GZJ9cPEz247rcZb5XrG96%2BaVY529beNwXnfBicvt3NXw4l68CsUmY%2FWTV2IJaoalrCv%2B5%2BCEyzGZqpar7%2Bbu36sJpT21pAarve49O1Ly5iJXqe7VljxkIjyvw194OvYnJORRJTW5KHH44gXp2v%2Fw%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
      "stock": true,
      "titulo": "Pokemon Juego de Cartas Coleccionables Mega Lucario Ex Liga Mazo de Batalla 2026 Sellado Nuevo"
     }
@@ -961,7 +943,7 @@
      "precio": 45.3,
      "envio": 8.01,
      "total": 53.31,
-     "url": "https://www.ebay.es/itm/398098209767?_skw=Pok%C3%A9mon+Mega+Lucario+EX+Baraja&hash=item5cb0809be7%3Ag%3AyY4AAeSwM89qmuZj&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kHOuuolVSFuG6nTtR52JRoI4uHrRb1OclBqKQyM8rVNb%2BJkJfv9VGpfrXGCFhYcYf8y2hkqeMwLHfT0ephHNRxFzQE%2BbWTIB0ADQy1qnpP8m60bwjykW%2FEvdchvgSLtdGlcrhlUTTJ%2FMN0ZZMIwEpaFAfaoa7V953klh%2F9DjbPN%2BLgBq56nIU5Aee8VhYzCjAcyXfml2eDeOLM5eD6RNi2%2F5B6zoo1cGIg5sYigUFDDIeLaSuufeH96ym9k%2FPlKAQAldOV8db1cxu73bqjcm7yLe5%2Fb5EA6wC2ow05x3s259IJlozq6kJnjnVBg9TS2OE%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
+     "url": "https://www.ebay.es/itm/398098209767?_skw=Pok%C3%A9mon+Mega+Lucario+EX+Baraja&hash=item5cb0809be7%3Ag%3AyY4AAeSwM89qmuZj&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kHOuuolVSFuG6nTtR52JRoI4uHrRb1OclBqKQyM8rVNb%2BJkJfv9VGpfrXGCFhYcYf8y2hkqeMwLHfT0ephHNRxFzQE%2BbWTIB0ADQy1qnpP8m60bwjykW%2FEvdchvgSLtdFPd%2FbixImq3Ccc7hNwgEl7vAikT1tbSXowWJ0aoWVdi8kG0b2cYfPBoFhTBXBSNUKJibqN3%2Bs5i85vA3W1g4LO5uiws0tu0i6hdr27%2BF1QMrZ1oTu8I6WxYa0C%2FbK2FjKTN6AxOGt6ZmlzSPXcuQzC4t5xgJrkTMOBkSezsZRgyMDr9Ly%2F0uGKXIzy%2F5HaUPg%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
      "stock": true,
      "titulo": "Mazo de jcc Pokémon Mega Lucario Ex (ITA)"
     },
@@ -1229,27 +1211,6 @@
    ]
   },
   {
-   "id": "Pokémon|Blíster|papeleria|?",
-   "juego": "Pokémon",
-   "tipo": "Blíster",
-   "coleccion": "papeleria",
-   "idioma": "?",
-   "nombre": "Blister papeleria Pokemon",
-   "img": "https://img3.slatic.net/g/fb/kf/E510615fc5d374425a69d3621cc711b8dV.jpg",
-   "sobres": null,
-   "ofertas": [
-    {
-     "tienda": "miravia",
-     "precio": 15.12,
-     "envio": 0.0,
-     "total": 15.12,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374719053503897-s6187762743901593.html",
-     "stock": true,
-     "titulo": null
-    }
-   ]
-  },
-  {
    "id": "Pokémon|Blíster|corona astral|DE",
    "juego": "Pokémon",
    "tipo": "Blíster",
@@ -1381,21 +1342,21 @@
     },
     {
      "tienda": "ebay",
-     "precio": 22.12,
-     "envio": 14.98,
-     "total": 37.1,
-     "url": "https://www.ebay.es/itm/404964461234?_skw=Pok%C3%A9mon+Fuerzas+Temporales+Bl%C3%ADster&hash=item5e49c34ab2%3Ag%3AE%7EQAAeSwlMZqGpT3&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7n7SwvnKrFd85%2Bj6zP%2BlXU6JkBzHMb0Pxa%2BjwOooycOf80JJ7ASh5ax9vCWNa3oElvtguGmctZh4ckct6e9n0%2FXdDeyQTHLrCtH2qBQuQnvaQaTP5s5HOP%2B7bkqewv%2BPcl6tD%2BWU3Kim0gvLClR1igz0lXkPQJVpZ6ZgFGTh8jznvW8fNqUFj8pYOf84%2BvHi%2BPE4SSX%2BODGRrtMsaToOVK06yMKvzWOCH3hrB6CrIjNbIXwVgl%2Fs%2F81fYWp%2Bfcltz0WEr0pPEyBOmteEpqVTebD0ZfPANXrCze68FXC0jrR3aEvQXiDdR7PcLK2AStgq7I%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
+     "precio": 12.16,
+     "envio": 21.3,
+     "total": 33.46,
+     "url": "https://www.ebay.es/itm/800707420154?_skw=Pok%C3%A9mon+Fuerzas+Temporales+Bl%C3%ADster&hash=itemba6de19ffa%3Ag%3AA2wAAeSwzkRqha4t&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
      "stock": true,
-     "titulo": "Pokemon Juego de Cartas Coleccionables: Escarlata y Violeta Fuerzas Temporales Checklane Blister - Bellibolt"
+     "titulo": "Pokemon - Fuerzas Temporales - Escarlata y Violeta - Blister de refuerzo premium de 10 cartas"
     },
     {
      "tienda": "ebay",
-     "precio": 30.18,
-     "envio": 10.77,
-     "total": 40.95,
-     "url": "https://www.ebay.es/itm/227026382750?_skw=Pok%C3%A9mon+Fuerzas+Temporales+Bl%C3%ADster&hash=item34dbd3af9e%3Ag%3APRkAAeSwfcBo75RX&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
+     "precio": 22.12,
+     "envio": 14.98,
+     "total": 37.1,
+     "url": "https://www.ebay.es/itm/404964461234?_skw=Pok%C3%A9mon+Fuerzas+Temporales+Bl%C3%ADster&hash=item5e49c34ab2%3Ag%3AE%7EQAAeSwlMZqGpT3&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7n7SwvnKrFd85%2Bj6zP%2BlXU6JkBzHMb0Pxa%2BjwOooycOf80JJ7ASh5ax9vCWNa3oElvtguGmctZh4ckct6e9n0%2FXdDeyQTHLrCtH2qBQuQnvaQaTP5s5HOP%2B7bkqewv%2BPckTfAaw86G%2BbQ526mXCe7JSSFENSudiY7kb04LMadNCIxg6v7nKZgG%2B8qEujzseTbtjZC0Z56VmLJX%2BvjmkY871n4KuXCaDj7TKLvGEzNC2JfV2cAC9TqLWJ3NV6BMPOwKD%2B3vi0FCQjsH8IVPkVpkOE1%2FQCKJLv5L0OvpJGjOw2FnGuicYNqXOdJFTqR%2FRp%2FI%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
      "stock": true,
-     "titulo": "Pokemon Juego de Cartas Coleccionables Escarlata y Violeta Fuerzas Temporales Triple Blister Cleffa Paquete Promocional"
+     "titulo": "Pokemon Juego de Cartas Coleccionables: Escarlata y Violeta Fuerzas Temporales Checklane Blister - Bellibolt"
     }
    ]
   },
@@ -1507,7 +1468,7 @@
      "precio": 38.9,
      "envio": 10.0,
      "total": 48.9,
-     "url": "https://www.ebay.es/itm/860138541921?_skw=Pok%C3%A9mon+Dominio+Delta+Sobre&hash=itemc844409361%3Ag%3AM7QAAeSwQrtq9i9-&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lvEIXl4NF0RIcGley2Jv%2BjyrjNYAlKGuYMrFL1Qtr4NiUdQjkouuhdbFDxA2E3oatc1AqYO5oMSM6hH4fdx67IKg1RS1LfxYSiR2iQoXO7XxSpDESlLwFY72VOsNFqeA0miWAeU7Ferpt7gpPhVqJCjI912DSqv%2Bw8PkhqQr2ReAvpm02oQeLhKTNaWJsQL8Rb9xBPOB%2B%2BYAORbYiOprEYTWN%2BOlT40JnSkELcQq8TVaJpkIKXt8O306iLncrj1GeZpis2jmvWHNbMXjVU0zyfhgetMOYEcA0EwTQfiXSLZMpKJyN%2FcF0Hn1QXrLaVklc%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
+     "url": "https://www.ebay.es/itm/860138541921?_skw=Pok%C3%A9mon+Dominio+Delta+Sobre&hash=itemc844409361%3Ag%3AM7QAAeSwQrtq9i9-&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lvEIXl4NF0RIcGley2Jv%2BjyrjNYAlKGuYMrFL1Qtr4NiUdQjkouuhdbFDxA2E3oatc1AqYO5oMSM6hH4fdx67IKg1RS1LfxYSiR2iQoXO7XxSpDESlLwFY72VOsNFqeA2%2BmSlTekbNPbZrxS7dVsfBPzXYhSW3bOvb%2B0e9i4B%2FTnOnxSIaVNFwRYTDFgdjgIT%2BJ2ukab4jeC4HaaFyy%2FKYilooVRkzBK%2BzlaXIpF1uSJO3dUN7cwVd%2F5IwkOoWrcEuqHNTK0WhfrsqoqbnAnIErbVLzmQBMaQPlPwBuHPXe2JulIbaq2iJC3WaiFDa9e4%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
      "stock": true,
      "titulo": "Pokémon JCC Megaevolution Dominio Delta Bundle 6 Sobres Italiano Nuevo Sellado"
     },
@@ -1576,7 +1537,7 @@
      "precio": 130.41,
      "envio": 22.57,
      "total": 152.98,
-     "url": "https://www.ebay.es/itm/257822547009?_skw=Pok%C3%A9mon+Fuerzas+Temporales+Bundle&hash=item3c076bdc41%3Ag%3AaykAAeSw1Wdq4bUW&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kwYeT5hK%2B3KHy4hpZ7FuKxuFdeARo0fl6uOC50i6oEk81dxSbr3xkaLb9iS8rcgHPKW9D4k%2BvnyS69CtKyGjDIQ7AP9MXrRZDcHNLnRk0e2CwxjoHRqGxMrg%2FJ1UMtuTiruemB3n2vInyjEFVlxXpEt4khy9QodCM47oAzAzDBT9c3%2BesTcetKpvTdSUPR85%2FEm2D1SlGhw7O0UDJLp4GeEwvw8E%2BwlgdpdtJpbNauGQUI%2FgX1FYwr0PSutVoLfVLPMrqpNpynwAeZcO0A12tl9S4Bf0uMHNHVHhZnN1d7q8xLZ8A%2BQ7ko7Ef3HXO1a3I%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
+     "url": "https://www.ebay.es/itm/257822547009?_skw=Pok%C3%A9mon+Fuerzas+Temporales+Bundle&hash=item3c076bdc41%3Ag%3AaykAAeSw1Wdq4bUW&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kwYeT5hK%2B3KHy4hpZ7FuKxuFdeARo0fl6uOC50i6oEk81dxSbr3xkaLb9iS8rcgHPKW9D4k%2BvnyS69CtKyGjDIQ7AP9MXrRZDcHNLnRk0e2CwxjoHRqGxMrg%2FJ1UMtuTgxUKxZYz9RnB6a0PxyHcQOp1Xa9sldRGj%2BOXF2ZrTJOE4xlxGRXUzupqmp5X44EhYVPZTSU7vr%2BRufUAt9%2FVuRQM3yAtGB2LsG89Ugi3Aur8ihnUjrEZMMa6cHPCHgESiNeMOUWJNmlBtZJojtJN83jtzOWzZbpizt9q2pO5TGtnUY6GwNQFhaPGvvgOIgevo%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
      "stock": true,
      "titulo": "Pokemon Juego de Cartas Coleccionables Escarlata y Violeta Fuerzas Temporales Booster Bundle. Nuevo y precintado. "
     }
@@ -1786,7 +1747,7 @@
      "precio": 60.15,
      "envio": 0.0,
      "total": 60.15,
-     "url": "https://www.ebay.es/itm/940016652066?_skw=Pokemon+sobre+carton&hash=itemdadd5bcf22%3Ag%3A0r8AAeSwTb9q0X%7En&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7npxsB5RdVhn6SW3puLF42TGO5zRon3QBtfrH2m7ZHSb8RT2HqDMSyAMceKkbZnHk1%2F1WJkPQb0FHa3VGUVk3eu3awdiSuXthOEhlYXohYUttcRzOxZj7d7nNhd9JI3iO%2BmOlMaF%2F7lT2kXbcxlWm4CX7kZk8%2BwUEkR7nZbfXQS8XqrHmrknwxyW1St2tmLs6UQSNGvYivvpd98DxdjDtnHNmJnCCMW5s1n1TwNOLIE96BtY5r7Dsi1T%2FuadiaABBLKiaCWhaj%2FRzQqQu5YAqnK7VvD6MjwfXjT8z%2BtrNVAIQ%3D%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
+     "url": "https://www.ebay.es/itm/940016652066?_skw=Pokemon+sobre+carton&hash=itemdadd5bcf22%3Ag%3A0r8AAeSwTb9q0X%7En&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7npxsB5RdVhn6SW3puLF42TGO5zRon3QBtfrH2m7ZHSb8RT2HqDMSyAMceKkbZnHk1%2F1WJkPQb0FHa3VGUVk3eu3awdiSuXthOEhlYXohYUttcRzOxZj7d7nNhd9JI3iO8VkFE5xq%2B4khiLvuPHU3%2B9cdIz5pPjcPNWaUDiMA6M48J1C7bd6yWaugkjIQsUOKi%2BXUpADDRCiYlJdiZkOpSML1YAZbvoY3xJ94%2BqKXx421ZX9%2BUaIa8tBAaPX0d4hXke1IlsEsWAL9XbzJZzv6zPyD1JhkA1Q4TfM19%2BG7Q2PQ%3D%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
      "stock": true,
      "titulo": "POKEMON Caja de cartas coleccionables con 4 sobres y carta XL TCG-EX-MARZO 2025"
     },
@@ -1795,7 +1756,7 @@
      "precio": 43.14,
      "envio": 25.23,
      "total": 68.37,
-     "url": "https://www.ebay.es/itm/920199360695?_skw=Pok%C3%A9mon+Slashing+Legends+Lata&hash=itemd64027f0b7%3Ag%3A8O4AAeSwnEBrDKwO&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nCPiP8O%2BTnQujvPRc6KdSR%2F0%2FKfxpgL%2BvbiWsyd5IAt9guaIG%2Fxuceid0SAgeIym8Wq6%2FAjUST14mBWgA9W1qlQ1L0H42Sb5eiIfn4EnzMaW6BNrd34VvcEksSGeiM%2F7%2BdN6d4LUHJoSN87nxvN25%2FFI8yaFUPZ6UuPbqe8wV8b8lEhvJAdHVYVle%2BnhJZ2CZLZhUhdvcYl9uskN1l%2BA4MAwGEe5AdGRczr4ONNv1syAFMfORrpym5Em6AF7mYTpGr27PRljmbYNbHI6ZHwLoZC6CLEXMXy1fzJFuMs%2FUtEuJnu9EOgJjo%2Bd9rr3IZTX8%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
+     "url": "https://www.ebay.es/itm/920199360695?_skw=Pok%C3%A9mon+Slashing+Legends+Lata&hash=itemd64027f0b7%3Ag%3A8O4AAeSwnEBrDKwO&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nCPiP8O%2BTnQujvPRc6KdSR%2F0%2FKfxpgL%2BvbiWsyd5IAt9guaIG%2Fxuceid0SAgeIym8Wq6%2FAjUST14mBWgA9W1qlQ1L0H42Sb5eiIfn4EnzMaW6BNrd34VvcEksSGeiM%2F79VEt%2FRPB3Ii3Qu3EUXwmHtmXJeRr8m8kGjdGJHKpBNLpRGAOOt%2BEP8SsWa4fNQ%2B2z9Vv3phQcen186yf%2Fct%2FUKMlqCDCB6lWXa%2BeP6fSHsANNjzHyYw7klDdcLnKvf3LVdJ1radpFIuoG3PQYKYFL7gvVZBfHUdNDF6UEukliK9BInVt4EFwm7tOYc6T8SweU%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
      "stock": true,
      "titulo": "Juego de cartas coleccionables Pokémon Slashing Legends Zacian ex caja de hojalata sellada refuerzo + promoción 2025"
     },
@@ -2209,21 +2170,21 @@
     },
     {
      "tienda": "ebay",
-     "precio": 66.65,
-     "envio": 21.24,
-     "total": 87.89,
-     "url": "https://www.ebay.es/itm/366541541278?_skw=Pok%C3%A9mon+Mega+Greninja+EX+Colecci%C3%B3n&hash=item5557940f9e%3Ag%3AyiMAAeSwzIZqR2Fv&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
-     "stock": true,
-     "titulo": "Pokemon TCG: Mega Greninja EX Colección Premium Caja Chaos Rising 7/3 PREORDEN"
-    },
-    {
-     "tienda": "ebay",
      "precio": 179.63,
      "envio": 33.87,
      "total": 213.5,
      "url": "https://www.ebay.es/itm/206493249293?_skw=Pok%C3%A9mon+Mega+Greninja+EX+Colecci%C3%B3n&hash=item3013f4ef0d%3Ag%3AqLsAAeSwiiFqgHF1&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
      "stock": true,
      "titulo": "JCC Pokémon Mega Greninja EX Caja Colección Premium - TOTALMENTE NUEVO x3 "
+    },
+    {
+     "tienda": "ebay",
+     "precio": 228.59,
+     "envio": 40.51,
+     "total": 269.1,
+     "url": "https://www.ebay.es/itm/336669874208?_skw=Pok%C3%A9mon+Mega+Greninja+EX+Colecci%C3%B3n&hash=item4e63169820%3Ag%3A4goAAeSwoS9qR-P1&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
+     "stock": true,
+     "titulo": "Pokemon Mega Zygarde + Greninja + Héroes Ascendidos EX Colección Caja Paquete!"
     }
    ]
   },
@@ -2281,7 +2242,7 @@
      "precio": 79.65,
      "envio": 38.59,
      "total": 118.24,
-     "url": "https://www.ebay.es/itm/158106828841?_skw=Pok%C3%A9mon+Mega+Venusaur+EX+Colecci%C3%B3n&hash=item24cfe6c029%3Ag%3AnIAAAeSwRQxqX-0h&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7k9X2mt1EK6zND%2FotXf4TXSYqQgTp5HaPn2%2FfFqSzWhZIDNv4WjkEY0MrsnNtnpowZw1%2B%2BeJtit6SVvRz9hQMPL3SGc0r406W4rY1b8mHZFFgGmzN2SL0gpdQKKINokrEdpt3acnUdEvqJqdHX1aOOcE2vRztp%2FMv8WA6jP%2BHM2FMILPgA%2BdsbkDTff0UpKi7ZP7pOWMhp4uAk6PvyF8jTOvhZ%2FA12VW55KqtKtKBKsEqUlsfVYcGylbuEiSBbrK1I9LTi4ZhzTnMdXvRMYk1bOnmYPgTe602YxudGG3pwR%2FN4OYJ%2FQpd73f2IyaFeWVgk%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
+     "url": "https://www.ebay.es/itm/158106828841?_skw=Pok%C3%A9mon+Mega+Venusaur+EX+Colecci%C3%B3n&hash=item24cfe6c029%3Ag%3AnIAAAeSwRQxqX-0h&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7k9X2mt1EK6zND%2FotXf4TXSYqQgTp5HaPn2%2FfFqSzWhZIDNv4WjkEY0MrsnNtnpowZw1%2B%2BeJtit6SVvRz9hQMPL3SGc0r406W4rY1b8mHZFFgGmzN2SL0gpdQKKINokrEeAqjZooIdJeiue4AvRv5RiolHC3B3KPHcwckuiLUiYakL7yiQ4xZDJHK%2F2I7BH%2F5MylPUkMzmKPWcOCptnwYcSf5XBINv1NiRlnmQWbVlnDUYvkSO51EHEa5CV%2BVNjIaLr9%2F1CIz9Eos1W2bDR7YVgXGSMO39EFjBUvyP30QwaTw9Q9aWL8h5LwIKwcORetBs%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
      "stock": true,
      "titulo": "Pokemon Juego de Cartas Coleccionables Mega Venusaur ex Premium Caja Sellada Nueva"
     }
@@ -2359,7 +2320,7 @@
      "precio": 60.85,
      "envio": 23.04,
      "total": 83.89,
-     "url": "https://www.ebay.es/itm/147343264220?_skw=Pok%C3%A9mon+Mega+Zygarde+EX+Colecci%C3%B3n&hash=item224e57c9dc%3Ag%3AwbsAAeSwdDpqHIS-&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kwyP9py%2BdnB2XbY4BMyvdczPuqAahEsP6ufb%2B9VWygPb3HOBwm%2B8VbxToFAa5Dl4MFWh%2FEgV0UPOjwITsOUl8IW8wY%2BkWfXyVRCLM7Knk88OeZFFXcrEwUCmfeTsSzwJimvfVulX8iC47IKIRIDP5QgaLBu9JM%2FFDgc5UQO7OnDGn1duNxfJbRvlN439ZqDnj%2FT823pIssfiTOOO08vjrPQEoXeNPpWmuKuZcVqbxtJDf5xvwB8dcwOJE6%2BRU%2FMRPN1CyqjFYi5n%2FosT4u6rxJpDSX2QX5gEJulCd3M12C%2Bt%2B2hYZKbHhdF11wwY9G6Aw%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
+     "url": "https://www.ebay.es/itm/147343264220?_skw=Pok%C3%A9mon+Mega+Zygarde+EX+Colecci%C3%B3n&hash=item224e57c9dc%3Ag%3AwbsAAeSwdDpqHIS-&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kwyP9py%2BdnB2XbY4BMyvdczPuqAahEsP6ufb%2B9VWygPb3HOBwm%2B8VbxToFAa5Dl4MFWh%2FEgV0UPOjwITsOUl8IW8wY%2BkWfXyVRCLM7Knk88OeZFFXcrEwUCmfeTsSzwJjJ06DJU7AY6CFzfD5aYg6JwsQfSi877U7MIrx9NBbhDiYYA373vCbMy81WGEF%2BSbWv1lkVUXqAb91MYOXLzRU7LAICannOHZT%2Bb54hopvGc%2B7HgHDLSS6YWAkGMF4jsl3pgW%2B3AQCmlbdmFEpvPljk3%2BB1gqZeE%2BF6Q5ybzFhrBH7wulZG5P1CH2Q1obqqxIQ%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
      "stock": true,
      "titulo": "Pokemon Juego de Cartas Coleccionables Mega Zygarde Ex Premium Caja Sellada de Fábrica"
     }
@@ -2513,7 +2474,7 @@
    "coleccion": "Slashing Legends",
    "idioma": "DE",
    "nombre": "Caja de sobres Slashing Legends Pokémon (DE)",
-   "img": "https://i.ebayimg.com/images/g/xbUAAeSwI1xqRW8z/s-l500.jpg",
+   "img": "https://i.ebayimg.com/images/g/L2YAAeSwQr9q90am/s-l500.jpg",
    "sobres": 36,
    "ofertas": [
     {
@@ -2521,7 +2482,7 @@
      "precio": 42.04,
      "envio": 23.67,
      "total": 65.71,
-     "url": "https://www.ebay.es/itm/358743898874?_skw=Pok%C3%A9mon+Slashing+Legends+Lata&hash=item5386cd7afa%3Ag%3AxbUAAeSwI1xqRW8z&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mjtKgSl08RvGIyLxwYJfM9icYeiuxuhAxLUKYWvx9%2Bm4u7805Q5lS8b7e2L%2FKJLxMuQyrsRxAsZUsz0qKwWvAAwZ%2BOtsWo%2Fcn4LlLK%2FIT3aqzSm1nZZrXNOVgCV%2FE9yeVF3KXnLJDreoKlzPvPgxG90O7qTevD38gM8Nc0NkymMKD93T%2FxGhx0LgZPuoZ9OzDrwo%2BN53uQ0sBQv9ZMuQLqdi8B%2BQBvDqQucKlHC2mJuWtQMMwK6NZmHF7gfnilTYUKGY7mFOeum6qL1rsglnFVljd%2BZRgTyJ50b9Ej3uFtEqRB9%2FukUN1J6vR6t8rXutM%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
+     "url": "https://www.ebay.es/itm/358743898874?_skw=Pok%C3%A9mon+Slashing+Legends+Lata&hash=item5386cd7afa%3Ag%3AxbUAAeSwI1xqRW8z&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mjtKgSl08RvGIyLxwYJfM9icYeiuxuhAxLUKYWvx9%2Bm4u7805Q5lS8b7e2L%2FKJLxMuQyrsRxAsZUsz0qKwWvAAwZ%2BOtsWo%2Fcn4LlLK%2FIT3aqzSm1nZZrXNOVgCV%2FE9yeUSJqlk0t1cTtOEEp5z3ThsnHxnmyaCje8idLDw2xLhcN%2FF%2BYMIZIK6MqLygi2ipGRXGQJNrpBHjUcL3uF0%2FnZewPXt19c4NyQmUpFihMCz0pVyTXhpeDG7acc2JSOKHu9Sd4ejZPUdzIRktNBL%2BxdDqPj2nSQ8Q1VgbAbB0vHvlc8LtWfZ964SJemA9s4CCqo%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
      "stock": true,
      "titulo": "Juego de cartas coleccionables Pokémon Slashing Legends Tin Zacian ex Booster caja promocional 2023"
     },
@@ -2551,7 +2512,7 @@
      "precio": 65.27,
      "envio": 27.52,
      "total": 92.79,
-     "url": "https://www.ebay.es/itm/206711498872?_skw=Pok%C3%A9mon+Team+Rocket+Lata&hash=item3020f72878%3Ag%3AYAsAAeSweHhq%7EifT&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nInDIZYa6c68H69fdnzuEFxTGvhE0d3GWDvaZOBESk4Vk8PqVBUQ1EK2RYIzi%2B4kcVL8QMhJDcVHMXijawCc9FkzcHpaiv7QOTUFv53T%2BP8bajk761AqbIE1NJJvpq%2FE3Yjq7nTRySmme95XLA6IhBuP9yKlygPyXB9brJw4MM7YHPGPirxPECzTzGdd0kXFFCPO1rYzZeKYXBGq4NKYIySS%2F0DXb9R4h5Tri%2BXd%2FEUiEJXdYBwVxL3eGreQDZwjhKt7NPfrZa%2BDRRYp2gE1gT4UCeZp4Q8HESNYX0fpEAbLCQloTE7XcsGaUsJPnZWAw%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
+     "url": "https://www.ebay.es/itm/206711498872?_skw=Pok%C3%A9mon+Team+Rocket+Lata&hash=item3020f72878%3Ag%3AYAsAAeSweHhq%7EifT&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nInDIZYa6c68H69fdnzuEFxTGvhE0d3GWDvaZOBESk4Vk8PqVBUQ1EK2RYIzi%2B4kcVL8QMhJDcVHMXijawCc9FkzcHpaiv7QOTUFv53T%2BP8bajk761AqbIE1NJJvpq%2FE13oF7uFguTp3egAqdsCBqp%2BEX8e3fTv%2FVnlvMzFqqvlchwuK0tMGBkPU7%2BpDYkb0U7oy3hdSB7eHfQ9X0aFY8kPnXuOF56ec8ZmoDsc0lGsRZt5MxedfaaaHma0NtcokDWB8dzZy8sozI8uFZ50zhT6AHo1ybwCimYz8Lysa1I7xjHJWW31%2BNkmCKeDB3MXG0%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
      "stock": true,
      "titulo": "Juego de cartas coleccionables Pokémon Team Rocket caja de hojalata sellada 2025 (obra de arte Mewtwo)"
     },
@@ -2929,10 +2890,19 @@
     },
     {
      "tienda": "ebay",
+     "precio": 63.07,
+     "envio": 25.77,
+     "total": 88.84,
+     "url": "https://www.ebay.es/itm/800807615119?_skw=Pok%C3%A9mon+Mega+Greninja+EX+Colecci%C3%B3n&hash=itemba73da7a8f%3Ag%3AkHAAAeSwozdq1ERw&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lsLghVXiHGYsvvSG9HK3r4dHmhkrYcZylR8WD7qp46JudpSjaML2%2FY4g1pp4ZeqBUbMCc2CK3budQEzDXD7FgLwVQAu2sP0ahg0pu6P5FSKnODj241TNyI74hKS0Nbjv5s8Z91rnzyftXiMo%2F42EWmPWM%2BcLWE3Mi8F4P8pExoxDpGKGnQLe2GeZf0xJ9SphGJhCWnVal%2FOMyPPlh2%2Bq%2FvOge9josINirJdXz%2F6QuZWVm09MHSMAcnSV4JFaRBmB3zgKbUVH9T2Tf9%2BbEGWg7%2FKgNEdTxR0s5tacGKbXqnP0QTAjvjhXNN5AL%2BeRoYVDU%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
+     "stock": true,
+     "titulo": "Pokemon Mega Greninja EX Colección Premium 8 paquetes dentro sellado de fábrica"
+    },
+    {
+     "tienda": "ebay",
      "precio": 78.23,
      "envio": 28.97,
      "total": 107.2,
-     "url": "https://www.ebay.es/itm/147657196440?_skw=Pok%C3%A9mon+Mega+Greninja+EX+Colecci%C3%B3n&hash=item22610e0398%3Ag%3AUtoAAeSwL5xq46j3&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7k%2FV0MddlgnVmjkwE0fzJZ%2BbvCjLDA7wd79j8uCGgVmW4b5NjNZnZgaU7MxWX3ab4dehrTbhIpDcCtkUSy%2BCt3ktriPJW7X6qwNkdzcPIZ5x1dEilXtIjN7ckNZyDqiZAkd18PVI5aCFz4YHK5vhcIBBfvnhS2PrPyp763YGgAK%2B9zYwSBU8edxutRfpA7pzMFNBr5pSS89L58sHzzRKlD9BgTw34r15DakwQz1kuC6HEyhRC3BsWPR8MXCbabhkWYyU6wb0q%2FhQIZuDxjCC%2BQg9GMqf4d7mPYiMI0LRzo1yffg3WUbbkVAKV23%2BvgeV9k%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
+     "url": "https://www.ebay.es/itm/147657196440?_skw=Pok%C3%A9mon+Mega+Greninja+EX+Colecci%C3%B3n&hash=item22610e0398%3Ag%3AUtoAAeSwL5xq46j3&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7k%2FV0MddlgnVmjkwE0fzJZ%2BbvCjLDA7wd79j8uCGgVmW4b5NjNZnZgaU7MxWX3ab4dehrTbhIpDcCtkUSy%2BCt3ktriPJW7X6qwNkdzcPIZ5x1dEilXtIjN7ckNZyDqiZAmsGxyPNCi17piQcHvhZOsopNcUB2S0gGarxQg279yUssSUUF5cIWWmgeX1GfpK--K3%2B0Vu0Z19cT43B2lPldQOXfd42Zn17lw9qCwQ30I4mEJSTP%2BEaj%2Bo9zB6KVWjaAVv9JB8pULUaHlZQvSCHIVJGDPv3li50aUfxsVImCEkLcAjHx7bS5FFf7KzA9%2FCyHI%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
      "stock": true,
      "titulo": "Pokemon Juego de Cartas Coleccionables Mega Greninja ex Colección Premium 8 Paquetes de refuerzo NUEVO SELLADO"
     }
@@ -3013,6 +2983,15 @@
    "ofertas": [
     {
      "tienda": "ebay",
+     "precio": 71.91,
+     "envio": 36.06,
+     "total": 107.97,
+     "url": "https://www.ebay.es/itm/820371830392?_skw=Pok%C3%A9mon+Mega+Venusaur+EX+Colecci%C3%B3n&hash=itembf01f8b678%3Ag%3AzYsAAeSwxkBq%7Eqqa&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
+     "stock": true,
+     "titulo": "Pokemon Juego de Cartas Coleccionables Mega Venusaur ex Colección Premium Sellado de Fábrica 8 Paquetes"
+    },
+    {
+     "tienda": "ebay",
      "precio": 86.94,
      "envio": 21.94,
      "total": 108.88,
@@ -3028,15 +3007,6 @@
      "url": "https://www.ebay.es/itm/336304712575?_skw=Pok%C3%A9mon+Mega+Venusaur+EX+Colecci%C3%B3n&hash=item4e4d52ab7f%3Ag%3ASywAAeSwsJhpIMol&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
      "stock": true,
      "titulo": "POKEMON TCG MEGA VENUSAUR EX COLECCIÓN PREMIUM RIVALES DESTINADOS *SELLADO DE FÁBRICA*"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 81.88,
-     "envio": 50.86,
-     "total": 132.74,
-     "url": "https://www.ebay.es/itm/206733143159?_skw=Pok%C3%A9mon+Mega+Venusaur+EX+Colecci%C3%B3n&hash=item3022416c77%3Ag%3AmDQAAeSwtrJrCy6U&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
-     "stock": true,
-     "titulo": "JCC Pokémon Mega Venusaur ex Colección Premium - NUEVO Y SELLADO DE FÁBRICA"
     }
    ]
   },
@@ -3175,7 +3145,7 @@
      "precio": 96.54,
      "envio": 20.81,
      "total": 117.35,
-     "url": "https://www.ebay.es/itm/257849341599?_skw=Pok%C3%A9mon+Torneo+Colecci%C3%B3n&hash=item3c0904b69f%3Ag%3Alm4AAeSwIMBq9gaO&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7k%2FJg3x2cvmz8%2BfZ%2FOeCzROsVD7rPqXcayQJDuZ2OrVH58yjFQVhjnsmEfzCr%2Bsc3Ls8vgjm0dEDZgQFbxyuphZK6ME62jesgu9Rr9hQTupJ9RgkxRuPQnZaOCUF2%2F0pXpdYP2pXlsi2yXPgEQ60ToZmXbtNiH%2Fm4TLpxArFhvHlwmgi056dXKyhmkerqbyjXeFVACC6NTp5ggjcB94VkiMesVMkU1QWnHPXWeDpbRVxmFxdBcGhX3OFuiNhiTUiYxzJKCjbicbw3UoAAK9vFrM7Hs7Fzm0G6Z30Q%2FfqV5i3uTLiaUSYJ9R39s75Z3vUQg%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
+     "url": "https://www.ebay.es/itm/257849341599?_skw=Pok%C3%A9mon+Torneo+Colecci%C3%B3n&hash=item3c0904b69f%3Ag%3Alm4AAeSwIMBq9gaO&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7k%2FJg3x2cvmz8%2BfZ%2FOeCzROsVD7rPqXcayQJDuZ2OrVH58yjFQVhjnsmEfzCr%2Bsc3Ls8vgjm0dEDZgQFbxyuphZK6ME62jesgu9Rr9hQTupJ9RgkxRuPQnZaOCUF2%2F0pXp311rOWRn8JFBrzrqXAIjlgaagKuzXj8KwqeGmAjAfNywGsydfi3AuN07XrnGbYysbPmvwEXDL5RRsX0aHHjYIY5ygnZwho7BsQ3n9O041dikdqdwcM%2BWRqnwSfB9DhqxblcSH%2FYZTEvwhqxneYkPokiyIicYHSZWWnFFJht8YqrGnMZzUjcfPuGVGjq5zs8E%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
      "stock": true,
      "titulo": "Juego de Cartas Coleccionables Pokemon - Colección Torneo Premium Klara - Nuevo y Precintado"
     },
@@ -3184,7 +3154,7 @@
      "precio": 98.53,
      "envio": 20.33,
      "total": 118.86,
-     "url": "https://www.ebay.es/itm/287746185474?_skw=Pok%C3%A9mon+Torneo+Colecci%C3%B3n&hash=item42ff025902%3Ag%3AkXMAAeSwhlFrANvU&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lv%2F08WJz438tpqy%2BNJz2DdkEJSN4bKk3uAMWyj1WjoIwZz7RmVRrgGAf%2FfNmuv7wtb0WlYDAhbyR%2BvzqNHRyQAu9g8Z8bLilsdlXKzma44a7GjIYV%2FmmrlvyIcsFZ%2BQJX9H56qaq2cHAMzFkcKUabGAzg58eHGIjzDEH5GandoSQfr2iiMv3Kn6N22UIcsxi63or5oZpB52%2F7klRz565gU03vUod9mIyc5lYRRSzrA24iM7pFb15L88A2K6yNalAFlKCWftS6nY7nfaK8lCXFqhHBr6UFoBuV3C7WVamufPQAaTRgs262ZP3LAHUsy9wA%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
+     "url": "https://www.ebay.es/itm/287746185474?_skw=Pok%C3%A9mon+Torneo+Colecci%C3%B3n&hash=item42ff025902%3Ag%3AkXMAAeSwhlFrANvU&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lv%2F08WJz438tpqy%2BNJz2DdkEJSN4bKk3uAMWyj1WjoIwZz7RmVRrgGAf%2FfNmuv7wtb0WlYDAhbyR%2BvzqNHRyQAu9g8Z8bLilsdlXKzma44a7GjIYV%2FmmrlvyIcsFZ%2BQJVL5nuf6dk07qniB%2Fs5l5hmSxqKSJouakc9JHSDtveXnyohdVaWo%2F8vsvS53HfonqQRpMULOrfgUOBBL0oXHPfIcZkrf0mnrG1zRLslbohugR84wMHNCZwyEnb1LkKiRNsk3zp7JDd0dkpCNBwl8NVZ6lS9Zcv7P2TWsRVRA%2FGKL0IiY1NDUrEExoFlfpCPsdI%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
      "stock": true,
      "titulo": "Pokemon Juego de Cartas Coleccionables Klara Premium Torneo Colección Nuevo Precintado"
     },
@@ -3616,7 +3586,7 @@
      "precio": 143.84,
      "envio": 34.83,
      "total": 178.67,
-     "url": "https://www.ebay.es/itm/137973835372?_skw=Pok%C3%A9mon+Fuerzas+Temporales+Bundle&hash=item201fe1a66c%3Ag%3AqgcAAeSwqpJrDI-J&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kbyqWnaggkx6AEPXP%2F%2BXv%2BBs2%2F2fGZhfDdyle4xYHNJN15ZLRQO0z1NGau7p%2BKk3JPZUZaCfdekI68CjU4ErQba%2Fy74eZorPcVRYQ%2BgN0GrdtX%2BCfRp%2F2mPxV2rlDYRd4%2F8F0MSwbtqsbD3JYnjhxTnx56fnZpGFse%2F00%2FIJe0JTJgg62hUrEAQi%2BRjJeqlDzUXr3MFIPV22ccSc2O8pPClFYd0zC9jgeQj7cAQE0b8Ok0A3o8qlOmEhj6Au1SxvIZPFlQsLzKhlnFmv388VcQowVFLyFhphMazU%2F1Ed2upQzE59Sytl23wisGXckJ3pM%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
+     "url": "https://www.ebay.es/itm/137973835372?_skw=Pok%C3%A9mon+Fuerzas+Temporales+Bundle&hash=item201fe1a66c%3Ag%3AqgcAAeSwqpJrDI-J&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kbyqWnaggkx6AEPXP%2F%2BXv%2BBs2%2F2fGZhfDdyle4xYHNJN15ZLRQO0z1NGau7p%2BKk3JPZUZaCfdekI68CjU4ErQba%2Fy74eZorPcVRYQ%2BgN0GrdtX%2BCfRp%2F2mPxV2rlDYRd4XXz35FkhzHsLQSGsydL6370olcPSwZ2fLnD0x650Es2l8eLoSsZ9Ga49bWsKFHAkwd1cbGJ6Ei5IDyBTQuNR6xRJtFH7pWTD8NplwcuL5kCB%2FS%2Bofi5ZiqPSMac0mvaXFLca83mdOP55m2q0uvK6BeH5SR%2B4PjoU72NvLBI4%2FLO4wlMp1GjraMIYtBb02ha0%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
      "stock": true,
      "titulo": "Juego de Cartas Coleccionables Pokémon Escarlata y Violeta Fuerzas Temporales ETB Espinas de Hierro Inglés 65 2024"
     }
@@ -3946,7 +3916,7 @@
      "precio": 56.51,
      "envio": 18.88,
      "total": 75.39,
-     "url": "https://www.ebay.es/itm/307166680437?_skw=Pok%C3%A9mon+Mega+Charizard+Lata&hash=item47848f9575%3Ag%3AVDcAAeSwPgVqnh-D&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kKqk8B1fWPT%2BJaBDnuLwDR%2FDGgIfRLGy%2BBrWkukraz29Jl3Sj8kPYBARNaWNSnBKFjaIsiUIMmVGE8FPLw9GBhGGJMZU2RxPgRUJqCJUX646K076dNvFQZMjv0OZjkuX7RzWILTCtUJ%2FHGLk6rSZOPa%2BGO7Y2ySM9tfZQqeYNrOzw62A0C9WdQI%2BrkoJyv%2FJn2R22kw1BZtagNPXYygSBzVIwEYnbP53041YybopHyq%2Byvu5trbHWafZPUfNonPr1Zc4wTAD8ctLUtmhUgktV4RlzFJn58aSOV88g5oJM3jF3ukVOMWFXqPiE0eRyZliI%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
+     "url": "https://www.ebay.es/itm/307166680437?_skw=Pok%C3%A9mon+Mega+Charizard+Lata&hash=item47848f9575%3Ag%3AVDcAAeSwPgVqnh-D&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kKqk8B1fWPT%2BJaBDnuLwDR%2FDGgIfRLGy%2BBrWkukraz29Jl3Sj8kPYBARNaWNSnBKFjaIsiUIMmVGE8FPLw9GBhGGJMZU2RxPgRUJqCJUX646K076dNvFQZMjv0OZjkuX6GTyoijezYSx8dOJpN%2FLZsGTnDnJk4R2GLSbc%2BmWXdKUcy1Y9s0lcOKku9kYU6YVeSKJgrp2vqQsBT33a6kcH7fIkjVajIyPzWE8z05uA%2ByGje3utCuPwcdRRvWziEaAjotMu45BMvS%2B8v%2FIq%2FXB3ez0LhmS2WA%2BIG0UvDvn9Ut3AGNed56WN6p1Q9GaCxr4I%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
      "stock": true,
      "titulo": "Pokemon Juego de Cartas Coleccionables Mega Charizard Y ex Tin - Sellado Nuevo Inglés"
     },
@@ -3955,7 +3925,7 @@
      "precio": 55.32,
      "envio": 24.59,
      "total": 79.91,
-     "url": "https://www.ebay.es/itm/318621113875?_skw=Pok%C3%A9mon+Mega+Charizard+Lata&hash=item4a2f4c5e13%3Ag%3AHWYAAeSwVDJqYSel&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lOBccvA%2BbxCUqbpaLvOE%2FhjFoVi%2Bn4u5o9NOw1tktJnOrZ69T4Ul0fqT2HNZh4L4NItSHC95zCz3VctutW7P77v%2B2TzvMs0yKwm%2BKGYXk92sW2t8vRJWbq2Pj5OCwR7Q%2FUAHG2XA8Oqy%2Fwt6BfTSCzT%2FyDy9f1%2FF9%2BusQzUnRmHIsfLlSmpTDac6UMOzKbT3MdFAe7tKM%2FPvUdE1QB7F6OxpHLLfby0gaXEjwLKhY%2FcEsnBk2IhEai8K0U8YIV4dUgut2Ag%2F%2Bg0D%2B%2FygnkP%2BiJvQSm4nSCFBP9%2FYwg55rpF2d%2FOfqW6VbQBwDcL%2F4i5xU%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
+     "url": "https://www.ebay.es/itm/318621113875?_skw=Pok%C3%A9mon+Mega+Charizard+Lata&hash=item4a2f4c5e13%3Ag%3AHWYAAeSwVDJqYSel&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lOBccvA%2BbxCUqbpaLvOE%2FhjFoVi%2Bn4u5o9NOw1tktJnOrZ69T4Ul0fqT2HNZh4L4NItSHC95zCz3VctutW7P77v%2B2TzvMs0yKwm%2BKGYXk92sW2t8vRJWbq2Pj5OCwR7Q%2By52H9f4Inviq8RNNxd5bx3IiTt2Owe2oIC2j95q9jMumiJtDLmmTBkQNvqAhyWSDJAn9E0F0eHlgTPj8G1oT8ZehxGHfE2z6vQl1%2FrpBazeJbl%2FNWU%2FEffVPJJ0RJYKonq5P8a7DzVmXCeZKEH0rE7Wdj36WRbqJLXZb08nzyANcTT6P2nu7NO4Ynao%2FX8Nk%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
      "stock": true,
      "titulo": "Pokémon Mega Charizard X EX Lata - Metal, Pokémon Inglés TCG EX Tarjeta"
     },
@@ -3964,7 +3934,7 @@
      "precio": 77.45,
      "envio": 25.18,
      "total": 102.63,
-     "url": "https://www.ebay.es/itm/237194899726?_skw=Pok%C3%A9mon+Mega+Charizard+Lata&hash=item3739eaf10e%3Ag%3AfKsAAeSwbkJrAGkG&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nNxUBf3RJdyGotUs6duIpfutt15JG61sPtyk0Z3pa6bsc8lr9D2uv1UxW63nfiO5HlvaNyV7Z0%2FvSLft2CLHmke7554oqsI6lXXtRHyWaVmfGh%2B%2B3GGBWf%2FBpmAFMYWzXuNo7xLLnQNIoumKWRMOpWvCqRc7fQVA%2BNGyDCAgpA4Dl%2B7xpukClfggDzP4qtWKu7JPdQN8xWyHgrDA2xK7XsY1B9Oajj0hdvFgFuhHLHgo%2FXt4SVrPckQHFiXeIR829Vq6ijvJV2Bmyiyky--hCq243lEg72BYG9YiwV9qHbNt%2BU3StBZnwIgX8DK9Ev2v4%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
+     "url": "https://www.ebay.es/itm/237194899726?_skw=Pok%C3%A9mon+Mega+Charizard+Lata&hash=item3739eaf10e%3Ag%3AfKsAAeSwbkJrAGkG&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nNxUBf3RJdyGotUs6duIpfutt15JG61sPtyk0Z3pa6bsc8lr9D2uv1UxW63nfiO5HlvaNyV7Z0%2FvSLft2CLHmke7554oqsI6lXXtRHyWaVmfGh%2B%2B3GGBWf%2FBpmAFMYWzUMHqmy1RuO0FZU7BegrKh3cvZk7uAzrfmkzIQN4ZLfdSK0imT78MTC0tXCuWTSoPp1w72E7U6DT1Xq6lx0cwrFDHn65GgHmIuYdwzjnzGLTgCwk3sw%2F9%2FnRp6c5paGwNNeSQ%2B8SB7mcE2Fndy5P8A8z2Ow1ImMeniBEaYTt9OE5T4mLDggbabMe9XQ5iZWNgU%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
      "stock": true,
      "titulo": "Juego de cartas coleccionables Pokémon Mega Charizard EX Lata - Llamas fantasmales - Inglés"
     }
@@ -4003,7 +3973,7 @@
      "precio": 65.2,
      "envio": 15.64,
      "total": 80.84,
-     "url": "https://www.ebay.es/itm/820358451615?_skw=Pok%C3%A9mon+Mega+Charizard+Lata&hash=itembf012c919f%3Ag%3A7n4AAeSwN0Bq-gl4&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7k4jF1Pt4G2ARgAETgfTe65jbRxhek8DYzBb3szJTPXzPqQZOb56bZnmZ4fvw%2FaUaujHX85njvhQXnP3elkmocdM3Mz7g7pl3Op6OjnD0mPu4X82fk6mcsq%2FqRGuodOQj5BhvJk3dkHl9fef5DESnZ2O7JtbQMCiuYC3e76m2fAVoNfSzLWxrksiCrQXr2xfEeYpIHexzj%2B%2BWxCITpLY1li2xdrAQ9gtOaZwbnjcyWGgXIrlkt4UCVpUj8D%2BQugfBZ5nl%2Fh25mkEgftLNCA3suiYxD93Jm1OZNYLxogUbuGM6asLK0rcHuu9lgeNswXPPs%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
+     "url": "https://www.ebay.es/itm/820358451615?_skw=Pok%C3%A9mon+Mega+Charizard+Lata&hash=itembf012c919f%3Ag%3A7n4AAeSwN0Bq-gl4&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7k4jF1Pt4G2ARgAETgfTe65jbRxhek8DYzBb3szJTPXzPqQZOb56bZnmZ4fvw%2FaUaujHX85njvhQXnP3elkmocdM3Mz7g7pl3Op6OjnD0mPu4X82fk6mcsq%2FqRGuodOQj50PVqMOL29wRz9cKx7M45OQnMfL1ULpCxvSLYUToes2v2vq7g9nvJSq40VAFbVKurd%2B%2BVWLhouKnrcU8i2bwjt343SYInGt9d4JstABxrJfWS84OFAho4EcHXw4Q9eSQ9LnxVuFDIst4v3rH9GGZquh%2F6%2FPln5zc%2Bp1EwaUCR6hgyVztpiT4aisCf7YPjZq7s%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
      "stock": true,
      "titulo": "Pokémon Mega Charizard Y EX Lata Sellada Pokémon Español 2026 Nuevo Precintado Como Nuevo"
     }
@@ -4168,7 +4138,7 @@
      "precio": 43.6,
      "envio": 18.98,
      "total": 62.58,
-     "url": "https://www.ebay.es/itm/147682096035?_skw=Pok%C3%A9mon+Team+Rocket+Lata&hash=item226289f3a3%3Ag%3AmbcAAeSwsB5q-h0y&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lKdfissKeqgVTuPewx0Rom1zyMDdnr6E9EWBtzO8bCWsxffW2mqLZBdZmmKll%2Falkwc2DImuxXfwxr1YHw3ZtGAYg%2FxPNbPP1eVFRVWYD65AyVtRHzDB6AGsgdwAknSxQU2LFu0RVqJiEJnIcAI8znZ3eVBIWXVs0BXbRX0UG4x4DOeLHfDNAN9MXNimuD72wRy8Qb%2BydOAkGoK%2FSxylTFZjr%2BcUjfDsotQV9FA87%2FzzbsXMjarTrWokyvTMEC%2Bb9FVomipk7iRNnkaUclTpwVRw9PZA6vUSRQyqihplDTAs7KWyuwRYtJNbSynxde%2BOw%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
+     "url": "https://www.ebay.es/itm/147682096035?_skw=Pok%C3%A9mon+Team+Rocket+Lata&hash=item226289f3a3%3Ag%3AmbcAAeSwsB5q-h0y&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lKdfissKeqgVTuPewx0Rom1zyMDdnr6E9EWBtzO8bCWsxffW2mqLZBdZmmKll%2Falkwc2DImuxXfwxr1YHw3ZtGAYg%2FxPNbPP1eVFRVWYD65AyVtRHzDB6AGsgdwAknSxS4g2mr4LqFieUmLMLUO9AffIudvHgKETwxEBADaAV2jzlezjIvgULARkCuax%2FfrDFPG2gvnIPG9xbTTIrhPt%2BWcpVSDY3r9lDZUUHve6TGqDsYfACxENoi3bH1jDNMgiVu%2Frz2nUJze5wGFTBjTnCeJ2IJH5WfmQTRV28INc9S0gTDT5FgBTQVqqcoXxU8ufU%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
      "stock": true,
      "titulo": "Juego de cartas coleccionables Pokémon Team Rocket Tin Mewtwo/Nidoking/Persa - Nuevo y sellado"
     },
@@ -4216,7 +4186,7 @@
      "precio": 72.44,
      "envio": 28.97,
      "total": 101.41,
-     "url": "https://www.ebay.es/itm/147657174143?_skw=Pok%C3%A9mon+Team+Rocket+Lata&hash=item22610dac7f%3Ag%3AULkAAeSwzgFq46Nf&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lLjNK8G%2FTS48lu3uMxgvNzrzc95GCWZ0QsW9u7ebWE4kMqTG05Z7H%2FyTVQaLXcqjT2%2FmmWHm9%2FCvWVWAfitWGNruI%2BgzBPxFPJc20pLihoFgW7Ku9kq%2Bko63v0quGRvcUd%2BG7C60zgENVEGKd4XK9zu0MaNd7bSl1nb1dPZsK6jA43EEwgA%2FRQP1k3hkSYPq1aSJZflGtLYcou0wXpG4Ry6Z5xsxvjJESpUtbbJtzczbrr5P3HfQa7vlsV9YVvCxnrs9cZfqsGfB4D2KQioKZh9HLm3K2aqzycafWGKwnaVn8%2FoKWCnrQgJ85bOKSGUAQ%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
+     "url": "https://www.ebay.es/itm/147657174143?_skw=Pok%C3%A9mon+Team+Rocket+Lata&hash=item22610dac7f%3Ag%3AULkAAeSwzgFq46Nf&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lLjNK8G%2FTS48lu3uMxgvNzrzc95GCWZ0QsW9u7ebWE4kMqTG05Z7H%2FyTVQaLXcqjT2%2FmmWHm9%2FCvWVWAfitWGNruI%2BgzBPxFPJc20pLihoFgW7Ku9kq%2Bko63v0quGRvcUcZSp0hRYnhpv4iDIAHe0cMm1clQcENcWa%2BzAApSNKIGtvknV29uLRW6FMjnloHfU96PwT8rH1p8LOqtNMLIasWGpzx1HX3yhJpQppYXV%2BqWldnIZdYfdfGQZghVWhrt8P%2BuedbljEvyyFqDbMaGnKH8Ymk6TxLGypM0lN20z4%2F6XK0ZsN5IEAxpdlc3CGaZQ%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
      "stock": true,
      "titulo": "Pokemon Juego de Cartas Coleccionables Team Rocket’s Mewtwo ex Tin NUEVO SELLADO Inglés"
     }
@@ -5305,7 +5275,7 @@
      "precio": 34.9,
      "envio": 19.99,
      "total": 54.89,
-     "url": "https://www.ebay.es/itm/406375675506?_skw=Pok%C3%A9mon+Corona+Astral+Sobre&hash=item5e9de0b672%3Ag%3AxtAAAeSwX%7E9rAhB2&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nPux%2BOTgeZL%2FfvcaPaEmBEo5VGLNirl0n3VX3NFS7d2wf8cGLWq0eA%2Bu8I7MFdi3lk%2Bp3UIMXsVXbd9iT0PiKYR1IDSiglYN%2FTK0jS7mWKKRIJTwAdufTFE1mB3mUaaU5iX6q0WJ%2FTv17UMa6BFQ6mLOASS62OhwSooSaJMFtoBjiACLaQJAbQ2qHZwKzcdaA8U0V4BsGaqFTvWzMwUdo2gZacFuyIfoNADbgtEmqtRom%2F8sLkvQdO0dRM2UYikEWiQwBUDpg90qmda0qTdwc7WZchhp2N0j4ewhU4t26uY0AWcAzD9xsVxJUrHFKVoUM%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
+     "url": "https://www.ebay.es/itm/406375675506?_skw=Pok%C3%A9mon+Corona+Astral+Sobre&hash=item5e9de0b672%3Ag%3AxtAAAeSwX%7E9rAhB2&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nPux%2BOTgeZL%2FfvcaPaEmBEo5VGLNirl0n3VX3NFS7d2wf8cGLWq0eA%2Bu8I7MFdi3lk%2Bp3UIMXsVXbd9iT0PiKYR1IDSiglYN%2FTK0jS7mWKKRIJTwAdufTFE1mB3mUaaU7hji0sGHQFV9zZQgk808RanusIKAzh1XhPGFCpXsfPcyNFZpKDRdP5LloTiF%2Bve%2FK%2FJT2zPgfvhLo7wZkn03P0Ssx98M%2B21mpfKYm7td98oSjigGLEnq7lYc%2FnfJ1nXr0%2Fb3Hg6HKUi32LGvKae1uvkOG74NMcI1aUoeSmJCOm24%2FPfft9XjfL3%2FYCW11%2FUgk%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
      "stock": true,
      "titulo": "Desafío estratégico de prelanzamiento de Pokémon corona astral - 4 sobres + promoción"
     }
@@ -5356,7 +5326,7 @@
      "precio": 30.0,
      "envio": 29.0,
      "total": 59.0,
-     "url": "https://www.ebay.es/itm/880102793832?_skw=Pok%C3%A9mon+Dominio+Delta+Sobre&hash=itemccea36e268%3Ag%3ADxgAAeSw9LxrAdNw&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nR7r9vYeyZRX27gcQPpBhXe6WZdScmxyPT%2F43izA2u%2BJSBjV0loBUW%2FnypDiWBbXEwg9fHuid7o3G%2FOa6IRizzq2q%2FHJj0Lq3jk2mkolxCPW3zMDWh8YjRquThrnWSJJvZQCMAHfsfN0R2TF4FjvKvJMsGRezZG6lVDGgjwxJOATYG4eB5ESHWzub%2BKCcSArBeDPtp5pLwmUR8XmbRGcmZ8BC8teBhcmYZfgJphDAKAQK%2BM6HoTF85J2uvprIUD7F3R534484ovT2VVJXQ%2BM8m4KzDhfwIyE1Ajys%2F9o40%2BBZfGwd71pcM0U0lqFLd7DU%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
+     "url": "https://www.ebay.es/itm/880102793832?_skw=Pok%C3%A9mon+Dominio+Delta+Sobre&hash=itemccea36e268%3Ag%3ADxgAAeSw9LxrAdNw&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nR7r9vYeyZRX27gcQPpBhXe6WZdScmxyPT%2F43izA2u%2BJSBjV0loBUW%2FnypDiWBbXEwg9fHuid7o3G%2FOa6IRizzq2q%2FHJj0Lq3jk2mkolxCPW3zMDWh8YjRquThrnWSJJthEA07Y%2BjXD%2FA%2FwOZq%2F2eJFjr9MERxN27Qgq7ARRcZxRqe4h71oKMLy3smxs2uOhuDy%2FWLV4dAuW24gjf8nURBrpjpsUUVaXteEBeIyS0vgG%2FXRxf564l9%2BfinD23QD6v9mwiNZ1Qz4HMuSzO5hymsbDVJ9V98ckCVY8QKXZtQrfrkTA1QCreR6Vb6Bc5Y0U0%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
      "stock": true,
      "titulo": "Paquete de 6 sobres Pokémon Megaevolution Dominio Delta"
     }
@@ -5479,7 +5449,7 @@
      "precio": 369.59,
      "envio": 0.0,
      "total": 369.59,
-     "url": "https://www.ebay.es/itm/188980531273?_skw=Pok%C3%A9mon+Escarlata+y+Purpura+Sobre&hash=item2c001e1049%3Ag%3ANPYAAeSwJiVqtciv&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nW8gzJhxXRnvwoAgu%2Ba1hf0ryl3poZ9NItgWGkn6alp3OJh6ETy8xIyexwZiczq9FCstbxwyh7%2FLhUqpkP6FASfkMLxEDntmcIAHgrblMqnasAFaYkiCJe4EjkL5PJOYAO4JdlV1K9gBEhTq7cHXX3n8ccGhQ6aaBfd2NiimEauJv%2Fnvzlv8hZBDaIgw3W9HOIzfJdR6JDYpVhtOlZ3noa9pzATKPVAoPaiBNOQqR6kgLO%2B3HOPYLZv796ZWnrKNLOdNZ2S9l8isSW4%2BavW3VmZWrc76QVyzYFDDJoGtBYiiMkKSxyWVduMCf6M9Ilft8%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
+     "url": "https://www.ebay.es/itm/188980531273?_skw=Pok%C3%A9mon+Escarlata+y+Purpura+Sobre&hash=item2c001e1049%3Ag%3ANPYAAeSwJiVqtciv&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nW8gzJhxXRnvwoAgu%2Ba1hf0ryl3poZ9NItgWGkn6alp3OJh6ETy8xIyexwZiczq9FCstbxwyh7%2FLhUqpkP6FASfkMLxEDntmcIAHgrblMqnasAFaYkiCJe4EjkL5PJOYBC4SLxcztppX52y7ilFAdZKHPdcHhB4I4cPHq7%2FPRAK1TjlGGLQPcHcqGfyAd3yRAuQnJ%2B68jE2MvxK1JEnJ6ECr5CdWj9OOUnTueyOPby43tiTyHj%2BzikUEe7rePyhi7SphRdWrI%2Byw92XlAZLoLd45aHZ2e1OGkeGXiETOgRKumTJG%2FDA8TVJqvC%2By8RopU%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
      "stock": true,
      "titulo": "POKEMON Sobre de cartas coleccionables ESCARLATA Y PURPURA (36UD)"
     },
@@ -6304,7 +6274,7 @@
      "precio": 31.8,
      "envio": 24.91,
      "total": 56.71,
-     "url": "https://www.ebay.es/itm/226884752479?_skw=Magic+Fallout+Baraja&hash=item34d362945f%3Ag%3Ax-EAAeSwDbFogkJ-&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lH1geLBdDwkYHqYTnDIdogHCZ2iMI2EIFINsNDvlZ3z69d5BQ1wsAIl0JebC8wEt%2F9T%2B%2BZMiZkIi27HBUnZVvFJRgAjwPMyZeG9EmEWteZyIPEgr1M2iTR7dhofEqsYEHTCge6eFA2suiRkc7m3v%2Bq905otvJgPah2ek8eY--C2hcjUFTNKMVxkWpV9GYETY3iFrd9KMt27z3wfUM6mUZQEIt5jkLJ0uOPntpeyiejjVyfcOBEPQzFodL1SyEXsY%2Fc%2FG9iRK3TMm6wMas2yzPC3U7gCgParJbMuM27YUaUwA%3D%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
+     "url": "https://www.ebay.es/itm/226884752479?_skw=Magic+Fallout+Baraja&hash=item34d362945f%3Ag%3Ax-EAAeSwDbFogkJ-&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lH1geLBdDwkYHqYTnDIdogHCZ2iMI2EIFINsNDvlZ3z69d5BQ1wsAIl0JebC8wEt%2F9T%2B%2BZMiZkIi27HBUnZVvFJRgAjwPMyZeG9EmEWteZyIPEgr1M2iTR7dhofEqsYEEEiderRTNyUuuHGBMFQElDsVUQTIS30cUTuGo0DZkXHgZdubr%2BXp8629fGFdeNKqq1SMmoFeDGOBGdIVvXwh6qpnWRDJEl5CdJrZ29u2D15i8Ir0qQI1321YDskPERSoIUrZ4nxUap8OW9zob90zp6E8G%2BK6rnRgPGtGHGu2yjZg%3D%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
      "stock": true,
      "titulo": "Caja de baraja Fallout NukaCola Magic The Gathering para EDH | Commander | Magic the Gathering impresión 3D"
     }
@@ -6340,12 +6310,12 @@
     },
     {
      "tienda": "ebay",
-     "precio": 71.91,
-     "envio": 31.03,
-     "total": 102.94,
-     "url": "https://www.ebay.es/itm/860021508531?_skw=Yu-Gi-Oh%21+Legendary+Collection+Colecci%C3%B3n&hash=itemc83d46c9b3%3Ag%3AfjMAAeSwwoNqxxAr&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
+     "precio": 60.85,
+     "envio": 36.81,
+     "total": 97.66,
+     "url": "https://www.ebay.es/itm/820372480431?_skw=Yu-Gi-Oh%21+Legendary+Collection+Colecci%C3%B3n&hash=itembf0202a1af%3Ag%3AY-UAAeSwxaNq%7Eugy&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
      "stock": true,
-     "titulo": "Yu-Gi-Oh! Legendary Collection Edición 25 Aniversario Caja SELLADA Konami TCG"
+     "titulo": "Yu-Gi-Oh Legendary Collection Edición 25 Aniversario Caja SELLADA "
     }
    ]
   },
@@ -6364,7 +6334,7 @@
      "precio": 58.09,
      "envio": 37.32,
      "total": 95.41,
-     "url": "https://www.ebay.es/itm/168890213230?_skw=Yu-Gi-Oh%21+Legendary+Collection+Colecci%C3%B3n&hash=item2752a4236e%3Ag%3A0-MAAeSwm4FrCYbQ&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
+     "url": "https://www.ebay.es/itm/168890213230?_skw=Yu-Gi-Oh%21+Legendary+Collection+Colecci%C3%B3n&hash=item2752a4236e%3Ag%3A0-MAAeSwm4FrCYbQ&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kd%2FOF7LpEoy1A1S9zlODT%2FmePlY1PQpHG%2FNlmnTULafF%2FF9FeBy3URJsTx3absjQfNKUGEh4My02koOQ3Uo1w48gE%2B3eL675x6QICmerI51CCOgo4K9sHGrms2bmvEMOHc%2F61lwZ%2FcSsGFNkBAxVpY89tWzjR3SbE4wma9sTIe0ahDiW%2BHQ%2BwBDCnB4I5SXNZJR973k2GHxHt9ugs28GKZlazBHBdzUpoblGN%2F3xacyVdVJaSCj7066m%2FOv96jzU1o7NaDFhj3zzsjwpBsLAa1T048TUXHmyFuAX4Mc98kfPcdSs4P9NmHn852BIZUSrA%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=cartas&toolid=10049",
      "stock": true,
      "titulo": "Konami Yu-Gi-Oh! Legendary Collection 25 Aniversario Caja Sellada Inglés"
     },
@@ -6783,6 +6753,32 @@
      "titulo": null
     }
    ]
+  }
+ ],
+ "cupones": [
+  {
+   "tienda": "miravia",
+   "codigo": "14BF02",
+   "euros": 14.0,
+   "minimo": 100.0,
+   "hasta": "2026-12-03",
+   "txt": "14 € de descuento a partir de 100 €"
+  },
+  {
+   "tienda": "miravia",
+   "codigo": "12BF02",
+   "euros": 12.0,
+   "minimo": 75.0,
+   "hasta": "2026-12-03",
+   "txt": "12 € de descuento a partir de 75 €"
+  },
+  {
+   "tienda": "miravia",
+   "codigo": "04BF02",
+   "euros": 4.0,
+   "minimo": 49.0,
+   "hasta": "2026-12-03",
+   "txt": "4 € de descuento a partir de 49 €"
   }
  ]
 }
