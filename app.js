@@ -41,7 +41,7 @@
   };
 
   function slug(t, n) { t = String(t).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, ""); return n ? t.slice(0, n).replace(/-+$/, "") : t; }
-  function fichaUrl(p) { return "producto/" + slug(p.id, 80) + "/"; }
+  function fichaUrl(p) { if (p.u) return p.u; return "producto/" + slug(p.id, 80) + "/"; }
   // Marcas para generar.py (no tocar): set__fila · set__ficha · closest(".set")
   var COLOR = { "Pokémon": "#ffcb2e", "Magic": "#e0773a", "Lorcana": "#7aa7ff", "Dragon Ball": "#ff8a3d", "Yu-Gi-Oh!": "#b98cff", "Digimon": "#4fd1ff", "One Piece": "#ff5a5f", "Star Wars": "#e8e8e8" };
   function color(j) { return COLOR[j] || "#b98cff"; }
