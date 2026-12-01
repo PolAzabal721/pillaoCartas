@@ -22,7 +22,8 @@ TIENDAS = {"todoconsolas": {"nombre": "Todo Consolas", "afiliado": True}, "media
            "game": {"nombre": "GAME", "afiliado": False}, "tcgacademy": {"nombre": "TCG Academy", "afiliado": False}, "dracotienda": {"nombre": "Draco Tienda", "afiliado": False},
            "todohits": {"nombre": "Todo Hits", "afiliado": False}, "cardzone": {"nombre": "CardZone", "afiliado": False},
            "dungeonmarvels": {"nombre": "Dungeon Marvels", "afiliado": False}, "pokemillon": {"nombre": "Pokemillon", "afiliado": False},
-           "zacatrus": {"nombre": "Zacatrus", "afiliado": False}}
+           "zacatrus": {"nombre": "Zacatrus", "afiliado": False},
+           "juguetilandia": {"nombre": "Juguetilandia", "afiliado": False}}
 JUEGOS = [("Pokémon", r"pok[eé]mon"), ("One Piece", r"one piece"), ("Lorcana", r"lorcana"), ("Magic", r"magic:? the gathering|\bmtg\b"),
           ("Yu-Gi-Oh!", r"yu-?gi-?oh"), ("Dragon Ball", r"dragon ball"), ("Digimon", r"digimon")]
 TIPOS = [("Colección", r"\bex box\b|premium collection|illustration box|gift set|illumineer'?s trove|collector chest|surprise box"),
@@ -154,6 +155,8 @@ def descargar():
              lambda u: u.endswith(".html") and not re.search(r"\.com/(en|fr|de|it|pt)/", u) and bool(CARTA.search(u)) and
                        bool(re.search(r"sobre|booster|display|expositor|caja-de-entrenador|elite|baraja|mazo-|lata|blister|bundle|coleccion|commander", u, re.I)) and
                        not re.search(r"protector|deck-box|funda|carpeta|tapete|playmat|portfolio|binder|caja-carga|dados", u, re.I)),
+            ("juguetilandia", ["https://www.juguetilandia.com/sitemap.xmls", "https://www.juguetilandia.com/sitemapES.xml"],
+             lambda u: "juguetilandia.com/producto/" in u and bool(CARTA.search(u)) and bool(re.search(r"sobre|caja|lata|blister|baraja|booster|coleccion|etb", u, re.I))),
             ("pokemillon", ["https://www.pokemillon.com/sitemap.xml"],
              lambda u: "/products/" in u and bool(re.search(r"sobre|caja|lata|blister|etb|elite|booster|display|coleccion|bundle|tin", u, re.I))),
             ("zacatrus", ["https://zacatrus.es/media/sitemap.xml"],
