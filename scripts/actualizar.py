@@ -150,6 +150,8 @@ def descargar():
             ("cardzone", ["https://cardzone.es/sitemap.xml"], lambda u: "/products/" in u and bool(CARTA.search(u))),
         ])
         n0 = len(filas); filas += [x for x in web if sellado_web(x)]
+        for t in ("todohits", "cardzone", "tcgacademy"):
+            for x in [y for y in web if y["tienda"] == t][:5]: print("  muestra", t, "| stock", x["stock"], "|", x["nombre"][:60], "|", x["url"][-60:])
         # Para revisar el filtro: unos cuantos descartados de cada tienda y por qué
         vistos = {}
         for x in web:
@@ -252,7 +254,7 @@ try: CORRECCIONES = json.load(open(os.path.join(RAIZ, "datos", "correcciones.jso
 except (OSError, ValueError): CORRECCIONES = {}
 
 
-AGOTADOS = {}
+AGOTADOS, FUSION = {}, {}
 
 
 def procesar(filas):
@@ -279,6 +281,7 @@ def procesar(filas):
         # Una sola oferta por tienda: la más barata con stock (si la nueva es mejor, sustituye a la que había)
         prev = next((o for o in fichas.get(k, {}).get("ofertas", []) if o["tienda"] == x["tienda"]), None)
         if prev:
+            FUSION.setdefault(x["tienda"], []).append((n, prev.get("_n")))
             st = str(x.get("stock")) not in ("0", "False", "false")
             if (not st, precio) >= (not prev["stock"], prev["precio"]): continue
             fichas[k]["ofertas"].remove(prev)
@@ -286,7 +289,7 @@ def procesar(filas):
         try: envio = round(float(str(x.get("envio")).replace(",", ".")), 2)
         except (TypeError, ValueError): envio = 2.95 if x["tienda"] == "todoconsolas" else 0  # envío normal de Todo Consolas; el resto, sin dato
         f["ofertas"].append({"tienda": x["tienda"], "precio": precio, "envio": envio, "total": round(precio + envio, 2), "url": x.get("url"),
-                             "stock": str(x.get("stock")) not in ("0", "False", "false"), "titulo": None})
+                             "stock": str(x.get("stock")) not in ("0", "False", "false"), "titulo": None, "_n": n})
     # eBay: un anuncio va a la ficha de su mismo juego, tipo e idioma cuyo nombre de colección sale entero en el título
     for x, precio in ebay:
         t = x["nombre"]; jg, tp, idi = que(t, JUEGOS), que(t, TIPOS), que(t, IDIOMA)
@@ -325,6 +328,8 @@ def procesar(filas):
         sobres = int(m.group(1)) if m else {"Sobre": 1, "Sobre en cartón": 1, "Elite Trainer Box": 9, "Caja de sobres": 36}.get(f["tipo"])
         salida.append({"id": "|".join(map(str, k)), "juego": f["juego"], "tipo": f["tipo"], "coleccion": f["coleccion"], "idioma": f["idioma"],
                        "nombre": f["nombre"], "img": f["img"], "sobres": sobres, "ofertas": ofertas})
+    for p in salida:
+        for o in p["ofertas"]: o.pop("_n", None)
     salida.sort(key=lambda p: (p["juego"] != "Pokémon", -len({o["tienda"] for o in p["ofertas"]}), p["nombre"]))
     return {"actualizado": datetime.now(timezone.utc).isoformat(timespec="seconds"), "tiendas": TIENDAS, "productos": salida, "cupones": cupones()}
 
@@ -395,4 +400,7 @@ if __name__ == "__main__":
     guardar_historial(datos)
     json.dump(FORMAS, open(FORMAS_RUTA, "w"), separators=(",", ":"))
     print("Agotados (no salen):", AGOTADOS)
+    print("Juntados con otro producto de la misma tienda:", {t: len(v) for t, v in FUSION.items()})
+    for t, v in FUSION.items():
+        for a, b in v[:6]: print("  junto", t, "|", a[:70], "<->", (b or "")[:70])
     print(f"{len(datos['productos'])} productos ·", {t: sum(1 for p in datos['productos'] for o in p['ofertas'] if o['tienda'] == t) for t in TIENDAS})
