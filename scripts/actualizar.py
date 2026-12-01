@@ -20,7 +20,9 @@ RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 SALIDA = os.path.join(RAIZ, "datos", "productos.json")
 TIENDAS = {"todoconsolas": {"nombre": "Todo Consolas", "afiliado": True}, "mediamarkt": {"nombre": "MediaMarkt", "afiliado": True}, "miravia": {"nombre": "Miravia", "afiliado": True}, "toysrus": {"nombre": "Toys\"R\"Us", "afiliado": True}, "ebay": {"nombre": "eBay", "afiliado": True},
            "game": {"nombre": "GAME", "afiliado": False}, "tcgacademy": {"nombre": "TCG Academy", "afiliado": False}, "dracotienda": {"nombre": "Draco Tienda", "afiliado": False},
-           "todohits": {"nombre": "Todo Hits", "afiliado": False}, "cardzone": {"nombre": "CardZone", "afiliado": False}}
+           "todohits": {"nombre": "Todo Hits", "afiliado": False}, "cardzone": {"nombre": "CardZone", "afiliado": False},
+           "dungeonmarvels": {"nombre": "Dungeon Marvels", "afiliado": False}, "pokemillon": {"nombre": "Pokemillon", "afiliado": False},
+           "zacatrus": {"nombre": "Zacatrus", "afiliado": False}}
 JUEGOS = [("Pokémon", r"pok[eé]mon"), ("One Piece", r"one piece"), ("Lorcana", r"lorcana"), ("Magic", r"magic:? the gathering|\bmtg\b"),
           ("Yu-Gi-Oh!", r"yu-?gi-?oh"), ("Dragon Ball", r"dragon ball"), ("Digimon", r"digimon")]
 TIPOS = [("Colección", r"\bex box\b|premium collection|illustration box|gift set|illumineer'?s trove|collector chest|surprise box"),
@@ -148,6 +150,14 @@ def descargar():
              lambda u: u.endswith(".html") and bool(CARTA.search(u.rsplit("/", 1)[-1])) and not re.search(r"puzzle|funda|tapete|dados|portamazo|carpeta", u, re.I)),
             ("todohits", ["https://todohits.com/sitemap.xml"], lambda u: "/products/" in u and bool(CARTA.search(u))),
             ("cardzone", ["https://cardzone.es/sitemap.xml"], lambda u: "/products/" in u and bool(CARTA.search(u))),
+            ("dungeonmarvels", ["https://dungeonmarvels.com/1_index_sitemap.xml"],
+             lambda u: u.endswith(".html") and not re.search(r"\.com/(en|fr|de|it|pt)/", u) and bool(CARTA.search(u)) and
+                       bool(re.search(r"sobre|booster|display|expositor|caja-de-entrenador|elite|baraja|mazo-|lata|blister|bundle|coleccion|commander", u, re.I)) and
+                       not re.search(r"protector|deck-box|funda|carpeta|tapete|playmat|portfolio|binder|caja-carga|dados", u, re.I)),
+            ("pokemillon", ["https://www.pokemillon.com/sitemap.xml"],
+             lambda u: "/products/" in u and bool(re.search(r"sobre|caja|lata|blister|etb|elite|booster|display|coleccion|bundle|tin", u, re.I))),
+            ("zacatrus", ["https://zacatrus.es/media/sitemap.xml"],
+             lambda u: u.endswith(".html") and bool(CARTA.search(u)) and bool(re.search(r"sobre|booster|caja|display|baraja|mazo|deck|lata|blister|etb|bundle|coleccion", u, re.I))),
         ])
         n0 = len(filas); filas += [x for x in web if sellado_web(x)]
         for t in ("todohits", "cardzone", "tcgacademy"):
