@@ -27,14 +27,14 @@ TIENDAS = {"todoconsolas": {"nombre": "Todo Consolas", "afiliado": True}, "media
 JUEGOS = [("Pokémon", r"pok[eé]mon"), ("One Piece", r"one piece"), ("Lorcana", r"lorcana"), ("Magic", r"magic:? the gathering|\bmtg\b"),
           ("Yu-Gi-Oh!", r"yu-?gi-?oh"), ("Dragon Ball", r"dragon ball"), ("Digimon", r"digimon")]
 TIPOS = [("Colección", r"\bex box\b|premium collection|illustration box|gift set|illumineer'?s trove|collector chest|surprise box"),
-         ("Caja de sobres", r"\b(caja|booster box|display)\b"), ("Elite Trainer Box", r"\b(etb|elite trainer)\b"), ("Blíster", r"\bbl[ií]ster\b"),
+         ("Elite Trainer Box", r"\b(etb|elite trainer)\b|entrenador [eé]lite"), ("Caja de sobres", r"\b(caja|booster box|display)\b|\b(1\d|2\d|3[0-6]) sobres\b"), ("Blíster", r"\bbl[ií]ster\b"),
          ("Lata", r"\b(lata|latas|minilata|tins?)\b"), ("Bundle", r"\bbundle\b"), ("Colección", r"\bcolecci[oó]n\b|\bcollection\b"),
          ("Baraja", r"\b(baraja|mazo|deck|starter)\b"), ("Sobre en cartón", r"\bcart[oó]n\b|sleeved|blister booster"), ("Sobre", r"\bsobres?\b|\bbooster\b|double pack")]
 FUERA = re.compile(r"manga|papeler|mochila|estuche escolar|dvd|blu-?ray|pel[ií]cula|steelbook|portafolio|portfolio|archivador|carpeta|fundas?|porta ?mazo|tapete|alfombrilla|"
                    r"rat[oó]n|auricular|figura|peluche|camiseta|taza|cromos|panini|pulsera|reacondicionado|abiert|doble|lote|\bpack de\b|\b\d+ ?x\b|&|opened|proxy|replica|r[eé]plica|custom|cartas? suelta|single|\bpsa\b|\bbgs\b|\bcgc\b|graded|gradead|\b\d{1,3}/\d{2,3}\b|full art|alt art|secret rare|\bholo\b|reverse|promo\b", re.I)
-IDIOMA = [("ES", r"\(es\)|espa[nñ]ol|castellano|spanish|\bspa\b"), ("EN", r"\(en\)|ingl[eé]s|english|\beng?\b"), ("JP", r"japon[eé]s|japanese|\bjp\b|\bjap\b"),
-          ("LAT", r"\(lat\)|latam"), ("IT", r"\bita\b|italiano"), ("FR", r"franc[eé]s|french|\bfr\b"), ("DE", r"alem[aá]n|german|\bde\b"),
-          ("KO", r"coreano|korean|\bkor\b"), ("ZH", r"chino|chinese|simplificado|tradicional")]
+IDIOMA = [("ES", r"\(es\)|espa[nñ]ol|castellano|spanish|\bspa\b"), ("EN", r"\(en\)|ingl[eé]s|english|\beng?\b|importaci[oó]n uk"), ("JP", r"japon[eé]s|japonesa|japanese|\bjp\b|\bjap\b"),
+          ("LAT", r"\(lat\)|latam"), ("IT", r"\bita\b|italiano"), ("FR", r"franc[eé]s|french|\bfr\b"), ("DE", r"alem[aá]n|german|deutsch|\(de\)"),
+          ("KO", r"coreano|korean|\bkor\b|\bkr\b"), ("ZH", r"chino|chinese|simplificado|tradicional|\bchn\b")]
 
 
 def pedir(url, datos=None, cab=None, tiempo=600):
@@ -61,7 +61,7 @@ def sellado(nombre):
 # («Scarlet & Violet», «Pack de 3 sobres», «Manga Booster» o «Double Pack» son productos buenos)
 FUERA_WEB = re.compile(r"papeler|mochila|estuche escolar|dvd|blu-?ray|pel[ií]cula|steelbook|portafolio|portfolio|archivador|carpeta|fundas?|porta ?mazo|tapete|playmat|alfombrilla|"
                        r"rat[oó]n|auricular|figura|funko|peluche|camiseta|taza|cromos|panini|pulsera|reacondicionado|abiert|lote|opened|proxy|r[eé]plica|custom|cartas? suelta|single|"
-                       r"\bpsa\b|\bbgs\b|\bcgc\b|graded|binder|[aá]lbum|holder|dados|monopoly|c[oó]digo descargable|nintendo switch|\bswitch\b|expansion pass", re.I)
+                       r"\bpsa\b|\bbgs\b|\bcgc\b|graded|binder|[aá]lbum|holder|dados|monopoly|c[oó]digo descargable|nintendo switch|\bswitch\b|expansion pass|puzzle|protector|metacrilato|embalaje da[nñ]ado|caja de mazo|deck ?box", re.I)
 JUEGO_URL = [("Magic", r"magic"), ("Pokémon", r"pokemon"), ("Lorcana", r"lorcana"), ("One Piece", r"one-piece"), ("Dragon Ball", r"dragon-ball"),
              ("Yu-Gi-Oh!", r"yu-?gi-?oh"), ("Digimon", r"digimon")]
 
@@ -195,19 +195,41 @@ def descargar():
     return filas
 
 
+RUIDO_COL = re.compile(r"\[bf\]|[-–—|]\s*(originales|nuevo precintado|sellado)\b.*$|\bnuevo precintado\b.*$|\(importaci[oó]n[^)]*\)?|\bimportaci[oó]n\b.*$|"
+                       r"\(varios modelos\)|\ben (espa[nñ]ol|ingl[eé]s|japon[eé]s)\b|[-–]?\s*\b(japon[eé]s|japanese|espa[nñ]ol|ingl[eé]s|originales|sellado|chn|kr|lat)\b|"
+                       r"\bbooster( box| pack)?\b|\bdisplay\b|\bpack\b|\bexpansion\b|\b(10|18|20|24|30|36)\b(?!\w)|[—|]", re.I)
+PREFIJO_COL = re.compile(r"^(megaevoluci[oó]n|mega evolution|escarlata y p[uú]rpura|scarlet (&|and) violet|sv)\b\s*", re.I)
+CODIGO_COL = re.compile(r"\b(op|eb|st|prb)-?(\d{2})\b|\(((?:sv|s|m)\d{1,2}[a-z]?)\)", re.I)
+
+
 def coleccion(nombre):
-    """El nombre de la colección: lo que queda al quitar el tipo, el juego y el idioma («Sobre Corona Astral Pokemon TCG (ES)» → «Corona Astral»)."""
-    s = re.sub(r"\((es|en|lat|sp|jp)\)", " ", nombre, flags=re.I)
+    """El nombre de la colección: lo que queda al quitar el tipo, el juego, el idioma y el ruido de cada tienda
+    («Sobre Corona Astral Pokemon TCG (ES)» → «Corona Astral»; «Corona Astral 36 - Originales» → «Corona Astral»)."""
+    s = re.sub(r"\((es|en|lat|sp|jp|de|it|fr)\)", " ", nombre, flags=re.I)
     s = re.sub(r"\b(pok[eé]mon|tcg|jcc|trading card game|one piece|card game|disney|lorcana|magic the gathering|yu-?gi-?oh!?|dragon ball( super)?( fusion world)?|digimon)\b", " ", s, flags=re.I)
-    s = re.sub(r"\b(sobres?|bl[ií]ster|etb|elite trainer box|lata|minilata|bundle|colecci[oó]n|baraja de combate|baraja|mazo( de commander)?|caja|cart[oó]n|cartas|premium|de|del|con)\b", " ", s, flags=re.I)
-    return re.sub(r"\s+", " ", s).strip(" -–:")
+    s = re.sub(r"\b(sobres?|bl[ií]ster|etb|elite trainer box|entrenador [eé]lite|lata|minilata|bundle|colecci[oó]n|baraja de combate|baraja|mazo( de commander)?|caja|cart[oó]n|cartas|premium|de|del|con|en)\b", " ", s, flags=re.I)
+    for _ in range(2):
+        s = RUIDO_COL.sub(" ", s); s = re.sub(r"\s+", " ", s).strip(" -–:,.()")
+        s = PREFIJO_COL.sub("", s).strip(" -–:,.()")
+    return s
+
+
+def clave_col(nombre, col):
+    """Lo que se compara para juntar: el código de la colección si lo trae (OP15, EB04, SV2a), y si no, el nombre sin tildes ni signos."""
+    m = CODIGO_COL.search(nombre)
+    if m:
+        extra = " ".join(sorted({x.lower() for x in re.findall(r"double pack|dash pack|anniversary|aniversario|tournament|premium", nombre, re.I)}))
+        return ((m.group(1) + m.group(2) if m.group(1) else m.group(3)).lower() + " " + extra).strip()
+    import unicodedata
+    t = unicodedata.normalize("NFKD", col.lower()).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", " ", t).strip()
 
 
 def clave(nombre):
     juego, tipo, idioma = que(nombre, JUEGOS), que(nombre, TIPOS), que(nombre, IDIOMA) or "?"
     col = coleccion(nombre)
     q = f"{juego} {col} {tipo if tipo != 'Elite Trainer Box' else 'elite trainer box'}"
-    return (juego, tipo, col.lower(), idioma), q
+    return (juego, tipo, clave_col(nombre, col), idioma), q
 
 
 FORMAS_RUTA = os.path.join(RAIZ, "datos", "formas.json")
