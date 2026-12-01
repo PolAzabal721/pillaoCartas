@@ -18,7 +18,7 @@ EPN_CAMPID = (os.environ.get("EPN_CAMPID") or "").strip()  # afiliado de eBay Pa
 
 RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 SALIDA = os.path.join(RAIZ, "datos", "productos.json")
-TIENDAS = {"todoconsolas": {"nombre": "Todo Consolas", "afiliado": True}, "mediamarkt": {"nombre": "MediaMarkt", "afiliado": True}, "miravia": {"nombre": "Miravia", "afiliado": True}, "ebay": {"nombre": "eBay", "afiliado": True},
+TIENDAS = {"todoconsolas": {"nombre": "Todo Consolas", "afiliado": True}, "mediamarkt": {"nombre": "MediaMarkt", "afiliado": True}, "miravia": {"nombre": "Miravia", "afiliado": True}, "toysrus": {"nombre": "Toys\"R\"Us", "afiliado": True}, "ebay": {"nombre": "eBay", "afiliado": True},
            "game": {"nombre": "GAME", "afiliado": False}, "tcgacademy": {"nombre": "TCG Academy", "afiliado": False}, "dracotienda": {"nombre": "Draco Tienda", "afiliado": False},
            "tcgfactory": {"nombre": "TCG Factory", "afiliado": False},
            "todohits": {"nombre": "Todo Hits", "afiliado": False}, "cardzone": {"nombre": "CardZone", "afiliado": False}}
@@ -116,6 +116,23 @@ def descargar():
             print("Miravia:", len(filas) - n0, "productos de cartas")
         except Exception as e:
             print("Miravia (Admitad) falla, sigo sin ella:", e)
+    t = (os.environ.get("TD_TOYSRUS_FEED") or "").strip()
+    if t:
+        # Toys"R"Us España (Tradedoubler): CSV en zip; solo producto sellado de cartas. Envío según su feed («3.99 EUR»)
+        try:
+            b = pedir(t)
+            if b[:2] == b"PK": z = zipfile.ZipFile(io.BytesIO(b)); b = z.read(z.namelist()[0])
+            txt = b.decode("utf-8", "replace"); n0 = len(filas)
+            for x in csv.DictReader(io.StringIO(txt), delimiter=csv.Sniffer().sniff(txt[:5000]).delimiter):
+                n = x.get("name") or ""
+                if not sellado(n) or FUERA_WEB.search(n): continue
+                try: env = float(re.sub(r"[^\d.]", "", (x.get("shippingCost") or "").replace(",", ".")) or 0)
+                except ValueError: env = 0
+                filas.append({"tienda": "toysrus", "nombre": n, "precio": x.get("price"), "url": x.get("productUrl"), "img": x.get("productImage"), "envio": env,
+                              "stock": "1" if "in stock" in (x.get("availability") or "").lower() else "0"})
+            print('Toys"R"Us:', len(filas) - n0, "productos de cartas")
+        except Exception as e:
+            print('Toys"R"Us (Tradedoubler) falla, sigo sin ella:', e)
     # GAME, TCG Academy y Draco Tienda: sin feed, se leen sus fichas públicas (sus robots.txt lo permiten)
     try:
         from tiendas_web import leer_todas
