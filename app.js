@@ -3,6 +3,10 @@
   "use strict";
   var $ = function (id) { return document.getElementById(id); };
   var D = null, PAGINA = 24, mostrar = PAGINA;
+  function sinAgotados(d) { // Las ofertas agotadas no se enseñan; un producto sin ninguna con stock no sale
+    if (d && d.productos) d.productos = d.productos.map(function (p) { var o = (p.ofertas || []).filter(function (x) { return x.stock !== false; }); return o.length ? Object.assign({}, p, { ofertas: o }) : null; }).filter(Boolean);
+    return d;
+  }
   var f = { q: "", tema: "Todos", tipo: "Todos", idioma: "todos", stock: false, orden: "precio" };
 
   var eur = function (n) { return n.toLocaleString("es-ES", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " €"; };
@@ -290,7 +294,7 @@
 
   window.PILLAO = { producto: function (i) { return D && D.productos[i]; }, mejor: mejor, titulo: function (p) { return nombreLimpio(p) + (p.idioma ? " (" + p.idioma + ")" : ""); } };
   fetch("datos/productos.json").then(function (r) { return r.json(); }).then(function (d) {
-    D = d;
+    D = sinAgotados(d);
     var nt = Object.keys(d.tiendas).filter(function (k) { return d.productos.some(function (p) { return tiendas(p).indexOf(k) >= 0; }); }).length;
     $("resumen").innerHTML = "Comparamos <b>" + d.productos.length + " productos</b> de cartas en <b>" + nt + " tiendas</b> españolas, con el envío incluido, y te decimos cuánto te sale cada sobre.";
     montarTemas(); portada(); pintar();
