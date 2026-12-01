@@ -122,6 +122,8 @@ def descargar():
             b = pedir(t)
             if b[:2] == b"PK": z = zipfile.ZipFile(io.BytesIO(b)); b = z.read(z.namelist()[0])
             txt = b.decode("utf-8", "replace"); n0 = len(filas)
+            if not txt.lstrip().startswith(("name", '"name')) and "productUrl" not in txt[:3000]: print('Toys"R"Us: el feed no trae CSV:', txt[:120].replace(t, "")); raise ValueError("sin CSV")
+            print('Toys"R"Us: filas en el feed', txt.count("\n"))
             for x in csv.DictReader(io.StringIO(txt), delimiter=csv.Sniffer().sniff(txt[:5000]).delimiter):
                 n = x.get("name") or ""
                 if not sellado(n) or FUERA_WEB.search(n): continue
