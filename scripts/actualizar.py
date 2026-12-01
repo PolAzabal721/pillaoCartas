@@ -24,9 +24,10 @@ TIENDAS = {"todoconsolas": {"nombre": "Todo Consolas", "afiliado": True}, "media
            "todohits": {"nombre": "Todo Hits", "afiliado": False}, "cardzone": {"nombre": "CardZone", "afiliado": False}}
 JUEGOS = [("Pokémon", r"pok[eé]mon"), ("One Piece", r"one piece"), ("Lorcana", r"lorcana"), ("Magic", r"magic:? the gathering|\bmtg\b"),
           ("Yu-Gi-Oh!", r"yu-?gi-?oh"), ("Dragon Ball", r"dragon ball"), ("Digimon", r"digimon")]
-TIPOS = [("Caja de sobres", r"\b(caja|booster box|display)\b"), ("Elite Trainer Box", r"\b(etb|elite trainer)\b"), ("Blíster", r"\bbl[ií]ster\b"),
-         ("Lata", r"\b(lata|minilata|tin)\b"), ("Bundle", r"\bbundle\b"), ("Colección", r"\bcolecci[oó]n\b|\bcollection\b"),
-         ("Baraja", r"\b(baraja|mazo|deck|starter)\b"), ("Sobre en cartón", r"\bcart[oó]n\b|sleeved|blister booster"), ("Sobre", r"\bsobres?\b|\bbooster\b")]
+TIPOS = [("Colección", r"\bex box\b|premium collection|illustration box|gift set|illumineer'?s trove|collector chest|surprise box"),
+         ("Caja de sobres", r"\b(caja|booster box|display)\b"), ("Elite Trainer Box", r"\b(etb|elite trainer)\b"), ("Blíster", r"\bbl[ií]ster\b"),
+         ("Lata", r"\b(lata|latas|minilata|tins?)\b"), ("Bundle", r"\bbundle\b"), ("Colección", r"\bcolecci[oó]n\b|\bcollection\b"),
+         ("Baraja", r"\b(baraja|mazo|deck|starter)\b"), ("Sobre en cartón", r"\bcart[oó]n\b|sleeved|blister booster"), ("Sobre", r"\bsobres?\b|\bbooster\b|double pack")]
 FUERA = re.compile(r"manga|papeler|mochila|estuche escolar|dvd|blu-?ray|pel[ií]cula|steelbook|portafolio|portfolio|archivador|carpeta|fundas?|porta ?mazo|tapete|alfombrilla|"
                    r"rat[oó]n|auricular|figura|peluche|camiseta|taza|cromos|panini|pulsera|reacondicionado|abiert|doble|lote|\bpack de\b|\b\d+ ?x\b|&|opened|proxy|replica|r[eé]plica|custom|cartas? suelta|single|\bpsa\b|\bbgs\b|\bcgc\b|graded|gradead|\b\d{1,3}/\d{2,3}\b|full art|alt art|secret rare|\bholo\b|reverse|promo\b", re.I)
 IDIOMA = [("ES", r"\(es\)|espa[nñ]ol|castellano|spanish|\bspa\b"), ("EN", r"\(en\)|ingl[eé]s|english|\beng?\b"), ("JP", r"japon[eé]s|japanese|\bjp\b|\bjap\b"),
@@ -52,6 +53,25 @@ def que(nombre, lista):
 
 def sellado(nombre):
     return bool(que(nombre, JUEGOS)) and bool(que(nombre, TIPOS)) and not FUERA.search(nombre)
+
+
+# Tiendas de verdad (GAME, TCG Academy…): nombres limpios, así que el filtro es más suave que con eBay
+# («Scarlet & Violet», «Pack de 3 sobres», «Manga Booster» o «Double Pack» son productos buenos)
+FUERA_WEB = re.compile(r"papeler|mochila|estuche escolar|dvd|blu-?ray|pel[ií]cula|steelbook|portafolio|portfolio|archivador|carpeta|fundas?|porta ?mazo|tapete|playmat|alfombrilla|"
+                       r"rat[oó]n|auricular|figura|funko|peluche|camiseta|taza|cromos|panini|pulsera|reacondicionado|abiert|lote|opened|proxy|r[eé]plica|custom|cartas? suelta|single|"
+                       r"\bpsa\b|\bbgs\b|\bcgc\b|graded|binder|[aá]lbum|holder|dados|monopoly|c[oó]digo descargable|nintendo switch|\bswitch\b|expansion pass", re.I)
+JUEGO_URL = [("Magic", r"magic"), ("Pokémon", r"pokemon"), ("Lorcana", r"lorcana"), ("One Piece", r"one-piece"), ("Dragon Ball", r"dragon-ball"),
+             ("Yu-Gi-Oh!", r"yu-?gi-?oh"), ("Digimon", r"digimon")]
+
+
+def sellado_web(x):
+    """Producto sellado de una tienda web; si el nombre no dice el juego, se saca de la dirección (TCG Academy: /magic-the-gathering/…)."""
+    n = x["nombre"]
+    if not que(n, JUEGOS):
+        j = que(urllib.parse.urlparse(x.get("url") or "").path.split("/")[1] if x.get("url") else "", JUEGO_URL)
+        if not j: return False
+        x["nombre"] = n = f"{n} {'Magic: The Gathering' if j == 'Magic' else j}"
+    return bool(que(n, TIPOS)) and not FUERA_WEB.search(n)
 
 
 def descargar():
@@ -109,17 +129,17 @@ def descargar():
             ("dracotienda", ["https://dracotienda.com/1_index_sitemap.xml"],
              lambda u: u.endswith(".html") and bool(CARTA.search(u.rsplit("/", 1)[-1])) and not re.search(r"puzzle|funda|tapete|dados|portamazo|carpeta", u, re.I)),
             ("nipponstore", ["https://nipponstore.es/sitemap.xml"], lambda u: "/comprar/" in u and bool(CARTA.search(u))),
-            ("tcgfactory", ["https://tcgfactory.com/1_es_0_sitemap.xml"], lambda u: u.endswith(".html") and bool(CARTA.search(u.rsplit("/", 1)[-1]))),
+            ("tcgfactory", ["https://tcgfactory.com/1_es_0_sitemap.xml"], lambda u: u.endswith(".html") and bool(re.search(r"/\d+-[^/]+\.html$", u)) and bool(CARTA.search(u.rsplit("/", 1)[-1]))),
             ("todohits", ["https://todohits.com/sitemap.xml"], lambda u: "/products/" in u and bool(CARTA.search(u))),
             ("cardzone", ["https://cardzone.es/sitemap.xml"], lambda u: "/products/" in u and bool(CARTA.search(u))),
         ])
-        n0 = len(filas); filas += [x for x in web if sellado(x["nombre"])]
+        n0 = len(filas); filas += [x for x in web if sellado_web(x)]
         # Para revisar el filtro: unos cuantos descartados de cada tienda y por qué
         vistos = {}
         for x in web:
-            if sellado(x["nombre"]) or vistos.get(x["tienda"], 0) >= 25: continue
+            if sellado_web(x) or vistos.get(x["tienda"], 0) >= 25: continue
             vistos[x["tienda"]] = vistos.get(x["tienda"], 0) + 1
-            n = x["nombre"]; fu = FUERA.search(n)
+            n = x["nombre"]; fu = FUERA_WEB.search(n)
             print("  descartado", x["tienda"], "|", n[:90], "|", "sin juego" if not que(n, JUEGOS) else "sin tipo" if not que(n, TIPOS) else "fuera: " + (fu.group(0) if fu else "?"))
         print("Tiendas web:", len(filas) - n0, "productos de cartas (de", len(web), "fichas leídas)")
     except Exception as e:
@@ -222,7 +242,8 @@ def procesar(filas):
         try: precio = round(float(str(x.get("precio")).replace(",", ".")), 2)
         except (TypeError, ValueError): continue
         n = x.get("nombre") or ""
-        if not precio or not sellado(n): continue
+        if not precio or not (sellado_web(x) if x.get("cat") == "web" else sellado(n)): continue
+        n = x.get("nombre") or n
         if x["tienda"] == "ebay": ebay.append((x, precio)); continue
         # Todo Consolas llama igual al sobre suelto y al sobre en cartón: lo distinguimos por su descripción
         if x.get("desc") and que(n, TIPOS) == "Sobre" and re.search(r"cart[oó]n|sleeved|blister|bl[ií]ster", x["desc"], re.I):
