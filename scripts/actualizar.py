@@ -20,7 +20,7 @@ RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 SALIDA = os.path.join(RAIZ, "datos", "productos.json")
 TIENDAS = {"todoconsolas": {"nombre": "Todo Consolas", "afiliado": True}, "mediamarkt": {"nombre": "MediaMarkt", "afiliado": True}, "miravia": {"nombre": "Miravia", "afiliado": True}, "ebay": {"nombre": "eBay", "afiliado": True},
            "game": {"nombre": "GAME", "afiliado": False}, "tcgacademy": {"nombre": "TCG Academy", "afiliado": False}, "dracotienda": {"nombre": "Draco Tienda", "afiliado": False},
-           "nipponstore": {"nombre": "Nippon Store", "afiliado": False}, "tcgfactory": {"nombre": "TCG Factory", "afiliado": False},
+           "tcgfactory": {"nombre": "TCG Factory", "afiliado": False},
            "todohits": {"nombre": "Todo Hits", "afiliado": False}, "cardzone": {"nombre": "CardZone", "afiliado": False}}
 JUEGOS = [("Pokémon", r"pok[eé]mon"), ("One Piece", r"one piece"), ("Lorcana", r"lorcana"), ("Magic", r"magic:? the gathering|\bmtg\b"),
           ("Yu-Gi-Oh!", r"yu-?gi-?oh"), ("Dragon Ball", r"dragon ball"), ("Digimon", r"digimon")]
@@ -128,7 +128,6 @@ def descargar():
              lambda u: (lambda p: len(p) >= 3 and p[0] in TCG)(urllib.parse.urlparse(u).path.strip("/").split("/"))),
             ("dracotienda", ["https://dracotienda.com/1_index_sitemap.xml"],
              lambda u: u.endswith(".html") and bool(CARTA.search(u.rsplit("/", 1)[-1])) and not re.search(r"puzzle|funda|tapete|dados|portamazo|carpeta", u, re.I)),
-            ("nipponstore", ["https://nipponstore.es/sitemap.xml"], lambda u: "/comprar/" in u and bool(CARTA.search(u))),
             ("tcgfactory", ["https://tcgfactory.com/1_es_0_sitemap.xml"], lambda u: u.endswith(".html") and bool(re.search(r"/\d+-[^/]+\.html$", u)) and bool(CARTA.search(u.rsplit("/", 1)[-1]))),
             ("todohits", ["https://todohits.com/sitemap.xml"], lambda u: "/products/" in u and bool(CARTA.search(u))),
             ("cardzone", ["https://cardzone.es/sitemap.xml"], lambda u: "/products/" in u and bool(CARTA.search(u))),
