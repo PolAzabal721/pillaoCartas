@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T02:38:29+00:00",
+ "actualizado": "2026-12-01T06:46:05+00:00",
  "tiendas": {
   "todoconsolas": {
    "nombre": "Todo Consolas",
@@ -27,10 +27,6 @@
   },
   "dracotienda": {
    "nombre": "Draco Tienda",
-   "afiliado": false
-  },
-  "nipponstore": {
-   "nombre": "Nippon Store",
    "afiliado": false
   },
   "tcgfactory": {
@@ -929,6 +925,204 @@
     }
    ],
    "u": "/producto/pokemon-caja-de-sobres-8-barajas-zeraora-deoxys-nuevo-precintado-en-espanol-es/"
+  },
+  {
+   "id": "Pokémon|Caja de sobres|— 151 (sv2a)|DE",
+   "juego": "Pokémon",
+   "tipo": "Caja de sobres",
+   "coleccion": "— 151 (SV2a)",
+   "idioma": "DE",
+   "nombre": "Caja de Sobres — 151 (SV2a) Pokémon",
+   "img": "https://www.tcgacademy.es/images/products/pokemon-kr-151.webp",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 230.0,
+     "envio": 0,
+     "total": 230.0,
+     "url": "https://www.tcgacademy.es/pokemon/booster-box/pokemon-151-box-ko",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/pokemon-caja-de-sobres-151-sv2a-de/"
+  },
+  {
+   "id": "Pokémon|Caja de sobres|— 30th celebration (m6a) sellado|DE",
+   "juego": "Pokémon",
+   "tipo": "Caja de sobres",
+   "coleccion": "— 30th Celebration (M6a) Sellado",
+   "idioma": "DE",
+   "nombre": "Caja de Sobres — 30th Celebration (M6a) Sellado Pokémon",
+   "img": "https://www.tcgacademy.es/f/products/img-7l3ylc9l.jpg",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 159.95,
+     "envio": 0,
+     "total": 159.95,
+     "url": "https://www.tcgacademy.es/pokemon/booster-box/caja-de-sobres-30-aniversario-pokemon-booster-box",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/pokemon-caja-de-sobres-30th-celebration-m6a-sellado-de/"
+  },
+  {
+   "id": "Pokémon|Caja de sobres|— cyber judge (sv5m)|DE",
+   "juego": "Pokémon",
+   "tipo": "Caja de sobres",
+   "coleccion": "— Cyber Judge (SV5M)",
+   "idioma": "DE",
+   "nombre": "Caja de Sobres — Cyber Judge (SV5M) Pokémon",
+   "img": "https://www.tcgacademy.es/f/products/pokemon/pokemon-kr-cyber-judge-box-ajustada-yg7ixrCckTq8XCb6pj0UlTLMHOe9jP.jpg",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 49.95,
+     "envio": 0,
+     "total": 49.95,
+     "url": "https://www.tcgacademy.es/pokemon/booster-box/pokemon-kr-cyber-judge-box",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/pokemon-caja-de-sobres-cyber-judge-sv5m-de/"
+  },
+  {
+   "id": "Pokémon|Caja de sobres|— eevee heroes (s6a)|DE",
+   "juego": "Pokémon",
+   "tipo": "Caja de sobres",
+   "coleccion": "— Eevee Heroes (S6a)",
+   "idioma": "DE",
+   "nombre": "Caja de Sobres — Eevee Heroes (S6a) Pokémon",
+   "img": "https://www.tcgacademy.es/f/products/pokemon/pokemon-kr-eevee-heroes-s6a-box-1.jpg",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 239.95,
+     "envio": 0,
+     "total": 239.95,
+     "url": "https://www.tcgacademy.es/pokemon/booster-box/pokemon-kr-eevee-heroes-s6a-box",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/pokemon-caja-de-sobres-eevee-heroes-s6a-de/"
+  },
+  {
+   "id": "Pokémon|Caja de sobres|— mega dream ex (m2a)|DE",
+   "juego": "Pokémon",
+   "tipo": "Caja de sobres",
+   "coleccion": "— Mega Dream EX (M2A)",
+   "idioma": "DE",
+   "nombre": "Caja de Sobres — Mega Dream EX (M2A) Pokémon",
+   "img": "https://www.tcgacademy.es/f/products/pokemon/pokemon-kr-mega-dream-ex-m2a-box-ajustada-pOA8cOWorQHFgGqO58lDeeUp1GzQBL.jpg",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 85.95,
+     "envio": 0,
+     "total": 85.95,
+     "url": "https://www.tcgacademy.es/pokemon/booster-box/pokemon-kr-mega-dream-ex-m2a-box",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/pokemon-caja-de-sobres-mega-dream-ex-m2a-de/"
+  },
+  {
+   "id": "Pokémon|Caja de sobres|— mega symphonia (m1s)|DE",
+   "juego": "Pokémon",
+   "tipo": "Caja de sobres",
+   "coleccion": "— Mega Symphonia (M1S)",
+   "idioma": "DE",
+   "nombre": "Caja de Sobres — Mega Symphonia (M1S) Pokémon",
+   "img": "https://www.tcgacademy.es/images/products/store/pokemon-kr-mega-symphonia.webp",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 49.95,
+     "envio": 0,
+     "total": 49.95,
+     "url": "https://www.tcgacademy.es/pokemon/booster-box/pokemon-kr-mega-symphonia-box",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/pokemon-caja-de-sobres-mega-symphonia-m1s-de/"
+  },
+  {
+   "id": "Pokémon|Caja de sobres|— ruler of the black flame (sv3)|DE",
+   "juego": "Pokémon",
+   "tipo": "Caja de sobres",
+   "coleccion": "— Ruler of the Black Flame (SV3)",
+   "idioma": "DE",
+   "nombre": "Caja de Sobres — Ruler of the Black Flame (SV3) Pokémon",
+   "img": "https://www.tcgacademy.es/images/products/store/pokemon-kr-ruler-black-flame.webp",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 74.95,
+     "envio": 0,
+     "total": 74.95,
+     "url": "https://www.tcgacademy.es/pokemon/booster-box/pokemon-kr-ruler-black-flame-box",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/pokemon-caja-de-sobres-ruler-of-the-black-flame-sv3-de/"
+  },
+  {
+   "id": "Pokémon|Caja de sobres|— terastal festival ex (sv8a)|DE",
+   "juego": "Pokémon",
+   "tipo": "Caja de sobres",
+   "coleccion": "— Terastal Festival EX (SV8a)",
+   "idioma": "DE",
+   "nombre": "Caja de Sobres — Terastal Festival EX (SV8a) Pokémon",
+   "img": "https://www.tcgacademy.es/images/products/store/pokemon-kr-terastal-festival-2.webp",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 79.95,
+     "envio": 0,
+     "total": 79.95,
+     "url": "https://www.tcgacademy.es/pokemon/booster-box/pokemon-kr-terastal-festival-box",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/pokemon-caja-de-sobres-terastal-festival-ex-sv8a-de/"
+  },
+  {
+   "id": "Pokémon|Caja de sobres|— vstar universe (s12a)|DE",
+   "juego": "Pokémon",
+   "tipo": "Caja de sobres",
+   "coleccion": "— VSTAR Universe (S12a)",
+   "idioma": "DE",
+   "nombre": "Caja de Sobres — VSTAR Universe (S12a) Pokémon",
+   "img": "https://www.tcgacademy.es/images/products/store/pokemon-kr-vstar-universe.jpg",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 139.95,
+     "envio": 0,
+     "total": 139.95,
+     "url": "https://www.tcgacademy.es/pokemon/booster-box/pokemon-kr-vstar-universe-box",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/pokemon-caja-de-sobres-vstar-universe-s12a-de/"
   },
   {
    "id": "Pokémon|Caja de sobres|caos creciente 36 - originales|?",
@@ -1885,6 +2079,28 @@
    "u": "/producto/pokemon-caja-de-sobres-future-flash-30-originales/"
   },
   {
+   "id": "Pokémon|Colección|heroes ascendentes mega ex box - originales|?",
+   "juego": "Pokémon",
+   "tipo": "Colección",
+   "coleccion": "Heroes Ascendentes Mega EX Box - Originales",
+   "idioma": "?",
+   "nombre": "Heroes Ascendentes Premium Mega EX Box    - Cartas Pokemon Originales",
+   "img": "https://img3.slatic.net/g/fb/kf/Eef0b27dea3904167b1797ededd04454eQ.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "miravia",
+     "precio": 44.9,
+     "envio": 0.0,
+     "total": 44.9,
+     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374653328237850-s6187581515670810.html",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/pokemon-coleccion-heroes-ascendentes-mega-ex-box-originales/"
+  },
+  {
    "id": "Pokémon|Caja de sobres|juntos aventuras 18 - originales|DE",
    "juego": "Pokémon",
    "tipo": "Caja de sobres",
@@ -2611,6 +2827,28 @@
     }
    ],
    "u": "/producto/pokemon-sobre-pack-5-ninja-spinner-japones-jp/"
+  },
+  {
+   "id": "Pokémon|Baraja|pack liga mega-lucario ex|DE",
+   "juego": "Pokémon",
+   "tipo": "Baraja",
+   "coleccion": "Pack Liga Mega-Lucario EX",
+   "idioma": "DE",
+   "nombre": "Pack de cartas Pokémon Baraja de Combate de Liga Mega-Lucario EX",
+   "img": "https://media.game.es/COVERV2/3D_L/v1i/v1iy4s.png",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "game",
+     "precio": 49.99,
+     "envio": 0,
+     "total": 49.99,
+     "url": "https://www.game.es/pack-de-cartas-pokemon-baraja-de-combate-de-liga-mega-lucario-ex/v1iy4s",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/pokemon-baraja-pack-liga-mega-lucario-ex-de/"
   },
   {
    "id": "Pokémon|Caja de sobres|paradise dragona 30 - originales|?",
@@ -3995,6 +4233,28 @@
    "u": "/producto/pokemon-sobre-racing-surft-japones-jp/"
   },
   {
+   "id": "Pokémon|Sobre|scarlet & violet expansion pack stellar miracle booster (japones)|JP",
+   "juego": "Pokémon",
+   "tipo": "Sobre",
+   "coleccion": "Scarlet & Violet Expansion Pack Stellar Miracle Booster (Japones)",
+   "idioma": "JP",
+   "nombre": "Sobre de cartas Pokemon Scarlet & Violet Expansion Pack Stellar Miracle Booster (Japones)",
+   "img": "https://media.game.es/COVERV2/3D_L/251/251944.png",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "game",
+     "precio": 7.99,
+     "envio": 0,
+     "total": 7.99,
+     "url": "https://www.game.es/sobre-de-cartas-pokemon-scarlet-violet-expansion-pack-stellar-miracle-booster-japones/251944",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/pokemon-sobre-scarlet-violet-expansion-pack-stellar-miracle-booster-japones-jp/"
+  },
+  {
    "id": "Pokémon|Sobre|abyss eye pack booster (japonés)|JP",
    "juego": "Pokémon",
    "tipo": "Sobre",
@@ -4237,6 +4497,28 @@
    "u": "/producto/pokemon-lata-bf-mega-moonlit-originales/"
   },
   {
+   "id": "Pokémon|Colección|[bf] mimikyu ex box - originales|?",
+   "juego": "Pokémon",
+   "tipo": "Colección",
+   "coleccion": "[BF] Mimikyu Ex Box - Originales",
+   "idioma": "?",
+   "nombre": "[BF] Mimikyu Ex Box    - Cartas Pokemon Originales",
+   "img": "https://img3.slatic.net/g/fb/kf/E14cac969feaa4d4f8517a8bde99b704eV.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "miravia",
+     "precio": 47.9,
+     "envio": 0.0,
+     "total": 47.9,
+     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374583510289796-s6187342602489220.html",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/pokemon-coleccion-bf-mimikyu-ex-box-originales/"
+  },
+  {
    "id": "Pokémon|Caja de sobres|[bf] 25th anniversary collection booster box chn - originales|?",
    "juego": "Pokémon",
    "tipo": "Caja de sobres",
@@ -4435,6 +4717,28 @@
    "u": "/producto/yu-gi-oh-baraja-barajas-el-deck-las-cronicas-encantadoras-espiritus-edicion-all/"
   },
   {
+   "id": "Dragon Ball|Caja de sobres|booster box display (20 ) ultra bout inglés b-33 — dbscg masters|EN",
+   "juego": "Dragon Ball",
+   "tipo": "Caja de sobres",
+   "coleccion": "Booster Box Display (20 ) Ultra Bout Inglés B-33 — DBSCG Masters",
+   "idioma": "EN",
+   "nombre": "Booster Box Display (20 Sobres) Ultra Bout Inglés B-33 — DBSCG Masters Dragon Ball",
+   "img": null,
+   "sobres": 20,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 95.95,
+     "envio": 0,
+     "total": 95.95,
+     "url": "https://www.tcgacademy.es/dragon-ball/booster-box/dragon-ball-booster-box-display-20-sobres-ultra-bout-ingles-b-33-en",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/dragon-ball-caja-de-sobres-booster-box-display-20-ultra-bout-ingles-b-33-dbscg-m/"
+  },
+  {
    "id": "Yu-Gi-Oh!|Caja de sobres|booster box display (24 ) español glorious victors — !|ES",
    "juego": "Yu-Gi-Oh!",
    "tipo": "Caja de sobres",
@@ -4457,6 +4761,28 @@
    "u": "/producto/yu-gi-oh-caja-de-sobres-booster-box-display-24-espanol-glorious-victors-es/"
   },
   {
+   "id": "Dragon Ball|Caja de sobres|booster box display (24 ) inglés fb-12 — dbscg fusion world|EN",
+   "juego": "Dragon Ball",
+   "tipo": "Caja de sobres",
+   "coleccion": "Booster Box Display (24 ) Inglés FB-12 — DBSCG Fusion World",
+   "idioma": "EN",
+   "nombre": "Booster Box Display (24 Sobres) Inglés FB-12 — DBSCG Fusion World Dragon Ball",
+   "img": null,
+   "sobres": 24,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 79.95,
+     "envio": 0,
+     "total": 79.95,
+     "url": "https://www.tcgacademy.es/dragon-ball/booster-box/dragon-ball-booster-box-display-24-sobres-ingles-fb-12-en",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/dragon-ball-caja-de-sobres-booster-box-display-24-ingles-fb-12-dbscg-fusion-worl/"
+  },
+  {
    "id": "Yu-Gi-Oh!|Caja de sobres|booster box display (24 ) inglés glorious victors — !|EN",
    "juego": "Yu-Gi-Oh!",
    "tipo": "Caja de sobres",
@@ -4477,6 +4803,28 @@
     }
    ],
    "u": "/producto/yu-gi-oh-caja-de-sobres-booster-box-display-24-ingles-glorious-victors-en/"
+  },
+  {
+   "id": "Dragon Ball|Caja de sobres|booster box display (24 ) inglés fb-13 — dbscg fusion world|EN",
+   "juego": "Dragon Ball",
+   "tipo": "Caja de sobres",
+   "coleccion": "Booster Box Display (24 ) Inglés FB-13 — DBSCG Fusion World",
+   "idioma": "EN",
+   "nombre": "Booster Box Display (24 sobres) Inglés FB-13 — DBSCG Fusion World Dragon Ball",
+   "img": null,
+   "sobres": 24,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 79.95,
+     "envio": 0,
+     "total": 79.95,
+     "url": "https://www.tcgacademy.es/dragon-ball/booster-box/dragon-ball-booster-box-display-24-sobres-ingles-fb-13-en",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/dragon-ball-caja-de-sobres-booster-box-display-24-ingles-fb-13-dbscg-fusion-worl/"
   },
   {
    "id": "Magic|Caja de sobres|booster box español — the hobbit — magic: the gathering|ES",
@@ -4677,14 +5025,14 @@
    "u": "/producto/magic-caja-de-sobres-collector-boosters-marvel-super-heroes-ingles-en/"
   },
   {
-   "id": "One Piece|Caja de sobres|ib-06 illustration box - ingles|EN",
+   "id": "One Piece|Colección|ib-06 illustration box - ingles|EN",
    "juego": "One Piece",
-   "tipo": "Caja de sobres",
+   "tipo": "Colección",
    "coleccion": "IB-06 Illustration Box - Ingles",
    "idioma": "EN",
    "nombre": "Caja IB-06 Illustration Box One Piece - Ingles",
    "img": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/IMAGENESPRODUCTOS_1920x1920px_-2026-09-08T093928.640.png?v=1788853185",
-   "sobres": 36,
+   "sobres": null,
    "ofertas": [
     {
      "tienda": "cardzone",
@@ -4696,7 +5044,7 @@
      "titulo": null
     }
    ],
-   "u": "/producto/one-piece-caja-de-sobres-ib-06-illustration-box-ingles-en/"
+   "u": "/producto/one-piece-coleccion-ib-06-illustration-box-ingles-en/"
   },
   {
    "id": "One Piece|Caja de sobres|adventure on kami´s island op15 - japones|JP",
@@ -5271,6 +5619,28 @@
    "u": "/producto/magic-caja-de-sobres-juego-ingles-marvel-super-heroes-magic-the-gathering-en/"
   },
   {
+   "id": "Magic|Caja de sobres|juego — tortugas ninja magic: the gathering|DE",
+   "juego": "Magic",
+   "tipo": "Caja de sobres",
+   "coleccion": "Juego — Tortugas Ninja Magic: The Gathering",
+   "idioma": "DE",
+   "nombre": "Caja de Sobres de Juego — Tortugas Ninja Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/images/products/store/tmnt-play-booster-box-en.webp",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 89.95,
+     "envio": 0,
+     "total": 89.95,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/booster-box/magic-tmnt-play-booster-box-en",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/magic-caja-de-sobres-juego-tortugas-ninja-magic-the-gathering-de/"
+  },
+  {
    "id": "Magic|Caja de sobres|almacenaje para omnihive 1000+ xenoskin magic: the gathering aetherdrift (1000 uds)|DE",
    "juego": "Magic",
    "tipo": "Caja de sobres",
@@ -5357,6 +5727,28 @@
     }
    ],
    "u": "/producto/magic-caja-de-sobres-marvel-spider-man-play-booster-box-30-importacion-uk-nuevo/"
+  },
+  {
+   "id": "Magic|Baraja|case tortugas ninja — turtle power! commander deck (x4) magic: the gathering|?",
+   "juego": "Magic",
+   "tipo": "Baraja",
+   "coleccion": "Case Tortugas Ninja — Turtle Power! Commander Deck (X4) Magic: The Gathering",
+   "idioma": "?",
+   "nombre": "Case Tortugas Ninja — Turtle Power! Commander Deck (X4) Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/img-IgcAtXb3jj6vIN7BOKJNm8vQBhS5FP.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 184.95,
+     "envio": 0,
+     "total": 184.95,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/commander/magic-tmnt-turtle-power-commander-deck-x4",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/magic-baraja-case-tortugas-ninja-turtle-power-commander-deck-x4-magic-the-gather/"
   },
   {
    "id": "Yu-Gi-Oh!|Colección|legendary collection|EN",
@@ -5518,6 +5910,94 @@
    "u": "/producto/lorcana-baraja-2-player-starter-set/"
   },
   {
+   "id": "Lorcana|Baraja|archazia’s island - starter deck amethyst & steel|?",
+   "juego": "Lorcana",
+   "tipo": "Baraja",
+   "coleccion": "Archazia’s Island - Starter Deck Amethyst & Steel",
+   "idioma": "?",
+   "nombre": "Disney Lorcana TCG: Archazia’s Island - Starter Deck Amethyst & Steel",
+   "img": "https://dracotienda.com/190292-large_default/disney-lorcana-tcg-archazias-island-starter-deck-amethyst-steel.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "dracotienda",
+     "precio": 20.0,
+     "envio": 0,
+     "total": 20.0,
+     "url": "https://dracotienda.com/juegos-de-cartas/38741-disney-lorcana-tcg-archazias-island-starter-deck-amethyst-steel.html",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/lorcana-baraja-archazia-s-island-starter-deck-amethyst-steel/"
+  },
+  {
+   "id": "Lorcana|Baraja|archazia’s island - starter deck ruby & sapphire|?",
+   "juego": "Lorcana",
+   "tipo": "Baraja",
+   "coleccion": "Archazia’s Island - Starter Deck Ruby & Sapphire",
+   "idioma": "?",
+   "nombre": "Disney Lorcana TCG: Archazia’s Island - Starter Deck Ruby & Sapphire",
+   "img": "https://dracotienda.com/190290-large_default/disney-lorcana-tcg-archazias-island-starter-deck-ruby-sapphire.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "dracotienda",
+     "precio": 20.0,
+     "envio": 0,
+     "total": 20.0,
+     "url": "https://dracotienda.com/juegos-de-cartas/38740-disney-lorcana-tcg-archazias-island-starter-deck-ruby-sapphire.html",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/lorcana-baraja-archazia-s-island-starter-deck-ruby-sapphire/"
+  },
+  {
+   "id": "Lorcana|Baraja|azurite sea - starter deck amber & ruby|?",
+   "juego": "Lorcana",
+   "tipo": "Baraja",
+   "coleccion": "Azurite Sea - Starter Deck Amber & Ruby",
+   "idioma": "?",
+   "nombre": "Disney Lorcana TCG: Azurite Sea - Starter Deck Amber & Ruby",
+   "img": "https://dracotienda.com/188855-large_default/disney-lorcana-tcg-azurite-sea-starter-deck-amber-ruby.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "dracotienda",
+     "precio": 20.0,
+     "envio": 0,
+     "total": 20.0,
+     "url": "https://dracotienda.com/juegos-de-cartas/38334-disney-lorcana-tcg-azurite-sea-starter-deck-amber-ruby.html",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/lorcana-baraja-azurite-sea-starter-deck-amber-ruby/"
+  },
+  {
+   "id": "Lorcana|Baraja|azurite sea - starter deck emerald & sapphire|?",
+   "juego": "Lorcana",
+   "tipo": "Baraja",
+   "coleccion": "Azurite Sea - Starter Deck Emerald & Sapphire",
+   "idioma": "?",
+   "nombre": "Disney Lorcana TCG: Azurite Sea - Starter Deck Emerald & Sapphire",
+   "img": "https://dracotienda.com/188859-large_default/disney-lorcana-tcg-azurite-sea-starter-deck-emerald-sapphire.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "dracotienda",
+     "precio": 20.0,
+     "envio": 0,
+     "total": 20.0,
+     "url": "https://dracotienda.com/juegos-de-cartas/38335-disney-lorcana-tcg-azurite-sea-starter-deck-emerald-sapphire.html",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/lorcana-baraja-azurite-sea-starter-deck-emerald-sapphire/"
+  },
+  {
    "id": "Lorcana|Sobre|into the inklands - booster pack ( )|?",
    "juego": "Lorcana",
    "tipo": "Sobre",
@@ -5560,6 +6040,94 @@
     }
    ],
    "u": "/producto/lorcana-sobre-reign-of-jafar-booster-pack/"
+  },
+  {
+   "id": "Lorcana|Baraja|reign of jafar - starter deck amber & amethyst|?",
+   "juego": "Lorcana",
+   "tipo": "Baraja",
+   "coleccion": "Reign of Jafar - Starter Deck Amber & Amethyst",
+   "idioma": "?",
+   "nombre": "Disney Lorcana TCG: Reign of Jafar - Starter Deck Amber & Amethyst",
+   "img": "https://dracotienda.com/192555-large_default/disney-lorcana-tcg-reign-of-jafar-starter-deck-amber-amethyst.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "dracotienda",
+     "precio": 20.0,
+     "envio": 0,
+     "total": 20.0,
+     "url": "https://dracotienda.com/juegos-de-cartas/39412-disney-lorcana-tcg-reign-of-jafar-starter-deck-amber-amethyst.html",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/lorcana-baraja-reign-of-jafar-starter-deck-amber-amethyst/"
+  },
+  {
+   "id": "Lorcana|Colección|shimmering skies - illumineer's trove|?",
+   "juego": "Lorcana",
+   "tipo": "Colección",
+   "coleccion": "Shimmering Skies - Illumineer's Trove",
+   "idioma": "?",
+   "nombre": "Disney Lorcana TCG: Shimmering Skies - Illumineer's Trove",
+   "img": "https://dracotienda.com/188867-large_default/disney-lorcana-tcg-shimmering-skies-illumineer-s-trove-.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "dracotienda",
+     "precio": 55.0,
+     "envio": 0,
+     "total": 55.0,
+     "url": "https://dracotienda.com/juegos-de-cartas/38338-disney-lorcana-tcg-shimmering-skies-illumineer-s-trove-.html",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/lorcana-coleccion-shimmering-skies-illumineer-s-trove/"
+  },
+  {
+   "id": "Lorcana|Baraja|shimmering skies - starter deck amethyst & ruby|?",
+   "juego": "Lorcana",
+   "tipo": "Baraja",
+   "coleccion": "Shimmering Skies - Starter Deck Amethyst & Ruby",
+   "idioma": "?",
+   "nombre": "Disney Lorcana TCG: Shimmering Skies - Starter Deck Amethyst & Ruby",
+   "img": "https://dracotienda.com/188847-large_default/disney-lorcana-tcg-shimmering-skies-starter-deck-amethyst-ruby.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "dracotienda",
+     "precio": 20.0,
+     "envio": 0,
+     "total": 20.0,
+     "url": "https://dracotienda.com/juegos-de-cartas/38332-disney-lorcana-tcg-shimmering-skies-starter-deck-amethyst-ruby.html",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/lorcana-baraja-shimmering-skies-starter-deck-amethyst-ruby/"
+  },
+  {
+   "id": "Lorcana|Baraja|shimmering skies - starter deck emerald & steel|?",
+   "juego": "Lorcana",
+   "tipo": "Baraja",
+   "coleccion": "Shimmering Skies - Starter Deck Emerald & Steel",
+   "idioma": "?",
+   "nombre": "Disney Lorcana TCG: Shimmering Skies - Starter Deck Emerald & Steel",
+   "img": "https://dracotienda.com/188851-large_default/disney-lorcana-tcg-shimmering-skies-starter-deck-emerald-steel.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "dracotienda",
+     "precio": 20.0,
+     "envio": 0,
+     "total": 20.0,
+     "url": "https://dracotienda.com/juegos-de-cartas/38333-disney-lorcana-tcg-shimmering-skies-starter-deck-emerald-steel.html",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/lorcana-baraja-shimmering-skies-starter-deck-emerald-steel/"
   },
   {
    "id": "Lorcana|Sobre|ursula's return - booster pack ( )|?",
@@ -5650,6 +6218,94 @@
    "u": "/producto/lorcana-caja-de-sobres-ursula-s-return-display-24-booster-packs/"
   },
   {
+   "id": "Lorcana|Colección|ursula's return - illumineer's trove|?",
+   "juego": "Lorcana",
+   "tipo": "Colección",
+   "coleccion": "Ursula's Return - Illumineer's Trove",
+   "idioma": "?",
+   "nombre": "Disney Lorcana TCG: Ursula's Return - Illumineer's Trove",
+   "img": "https://dracotienda.com/183002-large_default/disney-lorcana-tcg-ursula-s-return-illumineer-s-trove.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "dracotienda",
+     "precio": 55.0,
+     "envio": 0,
+     "total": 55.0,
+     "url": "https://dracotienda.com/juegos-de-cartas/36642-disney-lorcana-tcg-ursula-s-return-illumineer-s-trove.html",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/lorcana-coleccion-ursula-s-return-illumineer-s-trove/"
+  },
+  {
+   "id": "Lorcana|Baraja|ursula's return - starter deck amber & amethyst|?",
+   "juego": "Lorcana",
+   "tipo": "Baraja",
+   "coleccion": "Ursula's Return - Starter Deck Amber & Amethyst",
+   "idioma": "?",
+   "nombre": "Disney Lorcana TCG: Ursula's Return - Starter Deck Amber & Amethyst",
+   "img": "https://dracotienda.com/182991-large_default/disney-lorcana-tcg-ursula-s-return-starter-deck-amber-amethyst.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "dracotienda",
+     "precio": 20.0,
+     "envio": 0,
+     "total": 20.0,
+     "url": "https://dracotienda.com/juegos-de-cartas/36639-disney-lorcana-tcg-ursula-s-return-starter-deck-amber-amethyst.html",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/lorcana-baraja-ursula-s-return-starter-deck-amber-amethyst/"
+  },
+  {
+   "id": "Lorcana|Baraja|whispers in the well - starter deck amber & emerald|?",
+   "juego": "Lorcana",
+   "tipo": "Baraja",
+   "coleccion": "Whispers in the Well - Starter Deck Amber & Emerald",
+   "idioma": "?",
+   "nombre": "Disney Lorcana TCG: Whispers in the Well - Starter Deck Amber & Emerald",
+   "img": "https://dracotienda.com/197620-large_default/disney-lorcana-tcg-whispers-in-the-well-starter-deck-amber-emerald.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "dracotienda",
+     "precio": 20.0,
+     "envio": 0,
+     "total": 20.0,
+     "url": "https://dracotienda.com/juegos-de-cartas/40876-disney-lorcana-tcg-whispers-in-the-well-starter-deck-amber-emerald.html",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/lorcana-baraja-whispers-in-the-well-starter-deck-amber-emerald/"
+  },
+  {
+   "id": "Lorcana|Baraja|whispers in the well - starter deck sapphire & steel|?",
+   "juego": "Lorcana",
+   "tipo": "Baraja",
+   "coleccion": "Whispers in the Well - Starter Deck Sapphire & Steel",
+   "idioma": "?",
+   "nombre": "Disney Lorcana TCG: Whispers in the Well - Starter Deck Sapphire & Steel",
+   "img": "https://dracotienda.com/197618-large_default/disney-lorcana-tcg-whispers-in-the-well-starter-deck-sapphire-steel.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "dracotienda",
+     "precio": 20.0,
+     "envio": 0,
+     "total": 20.0,
+     "url": "https://dracotienda.com/juegos-de-cartas/40875-disney-lorcana-tcg-whispers-in-the-well-starter-deck-sapphire-steel.html",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/lorcana-baraja-whispers-in-the-well-starter-deck-sapphire-steel/"
+  },
+  {
    "id": "Magic|Bundle|gift (reserva) — the hobbit — magic: the gathering|?",
    "juego": "Magic",
    "tipo": "Bundle",
@@ -5670,6 +6326,138 @@
     }
    ],
    "u": "/producto/magic-bundle-gift-reserva-the-hobbit-magic-the-gathering/"
+  },
+  {
+   "id": "Lorcana|Colección|gift set mcduck winterspell|EN",
+   "juego": "Lorcana",
+   "tipo": "Colección",
+   "coleccion": "Gift Set McDuck Winterspell",
+   "idioma": "EN",
+   "nombre": "Gift Set McDuck Winterspell Disney Lorcana TCG (EN)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/275727-specific_photo1.jpg?20260818180158",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 29.95,
+     "envio": 0.0,
+     "total": 29.95,
+     "url": "https://www.awin1.com/pclick.php?p=45690034198&a=3149016&m=106903&clickref=cartas",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/lorcana-coleccion-gift-set-mcduck-winterspell-en/"
+  },
+  {
+   "id": "Lorcana|Colección|illumineers trove archazias island|EN",
+   "juego": "Lorcana",
+   "tipo": "Colección",
+   "coleccion": "Illumineers Trove Archazias Island",
+   "idioma": "EN",
+   "nombre": "Illumineers Trove Archazias Island Disney Lorcana TCG (EN)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/275725-specific_photo1.jpg?20260818175647",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 54.95,
+     "envio": 0.0,
+     "total": 54.95,
+     "url": "https://www.awin1.com/pclick.php?p=45698419272&a=3149016&m=106903&clickref=cartas",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/lorcana-coleccion-illumineers-trove-archazias-island-en/"
+  },
+  {
+   "id": "Lorcana|Colección|illumineers trove azurite sea|EN",
+   "juego": "Lorcana",
+   "tipo": "Colección",
+   "coleccion": "Illumineers Trove Azurite Sea",
+   "idioma": "EN",
+   "nombre": "Illumineers Trove Azurite Sea Disney Lorcana TCG (EN)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/275723-specific_photo1.jpg?20260818174207",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 54.95,
+     "envio": 0.0,
+     "total": 54.95,
+     "url": "https://www.awin1.com/pclick.php?p=45698419268&a=3149016&m=106903&clickref=cartas",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/lorcana-coleccion-illumineers-trove-azurite-sea-en/"
+  },
+  {
+   "id": "Lorcana|Colección|illumineers trove reign of jafar|EN",
+   "juego": "Lorcana",
+   "tipo": "Colección",
+   "coleccion": "Illumineers Trove Reign of Jafar",
+   "idioma": "EN",
+   "nombre": "Illumineers Trove Reign of Jafar Disney Lorcana TCG (EN)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/275726-specific_photo1.jpg?20260818175829",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 54.95,
+     "envio": 0.0,
+     "total": 54.95,
+     "url": "https://www.awin1.com/pclick.php?p=45690034152&a=3149016&m=106903&clickref=cartas",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/lorcana-coleccion-illumineers-trove-reign-of-jafar-en/"
+  },
+  {
+   "id": "Magic|Baraja|magic marvel super heroes — los cuatro fantásticos commander deck magic: the gathering|?",
+   "juego": "Magic",
+   "tipo": "Baraja",
+   "coleccion": "Magic Marvel Super Heroes — Los Cuatro Fantásticos Commander Deck Magic: The Gathering",
+   "idioma": "?",
+   "nombre": "Magic Marvel Super Heroes — Los Cuatro Fantásticos Commander Deck Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/images/products/magic-cuatro-fantasticos-commander.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 62.5,
+     "envio": 0,
+     "total": 62.5,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/commander/magic-cuatro-fantasticos-commander",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/magic-baraja-magic-marvel-super-heroes-los-cuatro-fantasticos-commander-deck-mag/"
+  },
+  {
+   "id": "Magic|Baraja|magic marvel super heroes — wakanda forever commander deck magic: the gathering|?",
+   "juego": "Magic",
+   "tipo": "Baraja",
+   "coleccion": "Magic Marvel Super Heroes — Wakanda Forever Commander Deck Magic: The Gathering",
+   "idioma": "?",
+   "nombre": "Magic Marvel Super Heroes — Wakanda Forever Commander Deck Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/images/products/magic-wakanda-forever-commander.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 62.5,
+     "envio": 0,
+     "total": 62.5,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/commander/magic-wakanda-forever-commander",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/magic-baraja-magic-marvel-super-heroes-wakanda-forever-commander-deck-magic-the/"
   },
   {
    "id": "Magic|Baraja|60-card theme deck - eerie|?",
@@ -5824,6 +6612,50 @@
     }
    ],
    "u": "/producto/magic-baraja-teenage-mutant-ninja-turtles-turtle-power-commander/"
+  },
+  {
+   "id": "Magic|Bundle|marvel super heroes — gift magic: the gathering|?",
+   "juego": "Magic",
+   "tipo": "Bundle",
+   "coleccion": "Marvel Super Heroes — Gift Magic: The Gathering",
+   "idioma": "?",
+   "nombre": "Marvel Super Heroes — Gift Bundle Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/magic/magic-marvel-super-heroes-gift-bundle-pzswJo3JMkiKl5iHgelsyKUz27SfkI.webp",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 89.95,
+     "envio": 0,
+     "total": 89.95,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/bundles/magic-marvel-super-heroes-gift-bundle",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/magic-bundle-marvel-super-heroes-gift-magic-the-gathering/"
+  },
+  {
+   "id": "Magic|Caja de sobres|marvel super heroes — play booster box magic: the gathering|?",
+   "juego": "Magic",
+   "tipo": "Caja de sobres",
+   "coleccion": "Marvel Super Heroes — Play Booster Box Magic: The Gathering",
+   "idioma": "?",
+   "nombre": "Marvel Super Heroes — Play Booster Box Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/magic/marvel-super-heroes-play-booster-box-IIoLqEtgnjOfVW14DN04H50oHdgx5s.png",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 144.95,
+     "envio": 0,
+     "total": 144.95,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/booster-box/magic-marvel-super-heroes-play-booster-box",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/magic-caja-de-sobres-marvel-super-heroes-play-booster-box-magic-the-gathering/"
   },
   {
    "id": "Magic|Baraja|commander deck marvel super heroes - español|ES",
@@ -6975,6 +7807,28 @@
    "u": "/producto/dragon-ball-caja-de-sobres-nintendo-switch-super-heroes-codigo-en-la-en/"
   },
   {
+   "id": "One Piece|Sobre|op-17 4th anniversary double pack - originales|?",
+   "juego": "One Piece",
+   "tipo": "Sobre",
+   "coleccion": "OP-17 4th Anniversary Double Pack - Originales",
+   "idioma": "?",
+   "nombre": "OP-17 4th Anniversary Double Pack    - Cartas One Piece Originales",
+   "img": "https://img3.slatic.net/g/fb/kf/Eda06ecd637f4460281f418f40732898dS.jpg",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "miravia",
+     "precio": 49.9,
+     "envio": 0.0,
+     "total": 49.9,
+     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374866849313451-s6188211636449963.html",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/one-piece-sobre-op-17-4th-anniversary-double-pack-originales/"
+  },
+  {
    "id": "One Piece|Colección|admirable collection vol.1 - originales|?",
    "juego": "One Piece",
    "tipo": "Colección",
@@ -7041,6 +7895,182 @@
    "u": "/producto/one-piece-coleccion-collection-live-action-originales/"
   },
   {
+   "id": "Yu-Gi-Oh!|Sobre|pack ! avance duelista- pack 3|DE",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Sobre",
+   "coleccion": "Pack ! Avance Duelista- pack 3",
+   "idioma": "DE",
+   "nombre": "Pack De Cartas Yu-Gi-Oh! JCC Avance del Duelista- pack 3 sobres",
+   "img": "https://media.game.es/COVERV2/3D_L/246/246585.png",
+   "sobres": 3,
+   "ofertas": [
+    {
+     "tienda": "game",
+     "precio": 8.99,
+     "envio": 0,
+     "total": 8.99,
+     "url": "https://www.game.es/pack-de-cartas-yu-gi-oh-jcc-avance-del-duelista-pack-3-sobres/246585",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/yu-gi-oh-sobre-pack-avance-duelista-pack-3-de/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Sobre|pack 3 ! : el fénix eterno|DE",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Sobre",
+   "coleccion": "Pack 3 ! : El Fénix Eterno",
+   "idioma": "DE",
+   "nombre": "Pack de 3 sobres de cartas Yu-Gi-Oh! JCC: El Fénix Eterno",
+   "img": "https://media.game.es/COVERV2/3D_L/269/269074.png",
+   "sobres": 3,
+   "ofertas": [
+    {
+     "tienda": "game",
+     "precio": 13.49,
+     "envio": 0,
+     "total": 13.49,
+     "url": "https://www.game.es/pack-de-3-sobres-de-cartas-yu-gi-oh-jcc-el-fenix-eterno/269074",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/yu-gi-oh-sobre-pack-3-el-fenix-eterno-de/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Sobre|pack 3 ! : maestros magníficos|DE",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Sobre",
+   "coleccion": "Pack 3 ! : Maestros Magníficos",
+   "idioma": "DE",
+   "nombre": "Pack de 3 sobres de cartas Yu-Gi-Oh! JCC: Maestros Magníficos",
+   "img": "https://media.game.es/COVERV2/3D_L/267/267678.png",
+   "sobres": 3,
+   "ofertas": [
+    {
+     "tienda": "game",
+     "precio": 34.99,
+     "envio": 0,
+     "total": 34.99,
+     "url": "https://www.game.es/pack-de-3-sobres-de-cartas-yu-gi-oh-jcc-maestros-magnificos/267678",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/yu-gi-oh-sobre-pack-3-maestros-magnificos-de/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Sobre|pack 3 ! : monstruos magníficos (castellano)|ES",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Sobre",
+   "coleccion": "Pack 3 ! : Monstruos Magníficos (Castellano)",
+   "idioma": "ES",
+   "nombre": "Pack de 3 sobres de cartas Yu-Gi-Oh! JCC: Monstruos Magníficos (Castellano)",
+   "img": "https://media.game.es/COVERV2/3D_L/263/263815.png",
+   "sobres": 3,
+   "ofertas": [
+    {
+     "tienda": "game",
+     "precio": 34.99,
+     "envio": 0,
+     "total": 34.99,
+     "url": "https://www.game.es/pack-de-3-sobres-de-cartas-yu-gi-oh-jcc-monstruos-magnificos-castellano/263815",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/yu-gi-oh-sobre-pack-3-monstruos-magnificos-castellano-es/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Sobre|pack 3 ! : vencedores gloriosos|DE",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Sobre",
+   "coleccion": "Pack 3 ! : Vencedores Gloriosos",
+   "idioma": "DE",
+   "nombre": "Pack de 3 sobres de cartas Yu-Gi-Oh! JCC: Vencedores Gloriosos",
+   "img": "https://media.game.es/COVERV2/3D_L/268/268009.png",
+   "sobres": 3,
+   "ofertas": [
+    {
+     "tienda": "game",
+     "precio": 13.49,
+     "envio": 0,
+     "total": 13.49,
+     "url": "https://www.game.es/pack-de-3-sobres-de-cartas-yu-gi-oh-jcc-vencedores-gloriosos/268009",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/yu-gi-oh-sobre-pack-3-vencedores-gloriosos-de/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Sobre|pack ! condena dimensiones - 3|DE",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Sobre",
+   "coleccion": "Pack ! Condena Dimensiones - 3",
+   "idioma": "DE",
+   "nombre": "Pack de Cartas Yu-Gi-Oh! JCC Condena de Dimensiones - 3 sobres",
+   "img": "https://media.game.es/COVERV2/3D_L/250/250208.png",
+   "sobres": 3,
+   "ofertas": [
+    {
+     "tienda": "game",
+     "precio": 8.99,
+     "envio": 0,
+     "total": 8.99,
+     "url": "https://www.game.es/pack-de-cartas-yu-gi-oh-jcc-condena-de-dimensiones-3-sobres/250208",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/yu-gi-oh-sobre-pack-condena-dimensiones-3-de/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Sobre|pack ! dominio abrasador 3|DE",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Sobre",
+   "coleccion": "Pack ! Dominio Abrasador 3",
+   "idioma": "DE",
+   "nombre": "Pack de Cartas Yu-Gi-Oh! JCC Dominio Abrasador 3 sobres",
+   "img": "https://media.game.es/COVERV2/3D_L/257/257460.png",
+   "sobres": 3,
+   "ofertas": [
+    {
+     "tienda": "game",
+     "precio": 13.49,
+     "envio": 0,
+     "total": 13.49,
+     "url": "https://www.game.es/pack-de-cartas-yu-gi-oh-jcc-dominio-abrasador-3-sobres/257460",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/yu-gi-oh-sobre-pack-dominio-abrasador-3-de/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Sobre|pack ! : protocolo explosión 3|DE",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Sobre",
+   "coleccion": "Pack ! : Protocolo explosión 3",
+   "idioma": "DE",
+   "nombre": "Pack de Cartas Yu-Gi-Oh! JCC: Protocolo de explosión 3 sobres",
+   "img": "https://media.game.es/COVERV2/3D_L/254/254629.png",
+   "sobres": 3,
+   "ofertas": [
+    {
+     "tienda": "game",
+     "precio": 13.49,
+     "envio": 0,
+     "total": 13.49,
+     "url": "https://www.game.es/pack-de-cartas-yu-gi-oh-jcc-protocolo-de-explosion-3-sobres/254629",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/yu-gi-oh-sobre-pack-protocolo-explosion-3-de/"
+  },
+  {
    "id": "Magic|Bundle|pizza teenager mutant ninja turtle magic: the gathering - ingles|EN",
    "juego": "Magic",
    "tipo": "Bundle",
@@ -7083,6 +8113,28 @@
     }
    ],
    "u": "/producto/magic-caja-de-sobres-play-booster-box-reserva-ingles-reality-fracture-magic-the/"
+  },
+  {
+   "id": "Magic|Bundle|secretos strixhaven — magic: the gathering|DE",
+   "juego": "Magic",
+   "tipo": "Bundle",
+   "coleccion": "Secretos Strixhaven — Magic: The Gathering",
+   "idioma": "DE",
+   "nombre": "Secretos de Strixhaven — Bundle Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/images/products/store/strixhaven-bundle.webp",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 55.95,
+     "envio": 0,
+     "total": 55.95,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/bundles/magic-strixhaven-bundle",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/magic-bundle-secretos-strixhaven-magic-the-gathering-de/"
   },
   {
    "id": "Lorcana|Sobre|archazias island|EN",
@@ -7732,6 +8784,50 @@
    "u": "/producto/magic-sobre-proteccion-art-sleeves-magic-the-gathering-mana-token-plains-de/"
   },
   {
+   "id": "Magic|Bundle|star trek — magic: the gathering|?",
+   "juego": "Magic",
+   "tipo": "Bundle",
+   "coleccion": "Star Trek — Magic: The Gathering",
+   "idioma": "?",
+   "nombre": "Star Trek — Bundle Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/magic/star-trek-114092-r30mCLm73CLeCySjwnAjKD4oWZ80ty.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 60.95,
+     "envio": 0,
+     "total": 60.95,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/bundles/magic-star-trek-bundle-en",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/magic-bundle-star-trek-magic-the-gathering/"
+  },
+  {
+   "id": "Magic|Baraja|starter commander foundations magic: the gathering|?",
+   "juego": "Magic",
+   "tipo": "Baraja",
+   "coleccion": "Starter Commander Foundations Magic: The Gathering",
+   "idioma": "?",
+   "nombre": "Starter Commander Foundations Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/magic/starter-commander-foundations-RKHP1yakFLugnlvFUmmBO6LUv9lFIe.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 139.95,
+     "envio": 0,
+     "total": 139.95,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/commander/starter-commander-foundations",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/magic-baraja-starter-commander-foundations-magic-the-gathering/"
+  },
+  {
    "id": "Lorcana|Baraja|starter deck first chapter - ingles \"embalaje dañado\"|EN",
    "juego": "Lorcana",
    "tipo": "Baraja",
@@ -7774,6 +8870,138 @@
     }
    ],
    "u": "/producto/lorcana-baraja-starter-deck-primo-capitolo-inglese-en/"
+  },
+  {
+   "id": "Dragon Ball|Caja de sobres|starter deck display (4 mazos) inglés fs-15 — dbscg fusion world|EN",
+   "juego": "Dragon Ball",
+   "tipo": "Caja de sobres",
+   "coleccion": "Starter Deck Display (4 Mazos) Inglés FS-15 — DBSCG Fusion World",
+   "idioma": "EN",
+   "nombre": "Starter Deck Display (4 Mazos) Inglés FS-15 — DBSCG Fusion World Dragon Ball",
+   "img": null,
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 55.95,
+     "envio": 0,
+     "total": 55.95,
+     "url": "https://www.tcgacademy.es/dragon-ball/starter/dragon-ball-starter-deck-display-4-mazos-ingles-fs-15-en",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/dragon-ball-caja-de-sobres-starter-deck-display-4-mazos-ingles-fs-15-dbscg-fusio/"
+  },
+  {
+   "id": "Dragon Ball|Caja de sobres|starter deck display fs-13 (4 mazos) inglés — dbscg fusion world|EN",
+   "juego": "Dragon Ball",
+   "tipo": "Caja de sobres",
+   "coleccion": "Starter Deck Display FS-13 (4 Mazos) Inglés — DBSCG Fusion World",
+   "idioma": "EN",
+   "nombre": "Starter Deck Display FS-13 (4 Mazos) Inglés — DBSCG Fusion World Dragon Ball",
+   "img": null,
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 55.95,
+     "envio": 0,
+     "total": 55.95,
+     "url": "https://www.tcgacademy.es/dragon-ball/starter/dragon-ball-starter-deck-display-fs-13-4-mazos-ingles-en",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/dragon-ball-caja-de-sobres-starter-deck-display-fs-13-4-mazos-ingles-dbscg-fusio/"
+  },
+  {
+   "id": "Dragon Ball|Caja de sobres|starter deck display fs-14 (4 mazos) inglés — dbscg fusion world|EN",
+   "juego": "Dragon Ball",
+   "tipo": "Caja de sobres",
+   "coleccion": "Starter Deck Display FS-14 (4 Mazos) Inglés — DBSCG Fusion World",
+   "idioma": "EN",
+   "nombre": "Starter Deck Display FS-14 (4 Mazos) Inglés — DBSCG Fusion World Dragon Ball",
+   "img": null,
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 55.95,
+     "envio": 0,
+     "total": 55.95,
+     "url": "https://www.tcgacademy.es/dragon-ball/starter/dragon-ball-starter-deck-display-fs-14-4-mazos-ingles-en",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/dragon-ball-caja-de-sobres-starter-deck-display-fs-14-4-mazos-ingles-dbscg-fusio/"
+  },
+  {
+   "id": "Dragon Ball|Caja de sobres|story booster display inglés st-02 — dbscg fusion world|EN",
+   "juego": "Dragon Ball",
+   "tipo": "Caja de sobres",
+   "coleccion": "Story Booster Display Inglés ST-02 — DBSCG Fusion World",
+   "idioma": "EN",
+   "nombre": "Story Booster Display Inglés ST-02 — DBSCG Fusion World Dragon Ball",
+   "img": null,
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 79.95,
+     "envio": 0,
+     "total": 79.95,
+     "url": "https://www.tcgacademy.es/dragon-ball/booster-box/dragon-ball-story-booster-display-ingles-st-02-en",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/dragon-ball-caja-de-sobres-story-booster-display-ingles-st-02-dbscg-fusion-world/"
+  },
+  {
+   "id": "Magic|Bundle|tortugas ninja — special pizza magic: the gathering|?",
+   "juego": "Magic",
+   "tipo": "Bundle",
+   "coleccion": "Tortugas Ninja — Special Pizza Magic: The Gathering",
+   "idioma": "?",
+   "nombre": "Tortugas Ninja — Special Bundle Pizza Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/images/products/store/tmnt-special-bundle-pizza.webp",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 69.95,
+     "envio": 0,
+     "total": 69.95,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/bundles/magic-tmnt-special-bundle-pizza",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/magic-bundle-tortugas-ninja-special-pizza-magic-the-gathering/"
+  },
+  {
+   "id": "Magic|Baraja|tortugas ninja — turtle power! commander deck magic: the gathering|?",
+   "juego": "Magic",
+   "tipo": "Baraja",
+   "coleccion": "Tortugas Ninja — Turtle Power! Commander Deck Magic: The Gathering",
+   "idioma": "?",
+   "nombre": "Tortugas Ninja — Turtle Power! Commander Deck Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/images/products/store/tmnt-turtle-power-cmd.webp",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 44.95,
+     "envio": 0,
+     "total": 44.95,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/commander/magic-tmnt-turtle-power-commander-deck",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/producto/magic-baraja-tortugas-ninja-turtle-power-commander-deck-magic-the-gathering/"
   },
   {
    "id": "Pokémon|Baraja|dominio delta|IT",
