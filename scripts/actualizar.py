@@ -232,6 +232,8 @@ def procesar(filas):
         if pid and pid in CORRECCIONES: n = CORRECCIONES[pid]
         elif que(n, TIPOS) == "Sobre" and es_carton(x.get("img")):
             n = re.sub(r"\bsobre\b", "Sobre Cartón", n, count=1, flags=re.I)
+        # Agotado: no sale (vuelve solo cuando la tienda tenga stock otra vez)
+        if str(x.get("stock")).lower() in ("0", "false", "out of stock", "outofstock"): continue
         k, _ = clave(n)
         # Una sola oferta por tienda: la más barata con stock (si la nueva es mejor, sustituye a la que había)
         prev = next((o for o in fichas.get(k, {}).get("ofertas", []) if o["tienda"] == x["tienda"]), None)
