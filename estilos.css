@@ -403,3 +403,4 @@ body.hoja-abierta { overflow: hidden; }
 .idioma button[data-v]:not([data-v="todos"])[aria-checked="true"] { opacity: 1; box-shadow: 0 0 0 2px var(--papel), 0 0 0 4px var(--tinta); color: #fff; }
 .idioma button[data-v]:not([data-v="todos"]) { aspect-ratio: 3 / 2; min-width: 0; padding: 0; flex: none; }
 .idioma button[data-v] { display: inline-flex; align-items: center; justify-content: center; text-align: center; }
+.idioma button[data-v]:not([data-v="todos"]) { border-radius: 3px; border: 0; }
