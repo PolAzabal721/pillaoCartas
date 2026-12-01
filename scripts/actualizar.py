@@ -252,6 +252,9 @@ try: CORRECCIONES = json.load(open(os.path.join(RAIZ, "datos", "correcciones.jso
 except (OSError, ValueError): CORRECCIONES = {}
 
 
+AGOTADOS = {}
+
+
 def procesar(filas):
     fichas, ebay = {}, []
     for x in filas:
@@ -270,7 +273,8 @@ def procesar(filas):
         elif que(n, TIPOS) == "Sobre" and es_carton(x.get("img")):
             n = re.sub(r"\bsobre\b", "Sobre Cartón", n, count=1, flags=re.I)
         # Agotado: no sale (vuelve solo cuando la tienda tenga stock otra vez)
-        if str(x.get("stock")).lower() in ("0", "false", "out of stock", "outofstock"): continue
+        if str(x.get("stock")).lower() in ("0", "false", "out of stock", "outofstock"):
+            AGOTADOS[x["tienda"]] = AGOTADOS.get(x["tienda"], 0) + 1; continue
         k, _ = clave(n)
         # Una sola oferta por tienda: la más barata con stock (si la nueva es mejor, sustituye a la que había)
         prev = next((o for o in fichas.get(k, {}).get("ofertas", []) if o["tienda"] == x["tienda"]), None)
@@ -390,4 +394,5 @@ if __name__ == "__main__":
     json.dump(datos, open(SALIDA, "w"), ensure_ascii=False, indent=1)
     guardar_historial(datos)
     json.dump(FORMAS, open(FORMAS_RUTA, "w"), separators=(",", ":"))
+    print("Agotados (no salen):", AGOTADOS)
     print(f"{len(datos['productos'])} productos ·", {t: sum(1 for p in datos['productos'] for o in p['ofertas'] if o['tienda'] == t) for t in TIENDAS})
