@@ -280,7 +280,7 @@ def main():
                     {"@type": "ListItem", "position": 2, "name": c["cuerpo"], "item": f'https://{c["dominio"]}/'},
                     {"@type": "ListItem", "position": 3, "name": desc_corta}]}]}
                 if p.get("set"): ld["@graph"][0]["sku"] = p["set"]
-                meta = f'<span class="chipx">{esc(p["_tema"])}</span>' + (f'<span class="num">{esc(p["idioma"])}</span>' if cartas else (f'<span class="num" translate="no">{esc(p["set"])}</span>' if p.get("set") else ""))
+                meta = f'<span class="chipx">{esc(p["_tema"])}</span>' + ((f'<span class="num">{esc(p["idioma"])}</span>' if p.get("idioma") else "") if cartas else (f'<span class="num" translate="no">{esc(p["set"])}</span>' if p.get("set") else ""))
                 if cartas and (p.get("sobres") or 0) > 1: meta += f'<span class="chipx">{p["sobres"]} sobres</span>'
                 pj = json.dumps({"id": p["id"], "ofertas": [{"total": o["total"], "stock": o["stock"]} for o in ofs], "_t": p["_titulo"]}, ensure_ascii=False).replace("</", "<\\/")
                 cuerpo = f'''<main class="ficha">
