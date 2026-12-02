@@ -293,7 +293,7 @@
   });
 
   window.PILLAO = { producto: function (i) { return D && D.productos[i]; }, mejor: mejor, titulo: function (p) { return nombreLimpio(p) + (p.idioma ? " (" + p.idioma + ")" : ""); } };
-  fetch("datos/productos.json").then(function (r) { return r.json(); }).then(function (d) {
+  fetch("/datos/productos" + (document.body.dataset.pais ? "-" + document.body.dataset.pais : "") + ".json").then(function (r) { return r.json(); }).then(function (d) {
     D = sinAgotados(d);
     var nt = Object.keys(d.tiendas).filter(function (k) { return d.productos.some(function (p) { return tiendas(p).indexOf(k) >= 0; }); }).length;
     $("resumen").innerHTML = "Comparamos <b>" + d.productos.length + " productos</b> de cartas en <b>" + nt + " tiendas</b> españolas, con el envío incluido, y te decimos cuánto te sale cada sobre.";

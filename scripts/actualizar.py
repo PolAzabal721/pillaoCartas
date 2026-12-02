@@ -11,6 +11,7 @@ Uso:  python3 scripts/actualizar.py                 (descarga y procesa)
       python3 scripts/actualizar.py --desde f.jsonl (procesa un volcado ya descargado)
 """
 EBAY_FRENADO = []
+EBAY_TOK = []   # token de eBay de esta ejecución (lo usan también Alemania y Francia)
 import urllib.error
 import base64, csv, io, json, os, re, statistics, sys, urllib.parse, urllib.request, zipfile, gzip
 from datetime import datetime, timezone
@@ -176,6 +177,7 @@ def descargar():
         tok = json.loads(pedir("https://api.ebay.com/identity/v1/oauth2/token",
                                ("grant_type=client_credentials&scope=" + urllib.parse.quote("https://api.ebay.com/oauth/api_scope")).encode(),
                                {"Authorization": "Basic " + base64.b64encode(f"{cid}:{sec}".encode()).decode(), "Content-Type": "application/x-www-form-urlencoded"}))["access_token"]
+        EBAY_TOK.append(tok)
         consultas = sorted({clave(x["nombre"])[1] for x in filas if x["tienda"] in ("todoconsolas", "mediamarkt")} |
                            {f"{j} {t}" for j in ("Pokemon", "One Piece", "Lorcana", "Magic the Gathering", "Yu-Gi-Oh", "Dragon Ball", "Digimon")
                             for t in ("sobre", "sobre carton", "elite trainer box", "caja sobres", "blister", "lata")})
@@ -402,6 +404,37 @@ def guardar_historial(datos):
     json.dump({"p": p}, open(ruta, "w"), separators=(",", ":"))
 
 
+# Tipo de producto como lo escriben en eBay.de / eBay.fr (en inglés casi siempre, a veces en alemán o francés)
+TIPO_EU = {"Caja de sobres": r"booster ?box|display|bo[iî]te de boosters", "Elite Trainer Box": r"elite trainer|\betb\b|top[- ]trainer|coffret dresseur", "Sobre": r"booster(?! ?box)|sobre",
+           "Sobre en cartón": r"sleeved|blister booster", "Blíster": r"blister", "Lata": r"\btin\b|pok[eé] ?ball tin|bo[iî]te m[eé]tal", "Bundle": r"bundle",
+           "Colección": r"collection|kollektion|coffret", "Baraja": r"deck|starter|theme deck"}
+IDIOMA_EU = {"EN": r"englisch|english|anglais|\ben\b|\beng\b", "JP": r"japan|japonais|\bjp\b|\bjap\b", "DE": r"deutsch|german|allemand|\bde\b", "FR": r"franz|french|fran[cç]ais|\bfr\b"}
+
+
+def paises_eu(datos):
+    """Alemania y Francia: solo las tiendas que envían allí, con su envío, y eBay de cada país (anuncios en inglés y japonés, que se llaman igual en toda Europa)."""
+    try:
+        import paises
+        norm = lambda t: re.sub(r"[^a-z0-9 ]", " ", (t or "").lower())
+        cand = [p for p in datos["productos"] if p["idioma"] in ("EN", "JP") and p.get("coleccion") and len(p["coleccion"]) >= 4 and p["tipo"] in TIPO_EU]
+        cand.sort(key=lambda p: -len({o["tienda"] for o in p["ofertas"]}))
+        cand = cand[:150]
+        consultas = {f'{"Magic the Gathering" if p["juego"] == "Magic" else p["juego"]} {p["coleccion"]} {re.sub(r"[^a-z ]", " ", TIPO_EU[p["tipo"]].split("|")[0]).strip()}': p for p in cand}
+        for pais in paises.PAISES:
+            eb = {}
+            if EBAY_TOK:
+                for a in paises.ebay_buscar(pedir, EBAY_TOK[0], EPN_CAMPID, "cartas", pais, list(consultas), lambda q: q, limite=40):
+                    p, t = consultas[a["q"]], a["titulo"]
+                    if FUERA.search(t) or not re.search(TIPO_EU[p["tipo"]], t, re.I) or not re.search(IDIOMA_EU[p["idioma"]], t, re.I): continue
+                    if que(t, JUEGOS) != p["juego"] or not all(w in norm(t).split() for w in norm(p["coleccion"]).split()): continue
+                    try: pr, en = round(float(a["precio"]), 2), round(float(a["envio"] or 0), 2)
+                    except (TypeError, ValueError): continue
+                    eb.setdefault(p["id"], []).append({"tienda": "ebay", "precio": pr, "envio": en, "total": round(pr + en, 2), "url": a["url"], "stock": True, "titulo": t})
+            paises.guardar(RAIZ, pais, paises.datos_pais(datos, pais, eb, paises.nombres_jl(RAIZ, pais, datos)))
+    except Exception as e:
+        print("Alemania/Francia fallan, sigo sin ellos:", e)
+
+
 if __name__ == "__main__":
     if "--desde" in sys.argv:
         filas = [json.loads(l) for l in open(sys.argv[sys.argv.index("--desde") + 1]) if l.strip()]
@@ -429,6 +462,7 @@ if __name__ == "__main__":
     os.makedirs(os.path.dirname(SALIDA), exist_ok=True)
     json.dump(datos, open(SALIDA, "w"), ensure_ascii=False, indent=1)
     guardar_historial(datos)
+    paises_eu(datos)
     json.dump(FORMAS, open(FORMAS_RUTA, "w"), separators=(",", ":"))
     print("Agotados (no salen):", AGOTADOS)
     print("Juntados con otro producto de la misma tienda:", {t: len(v) for t, v in FUSION.items()})
