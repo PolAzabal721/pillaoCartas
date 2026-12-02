@@ -2,6 +2,8 @@
 """Prototipo: genera fichas de producto, páginas de tienda, historial de ejemplo y sitemap de Pillao Bloques / Pillao Cartas,
 y engancha la campanita (junto al nombre) y el enlace a la ficha en app.js / index.html.  Uso: generar.py [--sin-ejemplo]"""
 import json, re, os, sys, random, hashlib, unicodedata, html, datetime
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from paises_web import escribir_sitemap, hreflang_todo, portada_pais, traducir_carpeta
 
 RAIZ = "/home/claude/"
 HOY = datetime.date.today()
@@ -83,6 +85,7 @@ def limpio_b(p):
     return n.strip() or p["nombre"]
 def limpio_c(p):
     n = re.sub(r"\bTcg\b", "", re.sub(r"^Coleccion\s+", "", str(p.get("coleccion") or p["nombre"]), flags=re.I), flags=re.I).strip()
+    if n.count("(") > n.count(")"): n += ")"
     return f'{p["tipo"]} {n}'
 
 def historial_ejemplo(prods):
@@ -211,135 +214,158 @@ def main():
     for repo, c in SITIOS.items():
         if AQUI and c["sitio"] != AQUI: continue
         d = (os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + "/") if AQUI else RAIZ + repo + "/"
-        idx = open(d + "index.html", encoding="utf-8").read()
-        m_logo = re.search(r'<svg class="marca__ico".*?</svg>', idx, re.S); c["logo"] = m_logo.group(0) if m_logo else ""
-        datos = json.load(open(d + "datos/productos.json", encoding="utf-8"))
-        prods, tiendas = datos["productos"], datos["tiendas"]
-        hoy = datetime.date.today().isoformat()
-        EXTRA["cupones"] = [x for x in datos.get("cupones", []) if not x.get("hasta") or x["hasta"] >= hoy]
-        EXTRA["conteo"] = {}
-        for pr in prods:
-            for t in {o["tienda"] for o in pr["ofertas"]}: EXTRA["conteo"][t] = EXTRA["conteo"].get(t, 0) + 1
-        cartas = c["sitio"] == "cartas"
-        for i, p in enumerate(prods):
-            p["_i"] = i
-            p["_limpio"] = limpio_c(p) if cartas else limpio_b(p)
-            p["_tema"] = p["juego"] if cartas else tema_b(p)
-            p["_url"] = f'/{c["ruta"]}/' + (slug(p["id"]) if cartas else slug(f'{p["id"]}-{p["_limpio"].replace(p["id"], "")}', 70)) + "/"
-            p["_titulo"] = p["_limpio"] + (f' ({p["idioma"]})' if cartas and p.get("idioma") else "") if cartas else ((p["set"] + " · " if p.get("set") else "") + p["_limpio"])
-        # La web (app.js) enlaza a cada ficha con la misma dirección que se genera aquí: así nunca da 404
-        try:
-            rp = d + "datos/productos.json"; bruto = json.load(open(rp, encoding="utf-8")); us = {q["id"]: q["_url"] for q in prods}
-            for q in bruto["productos"]:
-                if q["id"] in us: q["u"] = us[q["id"]]
-            json.dump(bruto, open(rp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-        except Exception as e: print("No pude guardar las direcciones de las fichas:", e)
-        # historial
-        hist = historial_ejemplo(prods) if EJEMPLO else json.load(open(d + "datos/historial.json"))["p"]
-        if EJEMPLO:
-            json.dump({"ejemplo": True, "p": hist}, open(d + "datos/historial.json", "w"), separators=(",", ":"))
-        # fichas
-        FS = {}
-        for p in prods:
-            b = mejor(p); ofs = p["ofertas"]; nt = len({o["tienda"] for o in ofs}); h = hist.get(slug(p["id"]), [])
-            mn = min([q[1] for q in h] + [b["total"]]); mx = max([q[1] for q in h] + [b["total"]])
-            term = ""
-            if mx > mn + 0.5:
-                pos = max(0, min(100, (b["total"] - mn) / (mx - mn) * 100))
-                term = f'<div class="barra"><div class="linea"><span class="punto" style="left:{pos:.1f}%"></span></div><div class="eti"><span>Mínimo <b>{eur(mn)}</b></span><span class="ya">Ahora {eur(b["total"])}</span><span>Máximo <b>{eur(mx)}</b></span></div></div>'
-            hermanos = [q for q in prods if q is not p and q["_tema"] == p["_tema"]]
-            hermanos = sorted(hermanos, key=lambda q: abs(mejor(q)["total"] - b["total"]))[:6]
-            rel = "".join(f'<li><a href="{q["_url"]}"><img src="{esc(q["img"])}" alt="" loading="lazy" referrerpolicy="no-referrer"><span><b>{esc(q["_titulo"])}</b><small>desde {eur(mejor(q)["total"])}</small></span></a></li>' for q in hermanos)
-            nombre_h1 = p["_titulo"]
-            if cartas: desc_corta = f'{p["_limpio"]} ({p["idioma"]}) de {p["juego"]}'
-            else: desc_corta = f'LEGO {p["_titulo"]}'
-            titulo = f'{desc_corta}: precio y ofertas · {c["nombre"]}'
-            desc = f'Compara {nt} oferta{"s" if nt != 1 else ""} de {desc_corta}. Desde {eur(b["total"])} con el envío incluido. Precio actualizado y aviso por email cuando baje.'
-            ld = {"@context": "https://schema.org", "@graph": [
-              {"@type": "Product", "name": desc_corta, "image": p["img"], "category": p["_tema"],
-               "offers": {"@type": "AggregateOffer", "priceCurrency": "EUR", "lowPrice": f'{b["total"]:.2f}', "highPrice": f'{max(o["total"] for o in ofs):.2f}', "offerCount": len(ofs)}},
-              {"@type": "BreadcrumbList", "itemListElement": [
-                {"@type": "ListItem", "position": 1, "name": c["nombre"], "item": f'https://{c["dominio"]}/'},
-                {"@type": "ListItem", "position": 2, "name": c["cuerpo"], "item": f'https://{c["dominio"]}/'},
-                {"@type": "ListItem", "position": 3, "name": desc_corta}]}]}
-            if p.get("set"): ld["@graph"][0]["sku"] = p["set"]
-            meta = f'<span class="chipx">{esc(p["_tema"])}</span>' + (f'<span class="num">{esc(p["idioma"])}</span>' if cartas else (f'<span class="num" translate="no">{esc(p["set"])}</span>' if p.get("set") else ""))
-            if cartas and (p.get("sobres") or 0) > 1: meta += f'<span class="chipx">{p["sobres"]} sobres</span>'
-            pj = json.dumps({"id": p["id"], "ofertas": [{"total": o["total"], "stock": o["stock"]} for o in ofs], "_t": p["_titulo"]}, ensure_ascii=False).replace("</", "<\\/")
-            cuerpo = f'''<main class="ficha">
-
-<section class="poster"><div class="poster__img"><img src="{esc(p['img'])}" alt="{esc(desc_corta)}" width="600" height="600" referrerpolicy="no-referrer" fetchpriority="high"></div>
-<div><div class="poster__meta">{meta}</div><h1>{esc(nombre_h1)}</h1>
-<p class="poster__res">Comparamos <b>{len(ofs)} oferta{'s' if len(ofs)!=1 else ''}</b> de <b>{nt} tienda{'s' if nt!=1 else ''}</b> · Actualizado el {HOY.day}/{HOY.month}/{HOY.year}</p>
-<div class="precio-fila"><div class="etiqueta"><small>Mejor precio</small><b>{eur(b['total'])}</b><span>{esc(tiendas.get(b['tienda'],{}).get('nombre',b['tienda']))} · {'En stock' if b['stock'] else 'Agotado'}</span></div><span id="campana"></span></div>{term}</div></section>
-<section class="panel"><h2>Historial de precios</h2><div id="grafico"></div></section>
-<section class="panel"><h2>Dónde comprarlo</h2>{ofertas_html(p, tiendas, cartas)}</section>
-{f'<section class="panel"><h2>Otros {c["plural"]} de {esc(p["_tema"])}</h2><ul class="rel">{rel}</ul></section>' if rel else ''}
-</main>
-{pie(c, tiendas)}<script>
-(function(){{var P={pj};
-window.PILLAO={{producto:function(){{return P}},mejor:function(p){{var s=p.ofertas.filter(function(o){{return o.stock}});return s.length?s.slice().sort(function(a,b){{return a.total-b.total}})[0]:null}},titulo:function(){{return P._t}}}};
-var c=document.getElementById("campana");c.outerHTML=window.pillaoCampana(0,P,false);
-window.pillaoHistorial(P).then(function(h){{window.pillaoGrafico(document.getElementById("grafico"),h)}});}})();
-</script>
-</body></html>
-'''
-            os.makedirs(d + p["_url"].strip("/"), exist_ok=True)
-            ldtag = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False, separators=(",", ":")) + "</script>\n"
-            open(d + p["_url"].strip("/") + "/index.html", "w", encoding="utf-8").write(cabecera(c, titulo, desc, p["_url"], ldtag) + cuerpo)
-        # tiendas
-        urls = ["/", "/legal.html"]
-        for tid, t in tiendas.items():
-            nom, texto = DESC_TIENDA.get(tid, (t["nombre"], ""))
-            mios = []
+        PAISES_D = [None] + [x for x in ("de", "fr") if os.path.exists(d + f"datos/productos-{x}.json")]
+        URLS_TODAS, POR_PAIS = [], {}
+        if len(PAISES_D) > 1:
+            import region; region.poner(d + "index.html", "var(--acento)")   # selector «Región e idioma» en la portada
+        for pais in PAISES_D:
+            pre = f"/{pais}" if pais else ""
+            o = d + (pais + "/" if pais else "")
+            idx = open(d + "index.html", encoding="utf-8").read()
+            m_logo = re.search(r'<svg class="marca__ico".*?</svg>', idx, re.S); c["logo"] = m_logo.group(0) if m_logo else ""
+            DF = d + ("datos/productos.json" if not pais else f"datos/productos-{pais}.json")
+            datos = json.load(open(DF, encoding="utf-8"))
+            prods, tiendas = datos["productos"], datos["tiendas"]
+            hoy = datetime.date.today().isoformat()
+            EXTRA["cupones"] = [x for x in datos.get("cupones", []) if not x.get("hasta") or x["hasta"] >= hoy]
+            EXTRA["conteo"] = {}
+            for pr in prods:
+                for t in {o["tienda"] for o in pr["ofertas"]}: EXTRA["conteo"][t] = EXTRA["conteo"].get(t, 0) + 1
+            cartas = c["sitio"] == "cartas"
+            for i, p in enumerate(prods):
+                p["_i"] = i
+                p["_limpio"] = limpio_c(p) if cartas else limpio_b(p)
+                p["_tema"] = p["juego"] if cartas else tema_b(p)
+                p["_url"] = pre + f'/{c["ruta"]}/' + (slug(p["id"]) if cartas else slug(f'{p["id"]}-{p["_limpio"].replace(p["id"], "")}', 70)) + "/"
+                if pais and cartas:   # fuera de España: el tipo en su idioma y sin «(?)» cuando no sabemos el idioma de las cartas
+                    import traducciones
+                    p["_limpio"] = traducciones.frase(p["tipo"], pais) + p["_limpio"][len(p["tipo"]):] if traducciones.frase(p["tipo"], pais) else p["_limpio"]
+                    if p.get("idioma") == "?": p["idioma"] = ""
+                p["_titulo"] = p["_limpio"] + (f' ({p["idioma"]})' if cartas and p.get("idioma") else "") if cartas else ((p["set"] + " · " if p.get("set") else "") + p["_limpio"])
+            # La web (app.js) enlaza a cada ficha con la misma dirección que se genera aquí: así nunca da 404
+            try:
+                rp = DF; bruto = json.load(open(rp, encoding="utf-8")); us = {q["id"]: q["_url"] for q in prods}
+                for q in bruto["productos"]:
+                    if q["id"] in us: q["u"] = us[q["id"]]
+                json.dump(bruto, open(rp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+            except Exception as e: print("No pude guardar las direcciones de las fichas:", e)
+            # historial
+            try: hist = historial_ejemplo(prods) if EJEMPLO else json.load(open(d + ("datos/historial.json" if not pais else f"datos/historial-{pais}.json")))["p"]
+            except (OSError, ValueError): hist = {}
+            if EJEMPLO and not pais:
+                json.dump({"ejemplo": True, "p": hist}, open(d + "datos/historial.json", "w"), separators=(",", ":"))
+            # fichas
+            FS = {}
             for p in prods:
-                os_ = [o for o in p["ofertas"] if o["tienda"] == tid]
-                if os_:
-                    ok = [o for o in os_ if o["stock"]]; mios.append((min(ok or os_, key=lambda o: o["total"]), p, bool(ok)))
-            mios.sort(key=lambda x: (not x[2], x[0]["total"]))
-            afil = "Esta tienda es afiliada: si compras desde Pillao, nos paga una comisión y a ti no te cuesta más." if t.get("afiliado") else "Pillao no cobra comisión por las ofertas de esta tienda."
-            lista = "".join(f'<li><a href="{p["_url"]}"><img src="{esc(p["img"])}" alt="" loading="lazy" referrerpolicy="no-referrer"><span><b>{esc(p["_titulo"])}</b><small>{eur(o["total"])}{"" if ok else " · agotado"}</small></span></a></li>' for o, p, ok in mios)
-            titulo = f'{c["cosa"].capitalize()} en {nom}: precios y ofertas · {c["nombre"]}'
-            desc = f'Compara los precios de {len(mios)} {c["plural"]} de {nom} y mira si hay una tienda más barata. Precios con envío incluido, actualizados cada pocas horas.'
-            ld = {"@context": "https://schema.org", "@type": "ItemList", "name": f'{c["cuerpo"]} en {nom}', "numberOfItems": len(mios),
-                  "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f'https://{c["dominio"]}{p["_url"]}', "name": p["_titulo"]} for i, (o, p, ok) in enumerate(mios[:50])]}
-            ldtag = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False, separators=(",", ":")) + "</script>\n"
-            cuerpo = f'''<main class="ficha">
-<nav class="migas" aria-label="Migas"><a href="/">{c['nombre']}</a><span aria-hidden="true">›</span><span>Tiendas</span><span aria-hidden="true">›</span><span>{esc(nom)}</span></nav>
-<section class="tienda-cab"><h1>{c['cuerpo']} en {esc(nom)}</h1><p>{esc(texto)}</p><p>Ahora comparamos <b>{len(mios)} {c['plural']}</b> de esta tienda. {afil}</p></section>
-<section class="panel"><h2>Todos los {c['plural']} de {esc(nom)}</h2><ul class="rel">{lista}</ul></section>
-</main>
-{pie(c, tiendas)}</body></html>
-'''
-            os.makedirs(d + f"tienda/{tid}", exist_ok=True)
-            open(d + f"tienda/{tid}/index.html", "w", encoding="utf-8").write(cabecera(c, titulo, desc, f"/tienda/{tid}/", ldtag) + cuerpo)
-            urls.append(f"/tienda/{tid}/")
-        urls += [p["_url"] for p in prods]
-        import seo
-        urls += seo.generar(c, d, prods, tiendas, FS, cartas, cabecera, pie, mejor, esc, eur, slug, HOY)
-        open(d + "sitemap.xml", "w", encoding="utf-8").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-            "".join(f'  <url>\n    <loc>https://{c["dominio"]}{u}</loc>\n    <lastmod>{HOY.isoformat()}</lastmod>\n  </url>\n' for u in urls) + "</urlset>\n")
+                b = mejor(p); ofs = p["ofertas"]; nt = len({o["tienda"] for o in ofs}); h = hist.get(slug(p["id"]), [])
+                mn = min([q[1] for q in h] + [b["total"]]); mx = max([q[1] for q in h] + [b["total"]])
+                term = ""
+                if mx > mn + 0.5:
+                    pos = max(0, min(100, (b["total"] - mn) / (mx - mn) * 100))
+                    term = f'<div class="barra"><div class="linea"><span class="punto" style="left:{pos:.1f}%"></span></div><div class="eti"><span>Mínimo <b>{eur(mn)}</b></span><span class="ya">Ahora {eur(b["total"])}</span><span>Máximo <b>{eur(mx)}</b></span></div></div>'
+                hermanos = [q for q in prods if q is not p and q["_tema"] == p["_tema"]]
+                hermanos = sorted(hermanos, key=lambda q: abs(mejor(q)["total"] - b["total"]))[:6]
+                rel = "".join(f'<li><a href="{q["_url"]}"><img src="{esc(q["img"])}" alt="" loading="lazy" referrerpolicy="no-referrer"><span><b>{esc(q["_titulo"])}</b><small>desde {eur(mejor(q)["total"])}</small></span></a></li>' for q in hermanos)
+                nombre_h1 = p["_titulo"]
+                if cartas and pais: desc_corta = f'{p["juego"]} {p["_limpio"]}' + (f' ({p["idioma"]})' if p.get("idioma") else "")
+                elif cartas: desc_corta = f'{p["_limpio"]} ({p["idioma"]}) de {p["juego"]}'
+                else: desc_corta = f'LEGO {p["_titulo"]}'
+                titulo = f'{desc_corta}: precio y ofertas · {c["nombre"]}'
+                desc = f'Compara {nt} oferta{"s" if nt != 1 else ""} de {desc_corta}. Desde {eur(b["total"])} con el envío incluido. Precio actualizado y aviso por email cuando baje.'
+                ld = {"@context": "https://schema.org", "@graph": [
+                  {"@type": "Product", "name": desc_corta, "image": p["img"], "category": p["_tema"],
+                   "offers": {"@type": "AggregateOffer", "priceCurrency": "EUR", "lowPrice": f'{b["total"]:.2f}', "highPrice": f'{max(o["total"] for o in ofs):.2f}', "offerCount": len(ofs)}},
+                  {"@type": "BreadcrumbList", "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": c["nombre"], "item": f'https://{c["dominio"]}/'},
+                    {"@type": "ListItem", "position": 2, "name": c["cuerpo"], "item": f'https://{c["dominio"]}/'},
+                    {"@type": "ListItem", "position": 3, "name": desc_corta}]}]}
+                if p.get("set"): ld["@graph"][0]["sku"] = p["set"]
+                meta = f'<span class="chipx">{esc(p["_tema"])}</span>' + (f'<span class="num">{esc(p["idioma"])}</span>' if cartas else (f'<span class="num" translate="no">{esc(p["set"])}</span>' if p.get("set") else ""))
+                if cartas and (p.get("sobres") or 0) > 1: meta += f'<span class="chipx">{p["sobres"]} sobres</span>'
+                pj = json.dumps({"id": p["id"], "ofertas": [{"total": o["total"], "stock": o["stock"]} for o in ofs], "_t": p["_titulo"]}, ensure_ascii=False).replace("</", "<\\/")
+                cuerpo = f'''<main class="ficha">
 
-        # ---- engancharlo en la lista (app.js) y el pie (index.html)
-        js = open(d + "app.js", encoding="utf-8").read()
-        if "set__fila" not in js:
-            js = js.replace("(window.pillaoCampana ? window.pillaoCampana(D.productos.indexOf(p), p) : \"\") + ", "", 1)
-            js = js.replace("""return '<li class="set"><button class="set__btn\"""", """return '<li class="set"><div class="set__fila"><button class="set__btn\"""", 1)
-            js = js.replace("""</svg></button>' +\n      '<div class="set__ofertas\"""", """</svg></button>' + (window.pillaoCampana ? window.pillaoCampana(D.productos.indexOf(p), p, true) : "") + '</div>' +\n      '<div class="set__ofertas\"""", 1)
-            js = js.replace("b.parentNode.classList.toggle", "b.closest(\".set\").classList.toggle", 1)
-            assert "set__fila" in js and "closest(\".set\")" in js, repo
-        # enlace a la ficha al abrir
-        if "set__ficha" not in js:
-            fn = ('  function slug(t, n) { t = String(t).normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, ""); return n ? t.slice(0, n).replace(/-+$/, "") : t; }\n'
-                  '  function fichaUrl(p) { return "' + c["ruta"] + '/" + ' + ('slug(p.id, 80)' if cartas else 'slug(p.id + "-" + nombreLimpio(p).replace(p.id, ""), 70)') + ' + "/"; }\n')
-            js = js.replace("  function ofertasHtml(p) {", fn + "  function ofertasHtml(p) {", 1)
-            js = js.replace("return '<ol class=\"ofertas\">' + ofs.map(", "return '<a class=\"set__ficha\" href=\"' + fichaUrl(p) + '\">Ver ficha, gráfico de precios y aviso<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m9 6 6 6-6 6\"/></svg></a>' + '<ol class=\"ofertas\">' + ofs.map(", 1)
-            assert "fichaUrl(p)" in js, repo
-        open(d + "app.js", "w", encoding="utf-8").write(js)
-        idx = open(d + "index.html", encoding="utf-8").read()
-        idx = re.sub(r'<footer class="pie">.*?</footer>\n', lambda m: pie(c, tiendas, False), idx, count=1, flags=re.S)
-        idx = idx.replace("Ver más sets</button>", f"Ver más {c['plural']}</button>")
-        open(d + "index.html", "w", encoding="utf-8").write(idx)
+    <section class="poster"><div class="poster__img"><img src="{esc(p['img'])}" alt="{esc(desc_corta)}" width="600" height="600" referrerpolicy="no-referrer" fetchpriority="high"></div>
+    <div><div class="poster__meta">{meta}</div><h1>{esc(nombre_h1)}</h1>
+    <p class="poster__res">Comparamos <b>{len(ofs)} oferta{'s' if len(ofs)!=1 else ''}</b> de <b>{nt} tienda{'s' if nt!=1 else ''}</b> · Actualizado el {HOY.day}/{HOY.month}/{HOY.year}</p>
+    <div class="precio-fila"><div class="etiqueta"><small>Mejor precio</small><b>{eur(b['total'])}</b><span>{esc(tiendas.get(b['tienda'],{}).get('nombre',b['tienda']))} · {'En stock' if b['stock'] else 'Agotado'}</span></div><span id="campana"></span></div>{term}</div></section>
+    <section class="panel"><h2>Historial de precios</h2><div id="grafico"></div></section>
+    <section class="panel"><h2>Dónde comprarlo</h2>{ofertas_html(p, tiendas, cartas)}</section>
+    {f'<section class="panel"><h2>Otros {c["plural"]} de {esc(p["_tema"])}</h2><ul class="rel">{rel}</ul></section>' if rel else ''}
+    </main>
+    {pie(c, tiendas)}<script>
+    (function(){{var P={pj};
+    window.PILLAO={{producto:function(){{return P}},mejor:function(p){{var s=p.ofertas.filter(function(o){{return o.stock}});return s.length?s.slice().sort(function(a,b){{return a.total-b.total}})[0]:null}},titulo:function(){{return P._t}}}};
+    var c=document.getElementById("campana");c.outerHTML=window.pillaoCampana(0,P,false);
+    window.pillaoHistorial(P).then(function(h){{window.pillaoGrafico(document.getElementById("grafico"),h)}});}})();
+    </script>
+    </body></html>
+    '''
+                os.makedirs(d + p["_url"].strip("/"), exist_ok=True)
+                ldtag = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False, separators=(",", ":")) + "</script>\n"
+                open(d + p["_url"].strip("/") + "/index.html", "w", encoding="utf-8").write(cabecera(c, titulo, desc, p["_url"], ldtag) + cuerpo)
+            # tiendas
+            urls = [pre + "/"] + ([] if pais else ["/legal.html"])
+            for tid, t in tiendas.items():
+                nom, texto = DESC_TIENDA.get(tid, (t["nombre"], ""))
+                mios = []
+                for p in prods:
+                    os_ = [o for o in p["ofertas"] if o["tienda"] == tid]
+                    if os_:
+                        ok = [o for o in os_ if o["stock"]]; mios.append((min(ok or os_, key=lambda o: o["total"]), p, bool(ok)))
+                mios.sort(key=lambda x: (not x[2], x[0]["total"]))
+                afil = "Esta tienda es afiliada: si compras desde Pillao, nos paga una comisión y a ti no te cuesta más." if t.get("afiliado") else "Pillao no cobra comisión por las ofertas de esta tienda."
+                lista = "".join(f'<li><a href="{p["_url"]}"><img src="{esc(p["img"])}" alt="" loading="lazy" referrerpolicy="no-referrer"><span><b>{esc(p["_titulo"])}</b><small>{eur(o["total"])}{"" if ok else " · agotado"}</small></span></a></li>' for o, p, ok in mios)
+                titulo = f'{c["cosa"].capitalize()} en {nom}: precios y ofertas · {c["nombre"]}'
+                desc = f'Compara los precios de {len(mios)} {c["plural"]} de {nom} y mira si hay una tienda más barata. Precios con envío incluido, actualizados cada pocas horas.'
+                ld = {"@context": "https://schema.org", "@type": "ItemList", "name": f'{c["cuerpo"]} en {nom}', "numberOfItems": len(mios),
+                      "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f'https://{c["dominio"]}{p["_url"]}', "name": p["_titulo"]} for i, (o, p, ok) in enumerate(mios[:50])]}
+                ldtag = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False, separators=(",", ":")) + "</script>\n"
+                cuerpo = f'''<main class="ficha">
+    <nav class="migas" aria-label="Migas"><a href="/">{c['nombre']}</a><span aria-hidden="true">›</span><span>Tiendas</span><span aria-hidden="true">›</span><span>{esc(nom)}</span></nav>
+    <section class="tienda-cab"><h1>{c['cuerpo']} en {esc(nom)}</h1><p>{esc(texto)}</p><p>Ahora comparamos <b>{len(mios)} {c['plural']}</b> de esta tienda. {afil}</p></section>
+    <section class="panel"><h2>Todos los {c['plural']} de {esc(nom)}</h2><ul class="rel">{lista}</ul></section>
+    </main>
+    {pie(c, tiendas)}</body></html>
+    '''
+                os.makedirs(o + f"tienda/{tid}", exist_ok=True)
+                open(o + f"tienda/{tid}/index.html", "w", encoding="utf-8").write(cabecera(c, titulo, desc, f"/tienda/{tid}/", ldtag) + cuerpo)
+                urls.append(pre + f"/tienda/{tid}/")
+            urls += [p["_url"] for p in prods]
+            import seo
+            if pais:
+                import seo_pais
+                urls += seo_pais.generar(c, o, pais, prods, tiendas, FS, cartas, cabecera, pie, mejor, esc, eur, HOY, slug)
+            else:
+                urls += seo.generar(c, o, prods, tiendas, FS, cartas, cabecera, pie, mejor, esc, eur, slug, HOY)
+            URLS_TODAS.extend(urls); POR_PAIS[pais or "es"] = urls
+
+            if pais:
+                portada_pais(c, d, o, pais, tiendas, pie)
+                traducir_carpeta(o, pais, c)
+                continue
+            # ---- engancharlo en la lista (app.js) y el pie (index.html)
+            js = open(d + "app.js", encoding="utf-8").read()
+            if "set__fila" not in js:
+                js = js.replace("(window.pillaoCampana ? window.pillaoCampana(D.productos.indexOf(p), p) : \"\") + ", "", 1)
+                js = js.replace("""return '<li class="set"><button class="set__btn\"""", """return '<li class="set"><div class="set__fila"><button class="set__btn\"""", 1)
+                js = js.replace("""</svg></button>' +\n      '<div class="set__ofertas\"""", """</svg></button>' + (window.pillaoCampana ? window.pillaoCampana(D.productos.indexOf(p), p, true) : "") + '</div>' +\n      '<div class="set__ofertas\"""", 1)
+                js = js.replace("b.parentNode.classList.toggle", "b.closest(\".set\").classList.toggle", 1)
+                assert "set__fila" in js and "closest(\".set\")" in js, repo
+            # enlace a la ficha al abrir
+            if "set__ficha" not in js:
+                fn = ('  function slug(t, n) { t = String(t).normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, ""); return n ? t.slice(0, n).replace(/-+$/, "") : t; }\n'
+                      '  function fichaUrl(p) { return "' + c["ruta"] + '/" + ' + ('slug(p.id, 80)' if cartas else 'slug(p.id + "-" + nombreLimpio(p).replace(p.id, ""), 70)') + ' + "/"; }\n')
+                js = js.replace("  function ofertasHtml(p) {", fn + "  function ofertasHtml(p) {", 1)
+                js = js.replace("return '<ol class=\"ofertas\">' + ofs.map(", "return '<a class=\"set__ficha\" href=\"' + fichaUrl(p) + '\">Ver ficha, gráfico de precios y aviso<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m9 6 6 6-6 6\"/></svg></a>' + '<ol class=\"ofertas\">' + ofs.map(", 1)
+                assert "fichaUrl(p)" in js, repo
+            open(d + "app.js", "w", encoding="utf-8").write(js)
+            idx = open(d + "index.html", encoding="utf-8").read()
+            idx = re.sub(r'<footer class="pie">.*?</footer>\n', lambda m: pie(c, tiendas, False), idx, count=1, flags=re.S)
+            idx = idx.replace("Ver más sets</button>", f"Ver más {c['plural']}</button>")
+            open(d + "index.html", "w", encoding="utf-8").write(idx)
+        escribir_sitemap(c, d, URLS_TODAS)
+        if len(PAISES_D) > 1: hreflang_todo(c, d, POR_PAIS)
         # Versión en los CSS/JS (?v=…): así los móviles no se quedan con estilos o iconos antiguos en caché
         ver = hashlib.md5(b"".join(open(d + f, "rb").read() for f in ("estilos.css", "comun.css", "comun.js", "app.js") if os.path.exists(d + f))).hexdigest()[:8]
         for raiz, _, fs in os.walk(d):
@@ -347,7 +373,7 @@ window.pillaoHistorial(P).then(function(h){{window.pillaoGrafico(document.getEle
             for f in fs:
                 if not f.endswith(".html"): continue
                 ruta = os.path.join(raiz, f); h = open(ruta, encoding="utf-8").read()
-                h2 = re.sub(r'((?:href|src)="/?(?:estilos|comun)\.(?:css|js)|src="/?app\.js)(?:\?v=\w+)?"', lambda m: m.group(1) + "?v=" + ver + '"', h)
+                h2 = re.sub(r'((?:href|src)="(?:/(?:de|fr))?/?(?:estilos|comun)\.(?:css|js)|src="(?:/(?:de|fr))?/?app\.js)(?:\?v=\w+)?"', lambda m: m.group(1) + "?v=" + ver + '"', h)
                 h2 = re.sub(r'<nav class="migas"[^>]*>.*?</nav>', "", h2, flags=re.S)   # sin migas: solo el botón «Todos los …» para volver
                 if h2 != h: open(ruta, "w", encoding="utf-8").write(h2)
         print(repo, len(prods), "fichas,", len(tiendas), "tiendas,", len(urls), "urls")
