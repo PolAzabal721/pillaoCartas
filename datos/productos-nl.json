@@ -1,0 +1,2195 @@
+{
+ "actualizado": "2026-12-03T16:50:12+00:00",
+ "pais": "nl",
+ "tiendas": {
+  "tcgacademy": {
+   "nombre": "TCG Academy",
+   "afiliado": false
+  },
+  "pokemillon": {
+   "nombre": "Pokemillon",
+   "afiliado": false
+  }
+ },
+ "productos": [
+  {
+   "id": "Pokémon|Bundle|151|?",
+   "juego": "Pokémon",
+   "tipo": "Bundle",
+   "coleccion": "151",
+   "idioma": "",
+   "nombre": "Booster Bundle Pokémon 151",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Pokemon_TCG_Scarlet_Violet_E2_80_94151_Booster_Bundle_a2a029b5-e21a-416b-a771-3f191a8110bd.png?v=1753229080",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 280.9,
+     "envio": 11.95,
+     "total": 292.85,
+     "url": "https://www.pokemillon.com/products/bundle-151?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-bundle-151/"
+  },
+  {
+   "id": "Pokémon|Caja de sobres|mcdonald s happy meal 2026 m26|?",
+   "juego": "Pokémon",
+   "tipo": "Caja de sobres",
+   "coleccion": "McDonald's Happy Meal 2026 M26",
+   "idioma": "",
+   "nombre": "Caja Pokémon McDonald's Happy Meal 2026 M26",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/cartas-pokemon-mcdonalds-happy-meal-banner.png?v=1796247911",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 4.9,
+     "envio": 11.95,
+     "total": 16.85,
+     "url": "https://www.pokemillon.com/products/caja-pokemon-mcdonalds-2026?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-caja-de-sobres-mcdonald-s-happy-meal-2026-m26/"
+  },
+  {
+   "id": "Pokémon|Caja de sobres|sv2a|?",
+   "juego": "Pokémon",
+   "tipo": "Caja de sobres",
+   "coleccion": "151 (SV2a",
+   "idioma": "",
+   "nombre": "Caja de Sobres — 151 (SV2a) Pokémon",
+   "img": "https://www.tcgacademy.es/images/products/pokemon-kr-151.webp",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 230.0,
+     "envio": 16.95,
+     "total": 246.95,
+     "url": "https://www.tcgacademy.es/pokemon/booster-box/pokemon-151-box-ko",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-caja-de-sobres-sv2a/"
+  },
+  {
+   "id": "Pokémon|Caja de sobres|m6a|?",
+   "juego": "Pokémon",
+   "tipo": "Caja de sobres",
+   "coleccion": "30th Celebration (M6a",
+   "idioma": "",
+   "nombre": "Caja de Sobres — 30th Celebration (M6a) Sellado Pokémon",
+   "img": "https://www.tcgacademy.es/f/products/img-7l3ylc9l.jpg",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 149.95,
+     "envio": 16.95,
+     "total": 166.9,
+     "url": "https://www.tcgacademy.es/pokemon/booster-box/caja-de-sobres-30-aniversario-pokemon-booster-box",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-caja-de-sobres-m6a/"
+  },
+  {
+   "id": "Pokémon|Caja de sobres|sv5m|?",
+   "juego": "Pokémon",
+   "tipo": "Caja de sobres",
+   "coleccion": "Cyber Judge (SV5M",
+   "idioma": "",
+   "nombre": "Caja de Sobres — Cyber Judge (SV5M) Pokémon",
+   "img": "https://www.tcgacademy.es/f/products/pokemon/pokemon-kr-cyber-judge-box-ajustada-yg7ixrCckTq8XCb6pj0UlTLMHOe9jP.jpg",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 49.95,
+     "envio": 16.95,
+     "total": 66.9,
+     "url": "https://www.tcgacademy.es/pokemon/booster-box/pokemon-kr-cyber-judge-box",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-caja-de-sobres-sv5m/"
+  },
+  {
+   "id": "Pokémon|Caja de sobres|s6a|?",
+   "juego": "Pokémon",
+   "tipo": "Caja de sobres",
+   "coleccion": "Eevee Heroes (S6a",
+   "idioma": "",
+   "nombre": "Caja de Sobres — Eevee Heroes (S6a) Pokémon",
+   "img": "https://www.tcgacademy.es/f/products/pokemon/pokemon-kr-eevee-heroes-s6a-box-1.jpg",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 239.95,
+     "envio": 16.95,
+     "total": 256.9,
+     "url": "https://www.tcgacademy.es/pokemon/booster-box/pokemon-kr-eevee-heroes-s6a-box",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-caja-de-sobres-s6a/"
+  },
+  {
+   "id": "Pokémon|Caja de sobres|m2a|?",
+   "juego": "Pokémon",
+   "tipo": "Caja de sobres",
+   "coleccion": "Mega Dream EX (M2A",
+   "idioma": "",
+   "nombre": "Caja de Sobres — Mega Dream EX (M2A) Pokémon",
+   "img": "https://www.tcgacademy.es/f/products/pokemon/pokemon-kr-mega-dream-ex-m2a-box-ajustada-pOA8cOWorQHFgGqO58lDeeUp1GzQBL.jpg",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 85.95,
+     "envio": 16.95,
+     "total": 102.9,
+     "url": "https://www.tcgacademy.es/pokemon/booster-box/pokemon-kr-mega-dream-ex-m2a-box",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-caja-de-sobres-m2a/"
+  },
+  {
+   "id": "Pokémon|Caja de sobres|m1s|?",
+   "juego": "Pokémon",
+   "tipo": "Caja de sobres",
+   "coleccion": "Mega Symphonia (M1S",
+   "idioma": "",
+   "nombre": "Caja de Sobres — Mega Symphonia (M1S) Pokémon",
+   "img": "https://www.tcgacademy.es/images/products/store/pokemon-kr-mega-symphonia.webp",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 49.95,
+     "envio": 16.95,
+     "total": 66.9,
+     "url": "https://www.tcgacademy.es/pokemon/booster-box/pokemon-kr-mega-symphonia-box",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-caja-de-sobres-m1s/"
+  },
+  {
+   "id": "Pokémon|Caja de sobres|sv3|?",
+   "juego": "Pokémon",
+   "tipo": "Caja de sobres",
+   "coleccion": "Ruler of the Black Flame (SV3",
+   "idioma": "",
+   "nombre": "Caja de Sobres — Ruler of the Black Flame (SV3) Pokémon",
+   "img": "https://www.tcgacademy.es/images/products/store/pokemon-kr-ruler-black-flame.webp",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 74.95,
+     "envio": 16.95,
+     "total": 91.9,
+     "url": "https://www.tcgacademy.es/pokemon/booster-box/pokemon-kr-ruler-black-flame-box",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-caja-de-sobres-sv3/"
+  },
+  {
+   "id": "Pokémon|Caja de sobres|sv8a|?",
+   "juego": "Pokémon",
+   "tipo": "Caja de sobres",
+   "coleccion": "Terastal Festival EX (SV8a",
+   "idioma": "",
+   "nombre": "Caja de Sobres — Terastal Festival EX (SV8a) Pokémon",
+   "img": "https://www.tcgacademy.es/images/products/store/pokemon-kr-terastal-festival-2.webp",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 79.95,
+     "envio": 16.95,
+     "total": 96.9,
+     "url": "https://www.tcgacademy.es/pokemon/booster-box/pokemon-kr-terastal-festival-box",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-caja-de-sobres-sv8a/"
+  },
+  {
+   "id": "Pokémon|Caja de sobres|s12a|?",
+   "juego": "Pokémon",
+   "tipo": "Caja de sobres",
+   "coleccion": "VSTAR Universe (S12a",
+   "idioma": "",
+   "nombre": "Caja de Sobres — VSTAR Universe (S12a) Pokémon",
+   "img": "https://www.tcgacademy.es/images/products/store/pokemon-kr-vstar-universe.jpg",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 139.95,
+     "envio": 16.95,
+     "total": 156.9,
+     "url": "https://www.tcgacademy.es/pokemon/booster-box/pokemon-kr-vstar-universe-box",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-caja-de-sobres-s12a/"
+  },
+  {
+   "id": "Pokémon|Elite Trainer Box|evoluciones paldea elite paldea evolved center|?",
+   "juego": "Pokémon",
+   "tipo": "Elite Trainer Box",
+   "coleccion": "Evoluciones Paldea Élite Paldea Evolved Center",
+   "idioma": "",
+   "nombre": "ETB Evoluciones de Paldea | Élite Paldea Evolved Pokémon Center",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/703176.png?v=1788907868",
+   "sobres": 9,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 729.9,
+     "envio": 11.95,
+     "total": 741.85,
+     "url": "https://www.pokemillon.com/products/etb-evoluciones-de-paldea-elite-paldea-evolved-pokemon-center?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-elite-trainer-box-evoluciones-paldea-elite-paldea-evolved-center/"
+  },
+  {
+   "id": "Pokémon|Sobre|5|?",
+   "juego": "Pokémon",
+   "tipo": "Sobre",
+   "coleccion": "5",
+   "idioma": "",
+   "nombre": "Pack 5 Sobres Pokémon TCG",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Sobres_Ingles__Pokemillon.png?v=1795911091",
+   "sobres": 5,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 29.9,
+     "envio": 11.95,
+     "total": 41.85,
+     "url": "https://www.pokemillon.com/products/pack-de-5-sobres-pokemon-tcg?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-sobre-5/"
+  },
+  {
+   "id": "Pokémon|Sobre|151 sv3 5|?",
+   "juego": "Pokémon",
+   "tipo": "Sobre",
+   "coleccion": "151 sv3.5",
+   "idioma": "",
+   "nombre": "Sobre Pokémon 151 sv3.5",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/sobre151.png?v=1794934819",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 39.9,
+     "envio": 11.95,
+     "total": 51.85,
+     "url": "https://www.pokemillon.com/products/sobre-151?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-sobre-151-sv3-5/"
+  },
+  {
+   "id": "Pokémon|Sobre|30th anniversary|?",
+   "juego": "Pokémon",
+   "tipo": "Sobre",
+   "coleccion": "30th Anniversary",
+   "idioma": "",
+   "nombre": "Sobre Pokémon 30th Anniversary",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Captura_de_pantalla_2026-06-04_233737.png?v=1789814428",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 8.9,
+     "envio": 11.95,
+     "total": 20.85,
+     "url": "https://www.pokemillon.com/products/sobre-pokemon-30th-anniversary?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-sobre-30th-anniversary/"
+  },
+  {
+   "id": "Pokémon|Sobre|base set unlimited 1999 blastoise|?",
+   "juego": "Pokémon",
+   "tipo": "Sobre",
+   "coleccion": "Base Set Unlimited 1999 \"Blastoise\"",
+   "idioma": "",
+   "nombre": "Sobre Pokémon Base Set Unlimited 1999 \"Blastoise\"",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-05-25212217.png?v=1795924909",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 1239.0,
+     "envio": 11.95,
+     "total": 1250.95,
+     "url": "https://www.pokemillon.com/products/pokemon-sobre-base-set-unlimited-1999?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-sobre-base-set-unlimited-1999-blastoise/"
+  },
+  {
+   "id": "Pokémon|Sobre|base set unlimited 1999 charizard|?",
+   "juego": "Pokémon",
+   "tipo": "Sobre",
+   "coleccion": "Base Set Unlimited 1999 \"Charizard\"",
+   "idioma": "",
+   "nombre": "Sobre Pokémon Base Set Unlimited 1999 \"Charizard\"",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-10-06225907.png?v=1795921840",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 1299.0,
+     "envio": 11.95,
+     "total": 1310.95,
+     "url": "https://www.pokemillon.com/products/sobre-pokemon-base-set-unlimited-1999-charizard?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-sobre-base-set-unlimited-1999-charizard/"
+  },
+  {
+   "id": "Pokémon|Sobre|base set unlimited 1999 venusaur|?",
+   "juego": "Pokémon",
+   "tipo": "Sobre",
+   "coleccion": "Base Set Unlimited 1999 \"Venusaur\"",
+   "idioma": "",
+   "nombre": "Sobre Pokémon Base Set Unlimited 1999 \"Venusaur\"",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-05-25212558.png?v=1795923406",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 1239.0,
+     "envio": 11.95,
+     "total": 1250.95,
+     "url": "https://www.pokemillon.com/products/pokemon-sobre-base-set-unlimited-1999-copia?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-sobre-base-set-unlimited-1999-venusaur/"
+  },
+  {
+   "id": "One Piece|Sobre|op15|?",
+   "juego": "One Piece",
+   "tipo": "Sobre",
+   "coleccion": "OP15 Adventure on KAMI’s Island",
+   "idioma": "",
+   "nombre": "One Piece Sobre OP15 Adventure on KAMI’s Island",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Screenshot_20260227_183241_X.jpg?v=1773573360",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 5.99,
+     "envio": 11.95,
+     "total": 17.94,
+     "url": "https://www.pokemillon.com/products/one-piece-sobre-op15-adventure-on-kami-s-island?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/one-piece-sobre-op15/"
+  },
+  {
+   "id": "One Piece|Sobre|op16|?",
+   "juego": "One Piece",
+   "tipo": "Sobre",
+   "coleccion": "OP16 The Time of the Battle",
+   "idioma": "",
+   "nombre": "One Piece | Sobre OP16 The Time of the Battle",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/one-piece-card-game-booster-pack-the-moment-of-decisive-battle-o-922951.4.webp?v=1779925435",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 10.9,
+     "envio": 11.95,
+     "total": 22.85,
+     "url": "https://www.pokemillon.com/products/one-piece-sobre-op16?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/one-piece-sobre-op16/"
+  },
+  {
+   "id": "Dragon Ball|Caja de sobres|ultra bout b 33 dbscg masters|EN",
+   "juego": "Dragon Ball",
+   "tipo": "Caja de sobres",
+   "coleccion": "Ultra Bout B-33 DBSCG Masters",
+   "idioma": "EN",
+   "nombre": "Booster Box Display (20 Sobres) Ultra Bout Inglés B-33 — DBSCG Masters Dragon Ball",
+   "img": null,
+   "sobres": 20,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 95.95,
+     "envio": 16.95,
+     "total": 112.9,
+     "url": "https://www.tcgacademy.es/dragon-ball/booster-box/dragon-ball-booster-box-display-20-sobres-ultra-bout-ingles-b-33-en",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/dragon-ball-caja-de-sobres-ultra-bout-b-33-dbscg-masters-en/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|glorious victors|ES",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "Glorious Victors !",
+   "idioma": "ES",
+   "nombre": "Booster Box Display (24 Sobres) Español Glorious Victors — Yu-Gi-Oh!",
+   "img": "https://www.tcgacademy.es/f/products/img-I761ujYKZTtwwloZyhAEPrG0LbAruH.jpg",
+   "sobres": 24,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 75.0,
+     "envio": 16.95,
+     "total": 91.95,
+     "url": "https://www.tcgacademy.es/yugioh/booster-box/yugioh-glorious-victors-booster-box-display-24-sobres-es",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-glorious-victors-es/"
+  },
+  {
+   "id": "Dragon Ball|Caja de sobres|fb 12 dbscg fusion world|EN",
+   "juego": "Dragon Ball",
+   "tipo": "Caja de sobres",
+   "coleccion": "FB-12 DBSCG Fusion World",
+   "idioma": "EN",
+   "nombre": "Booster Box Display (24 Sobres) Inglés FB-12 — DBSCG Fusion World Dragon Ball",
+   "img": null,
+   "sobres": 24,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 79.95,
+     "envio": 16.95,
+     "total": 96.9,
+     "url": "https://www.tcgacademy.es/dragon-ball/booster-box/dragon-ball-booster-box-display-24-sobres-ingles-fb-12-en",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/dragon-ball-caja-de-sobres-fb-12-dbscg-fusion-world-en/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|glorious victors|EN",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "Glorious Victors !",
+   "idioma": "EN",
+   "nombre": "Booster Box Display (24 Sobres) Inglés Glorious Victors — Yu-Gi-Oh!",
+   "img": "https://www.tcgacademy.es/f/products/img-UKKRx3g1X2GGkgaQ94nra8W1fEiN1Z.jpg",
+   "sobres": 24,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 75.0,
+     "envio": 16.95,
+     "total": 91.95,
+     "url": "https://www.tcgacademy.es/yugioh/booster-box/yugioh-glorious-victors-booster-box-display-24-sobres-en",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-glorious-victors-en/"
+  },
+  {
+   "id": "Dragon Ball|Caja de sobres|fb 13 dbscg fusion world|EN",
+   "juego": "Dragon Ball",
+   "tipo": "Caja de sobres",
+   "coleccion": "FB-13 DBSCG Fusion World",
+   "idioma": "EN",
+   "nombre": "Booster Box Display (24 sobres) Inglés FB-13 — DBSCG Fusion World Dragon Ball",
+   "img": null,
+   "sobres": 24,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 79.95,
+     "envio": 16.95,
+     "total": 96.9,
+     "url": "https://www.tcgacademy.es/dragon-ball/booster-box/dragon-ball-booster-box-display-24-sobres-ingles-fb-13-en",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/dragon-ball-caja-de-sobres-fb-13-dbscg-fusion-world-en/"
+  },
+  {
+   "id": "Magic|Caja de sobres|the hobbit magic the gathering|ES",
+   "juego": "Magic",
+   "tipo": "Caja de sobres",
+   "coleccion": "The Hobbit Magic: The Gathering",
+   "idioma": "ES",
+   "nombre": "Booster Box Español — The Hobbit — Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/magic-the-gathering-the-hobbit-caja-de-sobres-30-esp.webp",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 179.95,
+     "envio": 16.95,
+     "total": 196.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/booster-box/booster-box-castellano",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-caja-de-sobres-the-hobbit-magic-the-gathering-es/"
+  },
+  {
+   "id": "Magic|Bundle|reserva reality fracture magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Bundle",
+   "coleccion": "Reserva) Reality Fracture Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Bundle (Reserva) — Reality Fracture — Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/bundle-reality-fracture.avif",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 54.9,
+     "envio": 16.95,
+     "total": 71.85,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/bundles/bundle-reality-fracture",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-bundle-reserva-reality-fracture-magic-the-gathering/"
+  },
+  {
+   "id": "Magic|Bundle|reserva the hobbit magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Bundle",
+   "coleccion": "Reserva) The Hobbit Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Bundle (Reserva) — The Hobbit — Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/magic-the-gathering-the-hobbit-bundle-ingles.webp",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 64.95,
+     "envio": 16.95,
+     "total": 81.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/bundles/bundle",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-bundle-reserva-the-hobbit-magic-the-gathering/"
+  },
+  {
+   "id": "Magic|Bundle|marvel super heroes magic the gathering|EN",
+   "juego": "Magic",
+   "tipo": "Bundle",
+   "coleccion": "Marvel Super Heroes Magic: The Gathering",
+   "idioma": "EN",
+   "nombre": "Bundle Inglés — Marvel Super Heroes — Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/bbnfsingepijrgnjemsri59n_EN.webp",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 59.95,
+     "envio": 16.95,
+     "total": 76.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/bundles/bundle-ingles-marvel",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-bundle-marvel-super-heroes-magic-the-gathering-en/"
+  },
+  {
+   "id": "Magic|Bundle|secrets of strixhaven fat|?",
+   "juego": "Magic",
+   "tipo": "Bundle",
+   "coleccion": "Secrets of Strixhaven Fat",
+   "idioma": "",
+   "nombre": "Bundle Secrets of Strixhaven Fat Pack | Magic the Gathering",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Magic_Secrets_of_Strixhaven_Fat_Pack_Bundle_Sin_Fondo_Pokemillon.png?v=1778445149",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 43.9,
+     "envio": 11.95,
+     "total": 55.85,
+     "url": "https://www.pokemillon.com/products/magic-secrets-of-strixhaven-fat-pack-bundle?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-bundle-secrets-of-strixhaven-fat/"
+  },
+  {
+   "id": "Magic|Caja de sobres|juego marvel super heroes magic the gathering|ES",
+   "juego": "Magic",
+   "tipo": "Caja de sobres",
+   "coleccion": "Juego Marvel Super Heroes Magic: The Gathering",
+   "idioma": "ES",
+   "nombre": "Caja de Sobres de Juego Español — Marvel Super Heroes — Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/GFDFGHNBGHJ_SP_Play.webp",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 159.95,
+     "envio": 16.95,
+     "total": 176.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/booster-box/caja-de-sobres-de-juego-espanol",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-caja-de-sobres-juego-marvel-super-heroes-magic-the-gathering-es/"
+  },
+  {
+   "id": "Magic|Caja de sobres|juego marvel super heroes magic the gathering|EN",
+   "juego": "Magic",
+   "tipo": "Caja de sobres",
+   "coleccion": "Juego Marvel Super Heroes Magic: The Gathering",
+   "idioma": "EN",
+   "nombre": "Caja de Sobres de Juego Inglés — Marvel Super Heroes — Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/bbnfsingepijrgnj3sSoPf_EN.webp",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 159.95,
+     "envio": 16.95,
+     "total": 176.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/booster-box/caja-de-sobres-de-juego-ingles",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-caja-de-sobres-juego-marvel-super-heroes-magic-the-gathering-en/"
+  },
+  {
+   "id": "Magic|Caja de sobres|juego tortugas ninja magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Caja de sobres",
+   "coleccion": "Juego Tortugas Ninja Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Caja de Sobres de Juego — Tortugas Ninja Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/images/products/store/tmnt-play-booster-box-en.webp",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 89.95,
+     "envio": 16.95,
+     "total": 106.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/booster-box/magic-tmnt-play-booster-box-en",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-caja-de-sobres-juego-tortugas-ninja-magic-the-gathering/"
+  },
+  {
+   "id": "Magic|Baraja|case tortugas ninja turtle power commander deck x4 magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Baraja",
+   "coleccion": "Case Tortugas Ninja Turtle Power! Commander Deck (X4) Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Case Tortugas Ninja — Turtle Power! Commander Deck (X4) Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/img-IgcAtXb3jj6vIN7BOKJNm8vQBhS5FP.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 184.95,
+     "envio": 16.95,
+     "total": 201.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/commander/magic-tmnt-turtle-power-commander-deck-x4",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-baraja-case-tortugas-ninja-turtle-power-commander-deck-x4-magic-the-gather/"
+  },
+  {
+   "id": "Digimon|Sobre|across time pre release|?",
+   "juego": "Digimon",
+   "tipo": "Sobre",
+   "coleccion": "Across Time Pre-Release",
+   "idioma": "",
+   "nombre": "Digimon Sobre Across Time Pre-Release Pack",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Across_Time_Pre-Release_Pack.webp?v=1781657669",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 1.9,
+     "envio": 11.95,
+     "total": 13.85,
+     "url": "https://www.pokemillon.com/products/digimon-sobre-across-time-pre-release-pack?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/digimon-sobre-across-time-pre-release/"
+  },
+  {
+   "id": "Digimon|Sobre|beginning observer pre release|?",
+   "juego": "Digimon",
+   "tipo": "Sobre",
+   "coleccion": "Beginning Observer Pre-Release",
+   "idioma": "",
+   "nombre": "Digimon Sobre Beginning Observer Pre-Release Pack",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Pre_Release_Pack_Beginning_Observer-EN.webp?v=1781657666",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 1.9,
+     "envio": 11.95,
+     "total": 13.85,
+     "url": "https://www.pokemillon.com/products/digimon-sobre-beginning-observer-pre-release-pack?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/digimon-sobre-beginning-observer-pre-release/"
+  },
+  {
+   "id": "Digimon|Sobre|royal knights pre release|?",
+   "juego": "Digimon",
+   "tipo": "Sobre",
+   "coleccion": "Royal Knights Pre-Release",
+   "idioma": "",
+   "nombre": "Digimon Sobre Royal Knights Pre-Release Pack",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Royal_Knights_Pre-Release_Pack.webp?v=1781657671",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 1.9,
+     "envio": 11.95,
+     "total": 13.85,
+     "url": "https://www.pokemillon.com/products/digimon-sobre-royal-knights-pre-release-pack-copia?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/digimon-sobre-royal-knights-pre-release/"
+  },
+  {
+   "id": "Digimon|Caja de sobres|ignition of x|?",
+   "juego": "Digimon",
+   "tipo": "Caja de sobres",
+   "coleccion": "Ignition of X",
+   "idioma": "",
+   "nombre": "Digimon | Booster Box 24 Sobre Ignition of X",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-12-01234135.png?v=1796247991",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 89.9,
+     "envio": 11.95,
+     "total": 101.85,
+     "url": "https://www.pokemillon.com/products/digimon-booster-box-24-sobre-ignition-of-x?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/digimon-caja-de-sobres-ignition-of-x/"
+  },
+  {
+   "id": "Digimon|Sobre|distancia cero lm 09|?",
+   "juego": "Digimon",
+   "tipo": "Sobre",
+   "coleccion": "DISTANCIA CERO LM-09",
+   "idioma": "",
+   "nombre": "Digimon | Booster DISTANCIA CERO LM-09",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-11-20003202.png?v=1796247771",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 5.9,
+     "envio": 11.95,
+     "total": 17.85,
+     "url": "https://www.pokemillon.com/products/digimon-booster-distancia-cero-lm-09?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/digimon-sobre-distancia-cero-lm-09/"
+  },
+  {
+   "id": "Digimon|Caja de sobres|bt 19 cross evolution|?",
+   "juego": "Digimon",
+   "tipo": "Caja de sobres",
+   "coleccion": "BT-19 Cross Evolution",
+   "idioma": "",
+   "nombre": "Digimon | Caja 24 Sobres BT-19 Cross Evolution",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/digimon-caja-24-sobres-bt-19-cross-evolution.png?v=1788134633",
+   "sobres": 24,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 99.9,
+     "envio": 11.95,
+     "total": 111.85,
+     "url": "https://www.pokemillon.com/products/digimon-caja-24-sobres-bt-19-cross-evolutio?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/digimon-caja-de-sobres-bt-19-cross-evolution/"
+  },
+  {
+   "id": "Digimon|Caja de sobres|ex 11 dawn of liberator|?",
+   "juego": "Digimon",
+   "tipo": "Caja de sobres",
+   "coleccion": "EX-11 Dawn of Liberator",
+   "idioma": "",
+   "nombre": "Digimon | Caja 24 Sobres EX-11 Dawn of Liberator",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/864127.png?v=1784152213",
+   "sobres": 24,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 63.9,
+     "envio": 11.95,
+     "total": 75.85,
+     "url": "https://www.pokemillon.com/products/digimon-caja-24-sobres-ex-11-dawn-of-liberator?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/digimon-caja-de-sobres-ex-11-dawn-of-liberator/"
+  },
+  {
+   "id": "Digimon|Caja de sobres|ex 12 digital world shambala|?",
+   "juego": "Digimon",
+   "tipo": "Caja de sobres",
+   "coleccion": "EX-12 Digital World Shambala",
+   "idioma": "",
+   "nombre": "Digimon | Caja 24 Sobres EX-12 Digital World Shambala",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Captura_de_pantalla_2026-11-11_003657.png?v=1796247125",
+   "sobres": 24,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 99.9,
+     "envio": 11.95,
+     "total": 111.85,
+     "url": "https://www.pokemillon.com/products/digimon-caja-24-sobres-ex-12-digital-world-shambala?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/digimon-caja-de-sobres-ex-12-digital-world-shambala/"
+  },
+  {
+   "id": "Lorcana|Caja de sobres|azurite sea 6azs|?",
+   "juego": "Lorcana",
+   "tipo": "Caja de sobres",
+   "coleccion": "Azurite Sea (6AZS",
+   "idioma": "",
+   "nombre": "Disney Lorcana | Booster Box 24 Sobres Azurite Sea (6AZS)",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2024-09-16221536.png?v=1747278659",
+   "sobres": 24,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 89.9,
+     "envio": 11.95,
+     "total": 101.85,
+     "url": "https://www.pokemillon.com/products/disney-caja-24-sobre-lorcana-azurite-sea-6azs-ingles-2024?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/lorcana-caja-de-sobres-azurite-sea-6azs/"
+  },
+  {
+   "id": "Lorcana|Caja de sobres|hyperia city|?",
+   "juego": "Lorcana",
+   "tipo": "Caja de sobres",
+   "coleccion": "Hyperia City",
+   "idioma": "",
+   "nombre": "Disney Lorcana | Caja 24 Sobres Hyperia City",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-10-25185653.png?v=1793233157",
+   "sobres": 24,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 116.9,
+     "envio": 11.95,
+     "total": 128.85,
+     "url": "https://www.pokemillon.com/products/disney-lorcana-caja-24-sobres-hyperia-city?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/lorcana-caja-de-sobres-hyperia-city/"
+  },
+  {
+   "id": "Lorcana|Caja de sobres|especial elsa|?",
+   "juego": "Lorcana",
+   "tipo": "Caja de sobres",
+   "coleccion": "Especial Elsa",
+   "idioma": "",
+   "nombre": "Disney Lorcana | Caja Especial Elsa",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2025-07-29214937.png?v=1754154018",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 31.9,
+     "envio": 11.95,
+     "total": 43.85,
+     "url": "https://www.pokemillon.com/products/disney-caja-especial-elsa?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/lorcana-caja-de-sobres-especial-elsa/"
+  },
+  {
+   "id": "Lorcana|Caja de sobres|especial tio gilito|?",
+   "juego": "Lorcana",
+   "tipo": "Caja de sobres",
+   "coleccion": "Especial Tío Gilito",
+   "idioma": "",
+   "nombre": "Disney Lorcana | Caja Especial Tío Gilito",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-03-18130716.png?v=1783559096",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 23.9,
+     "envio": 11.95,
+     "total": 35.85,
+     "url": "https://www.pokemillon.com/products/disney-lorcana-caja-especial-tio-gilito?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/lorcana-caja-de-sobres-especial-tio-gilito/"
+  },
+  {
+   "id": "Lorcana|Caja de sobres|the first chapter 1tfc 2025|JP",
+   "juego": "Lorcana",
+   "tipo": "Caja de sobres",
+   "coleccion": "The First Chapter (1TFC) 2025",
+   "idioma": "JP",
+   "nombre": "Disney | Caja de Sobres Lorcana The First Chapter (1TFC) Japonés 2025",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Screenshot_20241225_015938_Chrome.jpg?v=1747279199",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 49.9,
+     "envio": 11.95,
+     "total": 61.85,
+     "url": "https://www.pokemillon.com/products/disney-caja-sobres-lorcana-the-first-chapter-1tfc-jp?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/lorcana-caja-de-sobres-the-first-chapter-1tfc-2025-jp/"
+  },
+  {
+   "id": "Dragon Ball|Caja de sobres|b17 ultimate squad|?",
+   "juego": "Dragon Ball",
+   "tipo": "Caja de sobres",
+   "coleccion": "B17 Ultimate Squad",
+   "idioma": "",
+   "nombre": "Dragon Ball | Booster Box 24 Sobres B17 Ultimate Squad",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-08-04204531.png?v=1786059473",
+   "sobres": 24,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 99.9,
+     "envio": 11.95,
+     "total": 111.85,
+     "url": "https://www.pokemillon.com/products/dragon-ball-booster-box-24-sobres-b17-ultimate-squad?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/dragon-ball-caja-de-sobres-b17-ultimate-squad/"
+  },
+  {
+   "id": "Dragon Ball|Caja de sobres|mb01 mythic|?",
+   "juego": "Dragon Ball",
+   "tipo": "Caja de sobres",
+   "coleccion": "MB01 Mythic",
+   "idioma": "",
+   "nombre": "Dragon Ball | Booster Box 24 Sobres MB01 Mythic Booster",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-08-04204959.png?v=1796247234",
+   "sobres": 24,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 106.9,
+     "envio": 11.95,
+     "total": 118.85,
+     "url": "https://www.pokemillon.com/products/dragon-ball-booster-box-24-sobres-mb-01-mythic-booster?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/dragon-ball-caja-de-sobres-mb01-mythic/"
+  },
+  {
+   "id": "Dragon Ball|Caja de sobres|b 28 prismatic clash|?",
+   "juego": "Dragon Ball",
+   "tipo": "Caja de sobres",
+   "coleccion": "B-28 Prismatic Clash",
+   "idioma": "",
+   "nombre": "Dragon Ball | Caja 24 Sobres B-28 Prismatic Clash",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2025-08-27160117.png?v=1756943290",
+   "sobres": 24,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 116.9,
+     "envio": 11.95,
+     "total": 128.85,
+     "url": "https://www.pokemillon.com/products/dragon-ball-caja-b28-prismatic-clash?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/dragon-ball-caja-de-sobres-b-28-prismatic-clash/"
+  },
+  {
+   "id": "Magic|Bundle|gift reserva the hobbit magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Bundle",
+   "coleccion": "Gift (Reserva) The Hobbit Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Gift Bundle (Reserva) — The Hobbit — Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/magic-the-gathering-the-hobbit-gift-bundle-ingles.webp",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 94.95,
+     "envio": 16.95,
+     "total": 111.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/bundles/gift-bundle",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-bundle-gift-reserva-the-hobbit-magic-the-gathering/"
+  },
+  {
+   "id": "Magic|Baraja|magic marvel super heroes los cuatro fantasticos commander deck magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Baraja",
+   "coleccion": "Magic Marvel Super Heroes Los Cuatro Fantásticos Commander Deck Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Magic Marvel Super Heroes — Los Cuatro Fantásticos Commander Deck Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/images/products/magic-cuatro-fantasticos-commander.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 62.5,
+     "envio": 16.95,
+     "total": 79.45,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/commander/magic-cuatro-fantasticos-commander",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-baraja-magic-marvel-super-heroes-los-cuatro-fantasticos-commander-deck-mag/"
+  },
+  {
+   "id": "Magic|Baraja|magic marvel super heroes wakanda forever commander deck magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Baraja",
+   "coleccion": "Magic Marvel Super Heroes Wakanda Forever Commander Deck Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Magic Marvel Super Heroes — Wakanda Forever Commander Deck Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/images/products/magic-wakanda-forever-commander.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 62.5,
+     "envio": 16.95,
+     "total": 79.45,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/commander/magic-wakanda-forever-commander",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-baraja-magic-marvel-super-heroes-wakanda-forever-commander-deck-magic-the/"
+  },
+  {
+   "id": "Magic|Bundle|marvel super heroes gift magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Bundle",
+   "coleccion": "Marvel Super Heroes Gift Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Marvel Super Heroes — Gift Bundle Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/magic/magic-marvel-super-heroes-gift-bundle-pzswJo3JMkiKl5iHgelsyKUz27SfkI.webp",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 89.95,
+     "envio": 16.95,
+     "total": 106.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/bundles/magic-marvel-super-heroes-gift-bundle",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-bundle-marvel-super-heroes-gift-magic-the-gathering/"
+  },
+  {
+   "id": "Magic|Caja de sobres|marvel super heroes play magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Caja de sobres",
+   "coleccion": "Marvel Super Heroes Play Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Marvel Super Heroes — Play Booster Box Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/magic/marvel-super-heroes-play-booster-box-IIoLqEtgnjOfVW14DN04H50oHdgx5s.png",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 144.95,
+     "envio": 16.95,
+     "total": 161.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/booster-box/magic-marvel-super-heroes-play-booster-box",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-caja-de-sobres-marvel-super-heroes-play-magic-the-gathering/"
+  },
+  {
+   "id": "One Piece|Caja de sobres|eb03|?",
+   "juego": "One Piece",
+   "tipo": "Caja de sobres",
+   "coleccion": "Memorial Collection EB03 - Heroines Edition",
+   "idioma": "",
+   "nombre": "One Piece Caja 24 Sobres Memorial Collection EB03 - Heroines Edition",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/EB-03__Mejor_Carta_Pokemillon.png?v=1771254587",
+   "sobres": 24,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 124.9,
+     "envio": 11.95,
+     "total": 136.85,
+     "url": "https://www.pokemillon.com/products/caja-memorial-eb-03?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/one-piece-caja-de-sobres-eb03/"
+  },
+  {
+   "id": "One Piece|Caja de sobres|op14|?",
+   "juego": "One Piece",
+   "tipo": "Caja de sobres",
+   "coleccion": "OP14 The Azure Sea's Seven EB04",
+   "idioma": "",
+   "nombre": "One Piece Caja 24 Sobres OP14 The Azure Sea's Seven EB04",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/OP-14_Mejor_Carta_Pokemillon.png?v=1771337446",
+   "sobres": 24,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 299.99,
+     "envio": 11.95,
+     "total": 311.94,
+     "url": "https://www.pokemillon.com/products/caja-op-14-the-azure-sea-seven?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/one-piece-caja-de-sobres-op14/"
+  },
+  {
+   "id": "One Piece|Caja de sobres|op15|?",
+   "juego": "One Piece",
+   "tipo": "Caja de sobres",
+   "coleccion": "OP15 Adventure on KAMI’s Island",
+   "idioma": "",
+   "nombre": "One Piece Caja 24 Sobres OP15 Adventure on KAMI’s Island",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/OP-15__Mejor_Carta_Pokemillon.png?v=1773156371",
+   "sobres": 24,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 329.0,
+     "envio": 11.95,
+     "total": 340.95,
+     "url": "https://www.pokemillon.com/products/op-15-caja?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/one-piece-caja-de-sobres-op15/"
+  },
+  {
+   "id": "One Piece|Caja de sobres|op17|?",
+   "juego": "One Piece",
+   "tipo": "Caja de sobres",
+   "coleccion": "OP17 The World's Strongest Warriors",
+   "idioma": "",
+   "nombre": "One Piece Caja 24 Sobres OP17 The World's Strongest Warriors",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/rn-image_picker_lib_temp_bfeb4abb-ae08-43be-ac20-7c39c658b750.jpg?v=1787158517",
+   "sobres": 24,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 299.0,
+     "envio": 11.95,
+     "total": 310.95,
+     "url": "https://www.pokemillon.com/products/caja-op17?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/one-piece-caja-de-sobres-op17/"
+  },
+  {
+   "id": "One Piece|Sobre|op15 dash pack|?",
+   "juego": "One Piece",
+   "tipo": "Sobre",
+   "coleccion": "OP15 Adventure On Kami's Island Dash",
+   "idioma": "",
+   "nombre": "One Piece OP15 Sobre Adventure On Kami's Island Dash Pack",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/883936.png?v=1780924103",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 9.9,
+     "envio": 11.95,
+     "total": 21.85,
+     "url": "https://www.pokemillon.com/products/one-piece-op15-sobre-adventure-on-kamis-island?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/one-piece-sobre-op15-dash-pack/"
+  },
+  {
+   "id": "One Piece|Baraja|movie film red limited tutorial deck 40 cards|?",
+   "juego": "One Piece",
+   "tipo": "Baraja",
+   "coleccion": "Movie Film Red Limited Tutorial Deck 40 Cards",
+   "idioma": "",
+   "nombre": "One Piece Sobre Card Game Movie Film Red Limited Tutorial Deck 40 Cards",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Bandai-One-Piece-Card-Game-Film-Red-Movie-Tutorial-Deck-Pack-Japanese.png?v=1779284868",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 99.9,
+     "envio": 11.95,
+     "total": 111.85,
+     "url": "https://www.pokemillon.com/products/one-piece-sobre-card-film-red?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/one-piece-baraja-movie-film-red-limited-tutorial-deck-40-cards/"
+  },
+  {
+   "id": "One Piece|Colección|eb03|?",
+   "juego": "One Piece",
+   "tipo": "Colección",
+   "coleccion": "EB03 Memorial Collection - Heroines Edition",
+   "idioma": "",
+   "nombre": "One Piece Sobre EB03 Memorial Collection - Heroines Edition",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/IMG_6440.webp?v=1771254587",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 6.9,
+     "envio": 11.95,
+     "total": 18.85,
+     "url": "https://www.pokemillon.com/products/one-piece-sobre-eb03?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/one-piece-coleccion-eb03/"
+  },
+  {
+   "id": "One Piece|Sobre|op17|?",
+   "juego": "One Piece",
+   "tipo": "Sobre",
+   "coleccion": "OP17 The World's Strongest Warriors",
+   "idioma": "",
+   "nombre": "One Piece Sobre OP17 The World's Strongest Warriors",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/one-piece-sobre-op17-the-worlds-strongest-warriors.jpg?v=1788134293",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 14.9,
+     "envio": 11.95,
+     "total": 26.85,
+     "url": "https://www.pokemillon.com/products/sobre-op17?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/one-piece-sobre-op17/"
+  },
+  {
+   "id": "One Piece|Colección|prb02 premium|?",
+   "juego": "One Piece",
+   "tipo": "Colección",
+   "coleccion": "PRB02 The Best vol.2 Collection",
+   "idioma": "",
+   "nombre": "One Piece Sobre PRB02 The Best vol.2 Premium Collection",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/PRB-02_Sobre_JAPONES_Pokemillon.webp?v=1767916327",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 8.99,
+     "envio": 11.95,
+     "total": 20.94,
+     "url": "https://www.pokemillon.com/products/one-piece-sobre-prb-02?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/one-piece-coleccion-prb02-premium/"
+  },
+  {
+   "id": "One Piece|Sobre|st15|?",
+   "juego": "One Piece",
+   "tipo": "Sobre",
+   "coleccion": "ST-15 - ST- Release Event",
+   "idioma": "",
+   "nombre": "One Piece Sobre ST-15 - ST-20 Release Event Pack",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/794695.png?v=1782469968",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 7.9,
+     "envio": 11.95,
+     "total": 19.85,
+     "url": "https://www.pokemillon.com/products/one-piece-sobre-st-15-st-20-release-event-pack?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/one-piece-sobre-st15/"
+  },
+  {
+   "id": "One Piece|Sobre|tournament 2026 vol 3|?",
+   "juego": "One Piece",
+   "tipo": "Sobre",
+   "coleccion": "Tournament 2026 Vol. 3",
+   "idioma": "",
+   "nombre": "One Piece Sobre Tournament pack 2026 Vol. 3",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-07-07011108.png?v=1787964564",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 3.99,
+     "envio": 11.95,
+     "total": 15.94,
+     "url": "https://www.pokemillon.com/products/one-piece-sobre-tournament-pack-2026-vol-3?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/one-piece-sobre-tournament-2026-vol-3/"
+  },
+  {
+   "id": "One Piece|Caja de sobres|op06|?",
+   "juego": "One Piece",
+   "tipo": "Caja de sobres",
+   "coleccion": "OP06 The Wings of the Capitan",
+   "idioma": "",
+   "nombre": "One Piece | Caja 24 Sobres OP06 The Wings of the Capitan",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/op06boen_box3dbis_20230118_1200x1200_c7bd5a24-1e2f-463a-8167-18449b2ce180.png?v=1754154738",
+   "sobres": 24,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 439.9,
+     "envio": 11.95,
+     "total": 451.85,
+     "url": "https://www.pokemillon.com/products/caja-op06?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/one-piece-caja-de-sobres-op06/"
+  },
+  {
+   "id": "One Piece|Sobre|eb05|?",
+   "juego": "One Piece",
+   "tipo": "Sobre",
+   "coleccion": "EB05 Heroines Edition Vol 2",
+   "idioma": "",
+   "nombre": "One Piece | Sobre EB05 Heroines Edition Vol 2",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Captura_de_pantalla_2026-10-28_002757.png?v=1793233162",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 6.9,
+     "envio": 11.95,
+     "total": 18.85,
+     "url": "https://www.pokemillon.com/products/one-piece-sobres-eb05-heroines-edition-vol-2?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/one-piece-sobre-eb05/"
+  },
+  {
+   "id": "One Piece|Sobre|op18|?",
+   "juego": "One Piece",
+   "tipo": "Sobre",
+   "coleccion": "OP18 The Dominance of God OP",
+   "idioma": "",
+   "nombre": "One Piece | Sobre OP18 The Dominance of God OP-18",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_item01.webp?v=1794576688",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 8.9,
+     "envio": 11.95,
+     "total": 20.85,
+     "url": "https://www.pokemillon.com/products/one-piece-sobre-op18-the-dominance-of-god-op-18?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/one-piece-sobre-op18/"
+  },
+  {
+   "id": "One Piece|Sobre|promo saikyo jump|?",
+   "juego": "One Piece",
+   "tipo": "Sobre",
+   "coleccion": "Promo Saikyo Jump",
+   "idioma": "",
+   "nombre": "One Piece | Sobre Promo Saikyo Jump",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Screenshot_20260914_214110_Google.jpg?v=1789777930",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 48.99,
+     "envio": 11.95,
+     "total": 60.94,
+     "url": "https://www.pokemillon.com/products/one-piece-sobre-promo-saikyo-jump?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/one-piece-sobre-promo-saikyo-jump/"
+  },
+  {
+   "id": "One Piece|Sobre|round1|?",
+   "juego": "One Piece",
+   "tipo": "Sobre",
+   "coleccion": "Round1",
+   "idioma": "",
+   "nombre": "One Piece | Sobre Round1",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-09-01223518.png?v=1788359085",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 52.9,
+     "envio": 11.95,
+     "total": 64.85,
+     "url": "https://www.pokemillon.com/products/one-piece-sobre-round1?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/one-piece-sobre-round1/"
+  },
+  {
+   "id": "One Piece|Sobre|op01|?",
+   "juego": "One Piece",
+   "tipo": "Sobre",
+   "coleccion": "Romance Dawn OP-01",
+   "idioma": "",
+   "nombre": "One Piece | Sobres Romance Dawn OP-01",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-11-04190007.png?v=1796247575",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 9.9,
+     "envio": 11.95,
+     "total": 21.85,
+     "url": "https://www.pokemillon.com/products/one-piece-sobre-op-01?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/one-piece-sobre-op01/"
+  },
+  {
+   "id": "Magic|Caja de sobres|play reserva reality fracture magic the gathering|EN",
+   "juego": "Magic",
+   "tipo": "Caja de sobres",
+   "coleccion": "Play (Reserva) Reality Fracture Magic: The Gathering",
+   "idioma": "EN",
+   "nombre": "Play Booster Box (Reserva) — Inglés — Reality Fracture — Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/play-booster-box-ingles-reality-fracture.jpg",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 134.95,
+     "envio": 16.95,
+     "total": 151.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/booster-box/play-booster-box-reality-fracture-ingles",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-caja-de-sobres-play-reserva-reality-fracture-magic-the-gathering-en/"
+  },
+  {
+   "id": "Magic|Bundle|secretos strixhaven magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Bundle",
+   "coleccion": "Secretos Strixhaven Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Secretos de Strixhaven — Bundle Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/images/products/store/strixhaven-bundle.webp",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 55.95,
+     "envio": 16.95,
+     "total": 72.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/bundles/magic-strixhaven-bundle",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-bundle-secretos-strixhaven-magic-the-gathering/"
+  },
+  {
+   "id": "Magic|Bundle|star trek edicion regalo magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Bundle",
+   "coleccion": "Star Trek Edición Regalo Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Star Trek — Bundle Edición Regalo Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/magic/star-trek-114091-7k8RMcTl7MnR29t12JOJnVvIEo2A0U.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 84.95,
+     "envio": 16.95,
+     "total": 101.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/bundles/magic-star-trek-bundle-gift-edition-en",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-bundle-star-trek-edicion-regalo-magic-the-gathering/"
+  },
+  {
+   "id": "Magic|Bundle|star trek magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Bundle",
+   "coleccion": "Star Trek Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Star Trek — Bundle Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/magic/star-trek-114092-r30mCLm73CLeCySjwnAjKD4oWZ80ty.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 60.95,
+     "envio": 16.95,
+     "total": 77.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/bundles/magic-star-trek-bundle-en",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-bundle-star-trek-magic-the-gathering/"
+  },
+  {
+   "id": "Magic|Baraja|starter commander foundations magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Baraja",
+   "coleccion": "Starter Commander Foundations Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Starter Commander Foundations Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/magic/starter-commander-foundations-RKHP1yakFLugnlvFUmmBO6LUv9lFIe.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 139.95,
+     "envio": 16.95,
+     "total": 156.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/commander/starter-commander-foundations",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-baraja-starter-commander-foundations-magic-the-gathering/"
+  },
+  {
+   "id": "Dragon Ball|Caja de sobres|starter deck 4 mazos fs 15 dbscg fusion world|EN",
+   "juego": "Dragon Ball",
+   "tipo": "Caja de sobres",
+   "coleccion": "Starter Deck (4 Mazos) FS-15 DBSCG Fusion World",
+   "idioma": "EN",
+   "nombre": "Starter Deck Display (4 Mazos) Inglés FS-15 — DBSCG Fusion World Dragon Ball",
+   "img": null,
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 55.95,
+     "envio": 16.95,
+     "total": 72.9,
+     "url": "https://www.tcgacademy.es/dragon-ball/starter/dragon-ball-starter-deck-display-4-mazos-ingles-fs-15-en",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/dragon-ball-caja-de-sobres-starter-deck-4-mazos-fs-15-dbscg-fusion-world-en/"
+  },
+  {
+   "id": "Dragon Ball|Caja de sobres|starter deck fs 13 4 mazos dbscg fusion world|EN",
+   "juego": "Dragon Ball",
+   "tipo": "Caja de sobres",
+   "coleccion": "Starter Deck FS-13 (4 Mazos) DBSCG Fusion World",
+   "idioma": "EN",
+   "nombre": "Starter Deck Display FS-13 (4 Mazos) Inglés — DBSCG Fusion World Dragon Ball",
+   "img": null,
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 55.95,
+     "envio": 16.95,
+     "total": 72.9,
+     "url": "https://www.tcgacademy.es/dragon-ball/starter/dragon-ball-starter-deck-display-fs-13-4-mazos-ingles-en",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/dragon-ball-caja-de-sobres-starter-deck-fs-13-4-mazos-dbscg-fusion-world-en/"
+  },
+  {
+   "id": "Dragon Ball|Caja de sobres|starter deck fs 14 4 mazos dbscg fusion world|EN",
+   "juego": "Dragon Ball",
+   "tipo": "Caja de sobres",
+   "coleccion": "Starter Deck FS-14 (4 Mazos) DBSCG Fusion World",
+   "idioma": "EN",
+   "nombre": "Starter Deck Display FS-14 (4 Mazos) Inglés — DBSCG Fusion World Dragon Ball",
+   "img": null,
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 55.95,
+     "envio": 16.95,
+     "total": 72.9,
+     "url": "https://www.tcgacademy.es/dragon-ball/starter/dragon-ball-starter-deck-display-fs-14-4-mazos-ingles-en",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/dragon-ball-caja-de-sobres-starter-deck-fs-14-4-mazos-dbscg-fusion-world-en/"
+  },
+  {
+   "id": "Dragon Ball|Caja de sobres|st02|EN",
+   "juego": "Dragon Ball",
+   "tipo": "Caja de sobres",
+   "coleccion": "Story ST-02 DBSCG Fusion World",
+   "idioma": "EN",
+   "nombre": "Story Booster Display Inglés ST-02 — DBSCG Fusion World Dragon Ball",
+   "img": null,
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 79.95,
+     "envio": 16.95,
+     "total": 96.9,
+     "url": "https://www.tcgacademy.es/dragon-ball/booster-box/dragon-ball-story-booster-display-ingles-st-02-en",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/dragon-ball-caja-de-sobres-st02-en/"
+  },
+  {
+   "id": "Magic|Bundle|tortugas ninja special pizza magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Bundle",
+   "coleccion": "Tortugas Ninja Special Pizza Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Tortugas Ninja — Special Bundle Pizza Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/images/products/store/tmnt-special-bundle-pizza.webp",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 69.95,
+     "envio": 16.95,
+     "total": 86.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/bundles/magic-tmnt-special-bundle-pizza",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-bundle-tortugas-ninja-special-pizza-magic-the-gathering/"
+  },
+  {
+   "id": "Magic|Baraja|tortugas ninja turtle power commander deck magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Baraja",
+   "coleccion": "Tortugas Ninja Turtle Power! Commander Deck Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Tortugas Ninja — Turtle Power! Commander Deck Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/images/products/store/tmnt-turtle-power-cmd.webp",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 44.95,
+     "envio": 16.95,
+     "total": 61.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/commander/magic-tmnt-turtle-power-commander-deck",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-baraja-tortugas-ninja-turtle-power-commander-deck-magic-the-gathering/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|25th anniversary rarity collection ii|?",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "! 25th Anniversary Rarity Collection II",
+   "idioma": "",
+   "nombre": "Yu-Gi-Oh! | Booster Box 24 Sobres 25th Anniversary Rarity Collection II",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2025-07-29211905.png?v=1754154012",
+   "sobres": 24,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 79.9,
+     "envio": 11.95,
+     "total": 91.85,
+     "url": "https://www.pokemillon.com/products/yu-gi-oh-caja-25th-rarity-collection-ii?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-25th-anniversary-rarity-collection-ii/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|beyond the brave|?",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "! Beyond the Brave",
+   "idioma": "",
+   "nombre": "Yu-Gi-Oh! | Booster Box 24 Sobres Beyond the Brave",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-10-03010356.png?v=1791330491",
+   "sobres": 24,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 56.9,
+     "envio": 11.95,
+     "total": 68.85,
+     "url": "https://www.pokemillon.com/products/yu-gi-oh-booster-box-24-sobres-beyond-the-brave?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-beyond-the-brave/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|blazing dominion|?",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "! Blazing Dominion",
+   "idioma": "",
+   "nombre": "Yu-Gi-Oh! | Booster Box 24 Sobres Blazing Dominion",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-05-06221422.png?v=1782470456",
+   "sobres": 24,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 54.9,
+     "envio": 11.95,
+     "total": 66.85,
+     "url": "https://www.pokemillon.com/products/yu-gi-oh-booster-box-24-sobres-blazing-dominion?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-blazing-dominion/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|burst protocol|?",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "! Burst Protocol",
+   "idioma": "",
+   "nombre": "Yu-Gi-Oh! | Booster Box 24 Sobres Burst Protocol",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Screenshot_20260128_190228_Chrome.jpg?v=1782470222",
+   "sobres": 24,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 59.9,
+     "envio": 11.95,
+     "total": 71.85,
+     "url": "https://www.pokemillon.com/products/yu-gi-oh-24-sobres-burst-protocol?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-burst-protocol/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|duelist s advance|?",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "! Duelist's Advance",
+   "idioma": "",
+   "nombre": "Yu-Gi-Oh! | Booster Box 24 Sobres Duelist's Advance",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2025-10-06142456.png?v=1782470150",
+   "sobres": 24,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 59.9,
+     "envio": 11.95,
+     "total": 71.85,
+     "url": "https://www.pokemillon.com/products/yu-gi-oh-booster-box-24-sobres-duelists-advance?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-duelist-s-advance/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|glorious victors|?",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "! Glorious Victors",
+   "idioma": "",
+   "nombre": "Yu-Gi-Oh! | Booster Box 24 Sobres Glorious Victors",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-11-28213056.png?v=1795897974",
+   "sobres": 24,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 57.9,
+     "envio": 11.95,
+     "total": 69.85,
+     "url": "https://www.pokemillon.com/products/yu-gi-oh-booster-box-24-sobres-glorious-victors?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-glorious-victors/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|phantom revenge|?",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "! Phantom Revenge",
+   "idioma": "",
+   "nombre": "Yu-Gi-Oh! | Booster Box 24 Sobres Phantom Revenge",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/20260105_232928.jpg?v=1782470186",
+   "sobres": 24,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 69.9,
+     "envio": 11.95,
+     "total": 81.85,
+     "url": "https://www.pokemillon.com/products/yu-gi-oh-caja-24-sobres-phantom-revenge?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-phantom-revenge/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Sobre|magnificent maestros box 3|?",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Sobre",
+   "coleccion": "! Magnificent Maestros Box (3",
+   "idioma": "",
+   "nombre": "Yu-Gi-Oh! — Magnificent Maestros Box (3 Sobres)",
+   "img": "https://www.tcgacademy.es/f/products/yugioh/yu-gi-oh-magnificent-maestros-box-caja.jpg",
+   "sobres": 3,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 29.95,
+     "envio": 16.95,
+     "total": 46.9,
+     "url": "https://www.tcgacademy.es/yugioh/booster-box/yu-gi-oh-magnificent-maestros-box",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-sobre-magnificent-maestros-box-3/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|magnificent maestros dragon blanco ojos azules|?",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "! Magnificent Maestros Dragon Blanco Ojos Azules",
+   "idioma": "",
+   "nombre": "YuGiOh! Caja Magnificent Maestros Dragon Blanco de Ojos Azules",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-11-03210733.png?v=1794681905",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 23.9,
+     "envio": 11.95,
+     "total": 35.85,
+     "url": "https://www.pokemillon.com/products/yugioh-caja-magnificent-maestros?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-magnificent-maestros-dragon-blanco-ojos-azules/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|magnificent monster mago oscuro|?",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "! Magnificent Monster Mago Oscuro",
+   "idioma": "",
+   "nombre": "YuGiOh! Caja Magnificent Monster Mago Oscuro",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/yugioh-caja-magnificent-monster.png?v=1794682037",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 32.9,
+     "envio": 11.95,
+     "total": 44.85,
+     "url": "https://www.pokemillon.com/products/yugioh-caja-magnificent-monster?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-magnificent-monster-mago-oscuro/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|duel monsters utility selection|?",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "! Duel Monsters Utility Selection",
+   "idioma": "",
+   "nombre": "YuGiOh! | Caja Sobres Duel Monsters Utility Selection",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/yugioh-caja-sobres-duel-monsters-utility-selection.png?v=1788134530",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 89.9,
+     "envio": 11.95,
+     "total": 101.85,
+     "url": "https://www.pokemillon.com/products/yugioh-caja-sobres-duel-monsters-utility-selection?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-duel-monsters-utility-selection/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|revolution toon witchcrafter unchained|?",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "! Revolution : Toon / Witchcrafter / Unchained",
+   "idioma": "",
+   "nombre": "YuGiOh! | Caja Sobres Revolution Booster: Toon / Witchcrafter / Unchained Booster Box",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/yugioh-caja-sobres-revolution-booster-toon-witchcrafter-unchained-booster-box.png?v=1788134514",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 59.9,
+     "envio": 11.95,
+     "total": 71.85,
+     "url": "https://www.pokemillon.com/products/yugioh-caja-sobres-revolution-booster-toon-witchcrafter-unchained-booster-box?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-revolution-toon-witchcrafter-unchained/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|world premiere 2026|?",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "! World Premiere 2026",
+   "idioma": "",
+   "nombre": "YuGiOh! | Caja Sobres World Premiere Pack 2026",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/yugioh-caja-sobres-world-premiere-pack-2026.png?v=1789339872",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 46.9,
+     "envio": 11.95,
+     "total": 58.85,
+     "url": "https://www.pokemillon.com/products/yugioh-caja-sobres-world-premiere-pack-2026?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-world-premiere-2026/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|magnificent maestros|?",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "! Magnificent Maestros",
+   "idioma": "",
+   "nombre": "YuGiOh! | Display 10 Caja Magnificent Maestros",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-11-10221427.png?v=1796247582",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 318.9,
+     "envio": 11.95,
+     "total": 330.85,
+     "url": "https://www.pokemillon.com/products/yugioh-display-12-caja-magnificent-maestros?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-magnificent-maestros/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|battles of legend glorious gallery|?",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "! Battles of Legend: Glorious Gallery !",
+   "idioma": "",
+   "nombre": "Yugioh! | Booster Box 24 Sobres Battles of Legend: Glorious Gallery Yu-Gi-Oh!",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-05-27195815.png?v=1782470542",
+   "sobres": 24,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 62.9,
+     "envio": 11.95,
+     "total": 74.85,
+     "url": "https://www.pokemillon.com/products/yu-gi-oh-caja-battles-of-legend-glorious-gallery?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-battles-of-legend-glorious-gallery/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|chaos origins|?",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "! Chaos Origins",
+   "idioma": "",
+   "nombre": "Yugioh! | Booster Box 24 Sobres Chaos Origins",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-06-24191919.png?v=1782321624",
+   "sobres": 24,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 69.9,
+     "envio": 11.95,
+     "total": 81.85,
+     "url": "https://www.pokemillon.com/products/yugioh-booster-box-24-sobres-chaos-origins?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-chaos-origins/"
+  }
+ ],
+ "cupones": []
+}
