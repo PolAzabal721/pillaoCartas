@@ -407,8 +407,8 @@ def guardar_historial(datos, nombre="historial.json"):
 # Tipo de producto como lo escriben en eBay.de / eBay.fr (en inglés casi siempre, a veces en alemán o francés)
 TIPO_EU = {"Caja de sobres": r"booster ?box|display|bo[iî]te de boosters", "Elite Trainer Box": r"elite trainer|\betb\b|top[- ]trainer|coffret dresseur", "Sobre": r"booster(?! ?box)|sobre",
            "Sobre en cartón": r"sleeved|blister booster", "Blíster": r"blister", "Lata": r"\btin\b|pok[eé] ?ball tin|bo[iî]te m[eé]tal", "Bundle": r"bundle",
-           "Colección": r"collection|kollektion|coffret", "Baraja": r"deck|starter|theme deck"}
-IDIOMA_EU = {"EN": r"englisch|english|anglais|\ben\b|\beng\b", "JP": r"japan|japonais|\bjp\b|\bjap\b", "DE": r"deutsch|german|allemand|\bde\b", "FR": r"franz|french|fran[cç]ais|\bfr\b"}
+           "Colección": r"collection|kollektion|coffret|collectie", "Baraja": r"deck|starter|theme deck"}
+IDIOMA_EU = {"EN": r"englisch|english|anglais|\ben\b|\beng\b", "JP": r"japan|japonais|\bjp\b|\bjap\b", "DE": r"deutsch|german|allemand|\bde\b", "FR": r"franz|french|fran[cç]ais|\bfr\b", "NL": r"nederlands|dutch|\bnl\b"}
 
 
 def paises_eu(datos):
