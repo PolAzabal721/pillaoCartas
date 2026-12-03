@@ -11,6 +11,8 @@ import json, os, re, statistics, urllib.parse, urllib.error
 PAISES = {
     "de": {"nombre": "Alemania", "ebay": "EBAY_DE", "jl": "https://www.juguetilandia.de/produkt/", "moneda": "EUR"},
     "fr": {"nombre": "Francia", "ebay": "EBAY_FR", "jl": "https://www.juguetilandia.fr/produit/", "moneda": "EUR"},
+    # Países Bajos: Juguetilandia no tiene web de allí (solo .de, .fr, .be, .it…), así que no sale
+    "nl": {"nombre": "Países Bajos", "ebay": "EBAY_NL", "jl": None, "moneda": "EUR"},
 }
 
 
@@ -24,6 +26,7 @@ def envio(tienda, precio, tipo=None):
 
 def url_pais(tienda, url, pais):
     if tienda == "juguetilandia":
+        if not PAISES[pais]["jl"]: return None
         m = re.search(r"-(\d+)\.htm", url or "")
         return PAISES[pais]["jl"] + "x-" + m.group(1) + ".htm" if m else None
     return url
@@ -52,10 +55,11 @@ def ebay_buscar(pedir, tok, campid, ref, pais, consultas, filtro_q, limite=30):
     return out
 
 
-def nombres_jl(raiz, pais, datos, max_n=200):
+def nombres_jl(raiz, pais, datos, max_n=800):
     """Nombre de cada producto de Juguetilandia en el idioma del país (título de su página en juguetilandia.de / .fr).
     Se guarda en datos/nombres-<país>.json y solo se piden los nuevos (como mucho max_n por pasada)."""
     import urllib.request, html as H
+    if not PAISES[pais]["jl"]: return {}
     ruta = os.path.join(raiz, "datos", f"nombres-{pais}.json")
     try: cache = json.load(open(ruta, encoding="utf-8"))
     except Exception: cache = {}
@@ -64,19 +68,23 @@ def nombres_jl(raiz, pais, datos, max_n=200):
         for o in p["ofertas"]:
             m = re.search(r"-(\d+)\.htm", o.get("url") or "") if o["tienda"] == "juguetilandia" else None
             if m and m.group(1) not in cache: faltan.append(m.group(1))
-    nuevos = 0
-    for jid in list(dict.fromkeys(faltan))[:max_n]:
+    def uno(jid):
         try:
             req = urllib.request.Request(PAISES[pais]["jl"] + "x-" + jid + ".htm", headers={"User-Agent": "Mozilla/5.0 (compatible; PillaoBot/1.0)"})
             with urllib.request.urlopen(req, timeout=20) as rr: h = rr.read(200000).decode("utf-8", "replace")
             t = re.search(r"<title>([^<]+)</title>", h)
             if t:
                 n = re.sub(r"\s*\|\s*Juguetilandia\s*$", "", H.unescape(t.group(1))).strip()
-                n = re.sub(r"^lego\s+", "", n, flags=re.I).strip()
-                if n: cache[jid] = n; nuevos += 1
+                return jid, re.sub(r"^lego\s+", "", n, flags=re.I).strip() or None
         except urllib.error.HTTPError as e:
-            if e.code == 404: cache[jid] = ""; nuevos += 1   # su página da error en ese país: no se enseña allí
+            if e.code == 404: return jid, ""   # su página da error en ese país: no se enseña allí
         except Exception: pass
+        return jid, None
+    from concurrent.futures import ThreadPoolExecutor
+    nuevos = 0
+    with ThreadPoolExecutor(8) as ex:
+        for jid, n in ex.map(uno, list(dict.fromkeys(faltan))[:max_n]):
+            if n is not None: cache[jid] = n; nuevos += 1
     if nuevos: json.dump(cache, open(ruta, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     print(f"Nombres de Juguetilandia ({pais}): {nuevos} nuevos, {len(cache)} en total")
     return cache
@@ -119,7 +127,10 @@ def guardar(raiz, pais, d):
     ruta = os.path.join(raiz, "datos", f"productos-{pais}.json")
     try: antes = len(json.load(open(ruta, encoding="utf-8"))["productos"])
     except Exception: antes = 0
+    if len(d["productos"]) < 20:
+        print(f"{pais}: solo {len(d['productos'])} productos; no se publica"); return
     if len(d["productos"]) < antes // 2:
         print(f"{pais}: solo {len(d['productos'])} productos (antes {antes}); no lo piso"); return
     json.dump(d, open(ruta, "w"), ensure_ascii=False, indent=1)
     print(f"{PAISES[pais]['nombre']}: {len(d['productos'])} productos ·", {t: sum(1 for p in d['productos'] for o in p['ofertas'] if o['tienda'] == t) for t in d["tiendas"]})
+    return True

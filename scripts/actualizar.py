@@ -385,9 +385,9 @@ def cupones():
     return out
 
 
-def guardar_historial(datos):
+def guardar_historial(datos, nombre="historial.json"):
     """Un punto al día por producto: [fecha, más barato, medio, más caro] entre las ofertas con stock. Alimenta el gráfico de la web."""
-    ruta = os.path.join(RAIZ, "datos", "historial.json")
+    ruta = os.path.join(RAIZ, "datos", nombre)
     try:
         h = json.load(open(ruta))
         if h.get("ejemplo"): h = {}
@@ -407,8 +407,8 @@ def guardar_historial(datos):
 # Tipo de producto como lo escriben en eBay.de / eBay.fr (en inglés casi siempre, a veces en alemán o francés)
 TIPO_EU = {"Caja de sobres": r"booster ?box|display|bo[iî]te de boosters", "Elite Trainer Box": r"elite trainer|\betb\b|top[- ]trainer|coffret dresseur", "Sobre": r"booster(?! ?box)|sobre",
            "Sobre en cartón": r"sleeved|blister booster", "Blíster": r"blister", "Lata": r"\btin\b|pok[eé] ?ball tin|bo[iî]te m[eé]tal", "Bundle": r"bundle",
-           "Colección": r"collection|kollektion|coffret", "Baraja": r"deck|starter|theme deck"}
-IDIOMA_EU = {"EN": r"englisch|english|anglais|\ben\b|\beng\b", "JP": r"japan|japonais|\bjp\b|\bjap\b", "DE": r"deutsch|german|allemand|\bde\b", "FR": r"franz|french|fran[cç]ais|\bfr\b"}
+           "Colección": r"collection|kollektion|coffret|collectie", "Baraja": r"deck|starter|theme deck"}
+IDIOMA_EU = {"EN": r"englisch|english|anglais|\ben\b|\beng\b", "JP": r"japan|japonais|\bjp\b|\bjap\b", "DE": r"deutsch|german|allemand|\bde\b", "FR": r"franz|french|fran[cç]ais|\bfr\b", "NL": r"nederlands|dutch|\bnl\b"}
 
 
 def paises_eu(datos):
@@ -430,7 +430,8 @@ def paises_eu(datos):
                     try: pr, en = round(float(a["precio"]), 2), round(float(a["envio"] or 0), 2)
                     except (TypeError, ValueError): continue
                     eb.setdefault(p["id"], []).append({"tienda": "ebay", "precio": pr, "envio": en, "total": round(pr + en, 2), "url": a["url"], "stock": True, "titulo": t})
-            paises.guardar(RAIZ, pais, paises.datos_pais(datos, pais, eb, paises.nombres_jl(RAIZ, pais, datos)))
+            dp = paises.datos_pais(datos, pais, eb, paises.nombres_jl(RAIZ, pais, datos))
+            if paises.guardar(RAIZ, pais, dp): guardar_historial(dp, f"historial-{pais}.json")   # gráfico de precios de ese país
     except Exception as e:
         print("Alemania/Francia fallan, sigo sin ellos:", e)
 
