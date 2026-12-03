@@ -421,15 +421,18 @@ def paises_eu(datos):
         cand = cand[:150]
         consultas = {f'{"Magic the Gathering" if p["juego"] == "Magic" else p["juego"]} {p["coleccion"]} {re.sub(r"[^a-z ]", " ", TIPO_EU[p["tipo"]].split("|")[0]).strip()}': p for p in cand}
         for pais in paises.PAISES:
-            eb = {}
-            if EBAY_TOK:
-                for a in paises.ebay_buscar(pedir, EBAY_TOK[0], EPN_CAMPID, "cartas", pais, list(consultas), lambda q: q, limite=40):
-                    p, t = consultas[a["q"]], a["titulo"]
-                    if FUERA.search(t) or not re.search(TIPO_EU[p["tipo"]], t, re.I) or not re.search(IDIOMA_EU[p["idioma"]], t, re.I): continue
-                    if que(t, JUEGOS) != p["juego"] or not all(w in norm(t).split() for w in norm(p["coleccion"]).split()): continue
-                    try: pr, en = round(float(a["precio"]), 2), round(float(a["envio"] or 0), 2)
-                    except (TypeError, ValueError): continue
-                    eb.setdefault(p["id"], []).append({"tienda": "ebay", "precio": pr, "envio": en, "total": round(pr + en, 2), "url": a["url"], "stock": True, "titulo": t})
+            def _buscar(pais=pais):
+                eb = {}
+                if EBAY_TOK:
+                    for a in paises.ebay_buscar(pedir, EBAY_TOK[0], EPN_CAMPID, "cartas", pais, list(consultas), lambda q: q, limite=40):
+                        p, t = consultas[a["q"]], a["titulo"]
+                        if FUERA.search(t) or not re.search(TIPO_EU[p["tipo"]], t, re.I) or not re.search(IDIOMA_EU[p["idioma"]], t, re.I): continue
+                        if que(t, JUEGOS) != p["juego"] or not all(w in norm(t).split() for w in norm(p["coleccion"]).split()): continue
+                        try: pr, en = round(float(a["precio"]), 2), round(float(a["envio"] or 0), 2)
+                        except (TypeError, ValueError): continue
+                        eb.setdefault(p["id"], []).append({"tienda": "ebay", "precio": pr, "envio": en, "total": round(pr + en, 2), "url": a["url"], "stock": True, "titulo": t})
+                return eb
+            eb = paises.ebay_guardado(RAIZ, pais, _buscar)
             dp = paises.datos_pais(datos, pais, eb, paises.nombres_jl(RAIZ, pais, datos))
             if paises.guardar(RAIZ, pais, dp): guardar_historial(dp, f"historial-{pais}.json")   # gráfico de precios de ese país
     except Exception as e:
