@@ -30,6 +30,9 @@ jobs:
           for d in game.es juguetilandia.com tcgacademy.es dracotienda.com nipponstore.es tcgfactory.com todohits.com cardzone.es dungeonmarvels.com pokemillon.com zacatrus.es; do
             [ -s "logos/$d.png" ] || curl -sSL --max-time 30 -o "logos/$d.png" "https://www.google.com/s2/favicons?domain=$d&sz=128" || rm -f "logos/$d.png"
           done
+      - name: Copias pequeñas de las fotos (para móviles con mala cobertura)
+        continue-on-error: true
+        run: python3 scripts/miniaturas.py
       - name: Fichas, páginas de tienda y sitemap
         run: python3 scripts/generar.py --aqui cartas --sin-ejemplo
       - name: Guardar
