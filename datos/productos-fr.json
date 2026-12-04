@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T08:28:46+00:00",
+ "actualizado": "2026-12-04T20:00:24+00:00",
  "pais": "fr",
  "tiendas": {
   "ebay": {
@@ -1032,29 +1032,6 @@
    "u": "/fr/producto/pokemon-caja-de-sobres-celebracion-aniversario-ultrapremium-espeon-ex/"
   },
   {
-   "id": "Pokémon|Caja de sobres|celebracion aniversario ultrapremium umbreon ex|?",
-   "juego": "Pokémon",
-   "tipo": "Caja de sobres",
-   "coleccion": "Celebración Aniversario Ultrapremium Umbreon EX",
-   "idioma": "",
-   "nombre": "Pokémon TCG Celebración 30 Aniversario Caja Colección Ultrapremium Umbreon EX",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999989554g00.jpg",
-   "sobres": 36,
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 399.99,
-     "envio": 0.0,
-     "total": 399.99,
-     "url": "https://www.juguetilandia.fr/produit/x-138742.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Pokémon TCG Celebración 30 Aniversario Caja Colección Ultrapremium Umbreon EX",
-   "u": "/fr/producto/pokemon-caja-de-sobres-celebracion-aniversario-ultrapremium-umbreon-ex/"
-  },
-  {
    "id": "Pokémon|Lata|celebracion aniversario 2|?",
    "juego": "Pokémon",
    "tipo": "Lata",
@@ -1886,6 +1863,46 @@
    "u": "/fr/producto/pokemon-sobre-ninja-spinner-jp/"
   },
   {
+   "id": "Magic|Bundle|marvel super heroes|EN",
+   "juego": "Magic",
+   "tipo": "Bundle",
+   "coleccion": "Marvel Super Heroes",
+   "idioma": "EN",
+   "nombre": "Magic The Gathering - Marvel Super Heroes - Bundle (Inglés)",
+   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE4MTExfGltYWdlL2pwZWd8YUdVekwyaGhaUzh5T1RVNU1qSTJORFUwTURFNU1BfGE3N2E0YmMzOWZmYThiZjgwNWI0ZGU2MDI3Yzk3YmY5MjAxNzM0MGI4ZTE1MDQ2N2QwNWRlYmUxOWUxMGZlMDc",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 69.9,
+     "envio": 6.9,
+     "total": 76.8,
+     "url": "https://www.ebay.fr/itm/298402251076?_skw=Magic+the+Gathering+Marvel+Super+Heroes+bundle&hash=item457a290144%3Ag%3A-PIAAeSwhi5qKUYI&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "Magic: The Gathering - Bundle Marvel Super Heroes - FR - en stock"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 80.99,
+     "envio": 0.0,
+     "total": 80.99,
+     "url": "https://www.ebay.fr/itm/307161235542?_skw=Magic+the+Gathering+Marvel+Super+Heroes+bundle&hash=item47843c8056%3Ag%3A%7EtgAAeSwS7Zqmd0Z&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "Magic The Gathering Marvel Super Heroes Bundle Wizards Of The Version Anglaise"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 94.99,
+     "envio": 7.9,
+     "total": 102.89,
+     "url": "https://www.ebay.fr/itm/307231675949?_skw=Magic+the+Gathering+Marvel+Super+Heroes+bundle&hash=item47886f562d%3Ag%3AF94AAeSwWiJrEk71&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "Magic the Gathering Marvel Super Heroes Bundle *ANGLAIS*"
+    }
+   ],
+   "u": "/fr/producto/magic-bundle-marvel-super-heroes-en/"
+  },
+  {
    "id": "Magic|Caja de sobres|the hobbit magic the gathering|ES",
    "juego": "Magic",
    "tipo": "Caja de sobres",
@@ -1937,28 +1954,6 @@
     }
    ],
    "u": "/fr/producto/one-piece-caja-de-sobres-op18-jp/"
-  },
-  {
-   "id": "One Piece|Caja de sobres|eb04|JP",
-   "juego": "One Piece",
-   "tipo": "Caja de sobres",
-   "coleccion": "Egghead Crisis EB04",
-   "idioma": "JP",
-   "nombre": "Caja One Piece Egghead Crisis EB04 - Japones",
-   "img": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/caja-de-sobres-one-piece-tcg-eb04-japones_0d9db6e7-4ba6-4537-87f8-4c3e567179fb.png?v=1770200533",
-   "sobres": 36,
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 119.95,
-     "envio": 4.9,
-     "total": 124.85,
-     "url": "https://www.ebay.fr/itm/298674502503?_skw=One+Piece+Egghead+Crisis+EB04+booster++box&hash=item458a633b67%3Ag%3A2a0AAeSwXS5qqEfo&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "One Piece Booster Box – Egghead Crisis – EB04 – Japanese"
-    }
-   ],
-   "u": "/fr/producto/one-piece-caja-de-sobres-eb04-jp/"
   },
   {
    "id": "One Piece|Caja de sobres|op17|JP",
@@ -2078,46 +2073,6 @@
     }
    ],
    "u": "/fr/producto/digimon-caja-de-sobres-ex-12-digital-world-shambala/"
-  },
-  {
-   "id": "Magic|Bundle|marvel super heroes|EN",
-   "juego": "Magic",
-   "tipo": "Bundle",
-   "coleccion": "Marvel Super Heroes",
-   "idioma": "EN",
-   "nombre": "Magic The Gathering - Marvel Super Heroes - Bundle (Inglés)",
-   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE4MTExfGltYWdlL2pwZWd8YUdVekwyaGhaUzh5T1RVNU1qSTJORFUwTURFNU1BfGE3N2E0YmMzOWZmYThiZjgwNWI0ZGU2MDI3Yzk3YmY5MjAxNzM0MGI4ZTE1MDQ2N2QwNWRlYmUxOWUxMGZlMDc",
-   "sobres": null,
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 69.9,
-     "envio": 6.9,
-     "total": 76.8,
-     "url": "https://www.ebay.fr/itm/298402251076?_skw=Magic+the+Gathering+Marvel+Super+Heroes+bundle&hash=item457a290144%3Ag%3A-PIAAeSwhi5qKUYI&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Magic: The Gathering - Bundle Marvel Super Heroes - FR - en stock"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 80.99,
-     "envio": 0.0,
-     "total": 80.99,
-     "url": "https://www.ebay.fr/itm/307161235542?_skw=Magic+the+Gathering+Marvel+Super+Heroes+bundle&hash=item47843c8056%3Ag%3A%7EtgAAeSwS7Zqmd0Z&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Magic The Gathering Marvel Super Heroes Bundle Wizards Of The Version Anglaise"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 94.99,
-     "envio": 7.9,
-     "total": 102.89,
-     "url": "https://www.ebay.fr/itm/307231675949?_skw=Magic+the+Gathering+Marvel+Super+Heroes+bundle&hash=item47886f562d%3Ag%3AF94AAeSwWiJrEk71&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Magic the Gathering Marvel Super Heroes Bundle *ANGLAIS*"
-    }
-   ],
-   "u": "/fr/producto/magic-bundle-marvel-super-heroes-en/"
   },
   {
    "id": "One Piece|Sobre|op15|?",
@@ -2473,6 +2428,28 @@
    "u": "/fr/producto/magic-bundle-secrets-of-strixhaven-fat/"
   },
   {
+   "id": "One Piece|Caja de sobres|eb04|JP",
+   "juego": "One Piece",
+   "tipo": "Caja de sobres",
+   "coleccion": "Egghead Crisis EB04",
+   "idioma": "JP",
+   "nombre": "Caja One Piece Egghead Crisis EB04 - Japones",
+   "img": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/caja-de-sobres-one-piece-tcg-eb04-japones_0d9db6e7-4ba6-4537-87f8-4c3e567179fb.png?v=1770200533",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 119.95,
+     "envio": 4.9,
+     "total": 124.85,
+     "url": "https://www.ebay.fr/itm/298674502503?_skw=One+Piece+Egghead+Crisis+EB04+booster++box&hash=item458a633b67%3Ag%3A2a0AAeSwXS5qqEfo&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "One Piece Booster Box – Egghead Crisis – EB04 – Japanese"
+    }
+   ],
+   "u": "/fr/producto/one-piece-caja-de-sobres-eb04-jp/"
+  },
+  {
    "id": "One Piece|Caja de sobres|eb05|JP",
    "juego": "One Piece",
    "tipo": "Caja de sobres",
@@ -2652,28 +2629,6 @@
     }
    ],
    "u": "/fr/producto/lorcana-caja-de-sobres-hyperia-city-jp/"
-  },
-  {
-   "id": "Magic|Caja de sobres|magic theros magic: the gathering|EN",
-   "juego": "Magic",
-   "tipo": "Caja de sobres",
-   "coleccion": "Magic Theros Magic: The Gathering",
-   "idioma": "EN",
-   "nombre": "Caja de sobres Magic Theros Magic: The Gathering Magic (EN)",
-   "img": "https://i.ebayimg.com/images/g/9NoAAeSwNN9ozT1o/s-l500.jpg",
-   "sobres": 36,
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 399.0,
-     "envio": 19.9,
-     "total": 418.9,
-     "url": "https://www.ebay.fr/itm/366701661452?_skw=Magic+the+Gathering+Magic+Theros+Magic%3A+The+Gathering+booster++box&hash=item55611f4d0c%3Ag%3A9NoAAeSwNN9ozT1o&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "MTG Magic The Gathering Theros Beyond Death Collector Display Anglais"
-    }
-   ],
-   "u": "/fr/producto/magic-caja-de-sobres-magic-theros-magic-the-gathering-en/"
   },
   {
    "id": "Lorcana|Caja de sobres|rise of the floodborn|EN",
@@ -3524,6 +3479,28 @@
    "u": "/fr/producto/one-piece-sobre-tournament-2026-vol-3/"
   },
   {
+   "id": "One Piece|Caja de sobres|by netflix|?",
+   "juego": "One Piece",
+   "tipo": "Caja de sobres",
+   "coleccion": "by Netflix",
+   "idioma": "",
+   "nombre": "One Piece | Booster Box 30 Sobres de One Piece by Netflix",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/one-piece-booster-box-30-sobres-de-one-piece-by-netflix.png?v=1788134767",
+   "sobres": 30,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 29.9,
+     "envio": 11.95,
+     "total": 41.85,
+     "url": "https://www.pokemillon.com/products/one-piece-booster-box-30-sobres-de-one-piece-by-netflix?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/fr/producto/one-piece-caja-de-sobres-by-netflix/"
+  },
+  {
    "id": "One Piece|Caja de sobres|op06|?",
    "juego": "One Piece",
    "tipo": "Caja de sobres",
@@ -3975,9 +3952,9 @@
    "ofertas": [
     {
      "tienda": "pokemillon",
-     "precio": 57.9,
+     "precio": 64.9,
      "envio": 11.95,
-     "total": 69.85,
+     "total": 76.85,
      "url": "https://www.pokemillon.com/products/yu-gi-oh-booster-box-24-sobres-glorious-victors?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
      "stock": true,
      "titulo": null
