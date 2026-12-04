@@ -40,7 +40,7 @@ DESC_TIENDA = {
   "gatetogames": ("Gate to the Games", "Tienda alemana de cartas coleccionables con mucho producto sellado de Pokémon, Magic, Lorcana y One Piece. Envía a España; sus precios llegan a Pillao desde sus fichas de producto, con el envío sumado según el tamaño."),
   "ultrajeux": ("UltraJeux", "Tienda francesa de cartas coleccionables y juegos. Envía a toda Europa; sus precios llegan a Pillao desde sus fichas de producto."),
   "zacatrus": ("Zacatrus", "Tienda española de juegos de mesa y cartas. Sus precios llegan a Pillao desde sus fichas de producto."),
-  "juguetilandia": ("Juguetilandia", "Juguetería online española con mucho catálogo de LEGO. Sus precios llegan a Pillao desde sus fichas de producto."),
+  "juguetilandia": ("Juguetilandia", "Juguetería online española con sobres, cajas y blísteres de cartas coleccionables. Sus precios llegan a Pillao desde sus fichas de producto."),
   "ebay": ("eBay", "Mercado online donde venden tanto tiendas como particulares. En Pillao marcamos esas ofertas como «Particular o tienda» y sumamos el envío al precio para que la comparación sea justa."),
 }
 
@@ -64,7 +64,7 @@ INFO_TIENDA = {
   "gatetogames": (["Mucho producto sellado en alemán e inglés", "Envía a España y al resto de Europa"], ["Envío desde Alemania: tarda unos días más"]),
   "ultrajeux": (["Mucho producto sellado en francés", "Envía a toda Europa"], ["Envío desde Francia: el coste se ve al pagar"]),
   "zacatrus": (["Tienda española muy conocida"], ["El envío se paga aparte"]),
-  "juguetilandia": (["Mucho catálogo de LEGO y juguetes"], ["El envío se paga aparte"]),
+  "juguetilandia": (["Juguetería grande con producto de Pokémon y Dragon Ball"], ["El envío se paga aparte"]),
   "lego": (["Tienda oficial: todos los sets y exclusivos", "Puntos LEGO Insiders en cada compra"], ["Casi siempre al precio oficial, sin descuento"]),
 }
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
@@ -182,7 +182,8 @@ def pie(c, tiendas, script=True):
                 + (f'<p>{esc(desc)}</p>' if desc else "") + ('<ul class="si">' + "".join(f"<li>{esc(x)}</li>" for x in si) + "</ul>" if si else "")
                 + ('<ul class="no">' + "".join(f"<li>{esc(x)}</li>" for x in no) + "</ul>" if no else "") + cu
                 + f'<div class="ti-pie"><span>{f"{n:,}".replace(",", ".") + " " + c["plural"] + " ahora" if n else ""}</span><a href="/tienda/{t}/">Ver {c["plural"]} →</a></div></li>')
-    lista = "".join(tarjeta(t) for t in tiendas)
+    # solo las tiendas que tienen algún producto ahora mismo (una tienda sin productos no se enseña)
+    lista = "".join(tarjeta(t) for t in tiendas if not EXTRA["conteo"] or EXTRA["conteo"].get(t, 0) > 0)
     otras = [k for k in ("juegos", "bloques", "cartas") if k != c["sitio"]]
     que = "de LEGO" if c["sitio"] == "bloques" else "de cartas"
     redes = (f'<a class="pie-tg" href="/chollos/"><span class="pie-tg-ico pie-fuego" aria-hidden="true">🔥</span><span><b>Chollos</b>Los mejores chollos {que} de hoy, por precio y por tienda.</span><span class="pie-tg-btn">Ver →</span></a>'
