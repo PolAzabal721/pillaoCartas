@@ -61,7 +61,7 @@ T = {
   bar_sub="De goedkoopste van vandaag", of_sub="Minstens 15 % onder de officiële prijs", desde="vanaf {d}", migas="Kruimelpad"),
 }
 CUERPO = {"de": {"sets": "LEGO-Sets", "productos": "Sammelkarten"}, "fr": {"sets": "Sets LEGO", "productos": "Cartes à collectionner"}, "nl": {"sets": "LEGO-sets", "productos": "Verzamelkaarten"}}
-LOGOS_T = {"lego": "lego.com", "ebay": "ebay.com", "juguetilandia": "juguetilandia.com", "tcgacademy": "tcgacademy.es", "pokemillon": "pokemillon.com", "cardzone": "cardzone.es"}
+LOGOS_T = {"lego": "lego.com", "ebay": "ebay.com", "juguetilandia": "juguetilandia.com", "gatetogames": "gate-to-the-games.de", "ultrajeux": "ultrajeux.com", "tcgacademy": "tcgacademy.es", "pokemillon": "pokemillon.com", "cardzone": "cardzone.es"}
 
 
 def generar(c, o, pais, prods, tiendas, FS, cartas, cabecera, pie, mejor, esc, eur, HOY, slug=None):

@@ -27,7 +27,7 @@ jobs:
       - name: Logos de tiendas que falten
         continue-on-error: true
         run: |
-          for d in game.es juguetilandia.com tcgacademy.es dracotienda.com nipponstore.es tcgfactory.com todohits.com cardzone.es dungeonmarvels.com pokemillon.com zacatrus.es; do
+          for d in game.es juguetilandia.com tcgacademy.es dracotienda.com nipponstore.es tcgfactory.com todohits.com cardzone.es dungeonmarvels.com pokemillon.com zacatrus.es gate-to-the-games.de ultrajeux.com; do
             [ -s "logos/$d.png" ] || curl -sSL --max-time 30 -o "logos/$d.png" "https://www.google.com/s2/favicons?domain=$d&sz=128" || rm -f "logos/$d.png"
           done
       - name: Copias pequeñas de las fotos (para móviles con mala cobertura)

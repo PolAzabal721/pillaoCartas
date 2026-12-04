@@ -14,8 +14,11 @@ def _get(url, tiempo=90):
         try:
             cab = {**NAV, "Accept": "*/*"} if re.search(r"\.xml(\.gz)?($|\?)", url) else NAV  # GAME da 406 a los mapas si se pide HTML
             with urllib.request.urlopen(urllib.request.Request(url, headers=cab), timeout=tiempo) as r:
-                b = r.read()
-            return (gzip.decompress(b) if b[:2] == b"\x1f\x8b" else b).decode("utf-8", "replace")
+                b = r.read(); ct = r.headers.get("Content-Type") or ""
+            b = gzip.decompress(b) if b[:2] == b"\x1f\x8b" else b
+            m = re.search(r"charset=([\w-]+)", ct) or re.search(rb'<meta[^>]+charset=["\']?([\w-]+)', b[:3000])
+            cs = (m.group(1).decode() if isinstance(m.group(1), bytes) else m.group(1)).lower() if m else "utf-8"
+            return b.decode("cp1252" if cs in ("iso-8859-1", "latin-1", "latin1", "windows-1252") else "utf-8", "replace")  # UltraJeux va en latin-1
         except urllib.error.HTTPError as e:
             if e.code == 468:  # Dungeon Marvels responde 468 pero con la ficha entera
                 b = e.read(); return (gzip.decompress(b) if b[:2] == b"\x1f\x8b" else b).decode("utf-8", "replace")
@@ -47,6 +50,13 @@ def _producto(h):
                 if isinstance(v, dict): return {**x, "offers": v.get("offers"), "gtin13": v.get("gtin13") or v.get("gtin"), "image": x.get("image") or v.get("image")}
     # Sin JSON-LD: microdatos y etiquetas Open Graph (PrestaShop y otros)
     pr = re.search(r'itemprop="price"[^>]*content="([\d.,]+)"', h) or re.search(r'property="product:price:amount"[^>]*content="([\d.,]+)"', h)
+    if not pr:  # JTL-Shop (Gate to the Games): «<div class="price …"><span> 1.179,99 € </span>», sin datos estructurados
+        g = re.search(r'class="price d-inline-block[^"]*">\s*<span>\s*([\d.]+,\d{2})\s*(?:€|&euro;)', h)
+        if g:
+            st = re.search(r'class="delivery-status"[\s\S]{0,600}?class="status status-(\d)', h)
+            nom = re.search(r'property="og:title"[^>]*content="([^"]+)"', h); img = re.search(r'property="og:image"[^>]*content="([^"]+)"', h)
+            if nom: return {"name": nom.group(1), "image": img.group(1) if img else None, "offers": {"price": g.group(1).replace(".", "").replace(",", "."), "priceCurrency": "EUR",
+                            "availability": "OutOfStock" if (st and st.group(1) == "0") else "InStock"}}
     nom = re.search(r'property="og:title"[^>]*content="([^"]+)"', h) or re.search(r"<h1[^>]*>([^<]+)</h1>", h)
     if pr and nom:
         img = re.search(r'property="og:image"[^>]*content="([^"]+)"', h)
@@ -65,7 +75,9 @@ def _fila(tienda, url, p):
     img = p.get("image"); img = (img[0] if isinstance(img, list) and img else img)
     if isinstance(img, dict): img = img.get("url")
     disp = str(of.get("availability") or "")
-    return {"tienda": tienda, "nombre": html.unescape(str(p.get("name") or "")).strip(), "precio": precio, "url": url, "img": img,
+    nombre = html.unescape(str(p.get("name") or "")).strip()
+    nombre = re.sub(r"\s+kaufen$|\s+-\s+Cartes [àa] Collectionner\s+-\s+UltraJeux$|\s+-\s+UltraJeux$", "", nombre)
+    return {"tienda": tienda, "nombre": nombre, "precio": precio, "url": url, "img": img,
             "ean": p.get("gtin13") or p.get("gtin") or p.get("ean"), "stock": "1" if re.search(r"InStock|PreOrder|LimitedAvailability", disp, re.I) else "0",
             "envio": None, "cat": "web", "mpn": str(p.get("mpn") or p.get("sku") or "")}
 
@@ -86,9 +98,29 @@ def _shopify(p):
             "offers": {"price": round(v["price"] / 100, 2), "priceCurrency": "EUR", "availability": "InStock" if v.get("available") else "OutOfStock"}}
 
 
+def urls_ultrajeux():
+    """UltraJeux (Francia) no tiene mapa del sitio: se recorren sus categorías de producto sellado de cartas
+    (cat-1-<juego>-<tipo>: boîtes, boosters, ETB, coffrets, tins, decks…) página a página."""
+    TIPOS_OK = {"10", "15", "74", "76", "379", "431", "469", "470", "488", "505", "511", "512", "513", "522", "523", "533"}
+    base = "https://www.ultrajeux.com/"
+    h = _get(base + "cat-1-cartes-a-collectionner.html")
+    pares = sorted({(j, t) for j, t in re.findall(r'cat-1-(\d+)-(\d+)-[a-z0-9-]+\.html', h) if t in TIPOS_OK})
+    urls = []
+    for j, t in pares:
+        pag, total = 1, 1
+        while pag <= total and pag <= 40:
+            try: x = _get(f"{base}cat.php?cat=1&jeu={j}&type={t}&page={pag}")
+            except Exception as e: print("ultrajeux:", j, t, pag, e); break
+            urls += [u if u.startswith("http") else base + u.lstrip("/") for u in re.findall(r'href="((?:https://www\.ultrajeux\.com/)?/?produit-\d+-[^"]+\.html)"', x)]
+            total = max([int(n) for n in re.findall(r"cat\.php\?cat=1&(?:amp;)?jeu=\d+&(?:amp;)?type=\d+&(?:amp;)?page=(\d+)", x)] + [1]); pag += 1
+            time.sleep(0.6)
+    print(f"ultrajeux: {len(pares)} categorías de producto sellado")
+    return list(dict.fromkeys(urls))
+
+
 def leer_tienda(tienda, sitemaps, filtro, pausa=1.0, maximo=3000):
     """Fichas de una tienda: URLs de sus sitemaps que pasan `filtro(url)`, una a una."""
-    urls = []
+    urls = urls_ultrajeux() if tienda == "ultrajeux" else []
     for s in sitemaps:
         try:
             x = _get(s, 180)

@@ -37,6 +37,8 @@ DESC_TIENDA = {
   "elcorteingles": ("El Corte Inglés", "Grandes almacenes españoles con tienda online. Sus precios llegan a Pillao desde sus fichas de producto."),
   "dungeonmarvels": ("Dungeon Marvels", "Tienda española de juegos de mesa, rol y cartas coleccionables. Sus precios llegan a Pillao desde sus fichas de producto."),
   "pokemillon": ("Pokemillon", "Tienda española especializada en cartas Pokémon. Sus precios llegan a Pillao desde sus fichas de producto."),
+  "gatetogames": ("Gate to the Games", "Tienda alemana de cartas coleccionables con mucho producto sellado de Pokémon, Magic, Lorcana y One Piece. Envía a España; sus precios llegan a Pillao desde sus fichas de producto, con el envío sumado según el tamaño."),
+  "ultrajeux": ("UltraJeux", "Tienda francesa de cartas coleccionables y juegos. Envía a toda Europa; sus precios llegan a Pillao desde sus fichas de producto."),
   "zacatrus": ("Zacatrus", "Tienda española de juegos de mesa y cartas. Sus precios llegan a Pillao desde sus fichas de producto."),
   "juguetilandia": ("Juguetilandia", "Juguetería online española con mucho catálogo de LEGO. Sus precios llegan a Pillao desde sus fichas de producto."),
   "ebay": ("eBay", "Mercado online donde venden tanto tiendas como particulares. En Pillao marcamos esas ofertas como «Particular o tienda» y sumamos el envío al precio para que la comparación sea justa."),
@@ -59,6 +61,8 @@ INFO_TIENDA = {
   "elcorteingles": (["Grandes almacenes con tiendas por toda España", "Recogida en tienda"], ["El envío se paga aparte"]),
   "dungeonmarvels": (["Mucho producto sellado en castellano"], ["El envío se paga aparte"]),
   "pokemillon": (["Especialistas en Pokémon, también en japonés"], ["El envío se paga aparte"]),
+  "gatetogames": (["Mucho producto sellado en alemán e inglés", "Envía a España y al resto de Europa"], ["Envío desde Alemania: tarda unos días más"]),
+  "ultrajeux": (["Mucho producto sellado en francés", "Envía a toda Europa"], ["Envío desde Francia: el coste se ve al pagar"]),
   "zacatrus": (["Tienda española muy conocida"], ["El envío se paga aparte"]),
   "juguetilandia": (["Mucho catálogo de LEGO y juguetes"], ["El envío se paga aparte"]),
   "lego": (["Tienda oficial: todos los sets y exclusivos", "Puntos LEGO Insiders en cada compra"], ["Casi siempre al precio oficial, sin descuento"]),
@@ -156,7 +160,7 @@ TELEGRAM = '<a class="pie-tg" href="https://t.me/pillaocartas" target="_blank" r
 # TikTok: con el enlace vacío el botón queda oculto (hidden) hasta que exista la cuenta
 TIKTOK = '<a class="pie-tg" href="#" target="_blank" rel="noopener" aria-label="TikTok: @pillao_cartas" title="TikTok: @pillao_cartas" hidden><svg class="pie-tg-ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg><span><b>TikTok: @pillao_cartas</b>Vídeos de los mejores chollos y novedades de cartas coleccionables, cada día.</span><span class="pie-tg-btn">Seguir →</span></a>'
 def pie(c, tiendas, script=True):
-    LOGOS_T = {"lego": "lego.com", "miravia": "miravia.es", "toysrus": "toysrus.es", "todoconsolas": "todoconsolas.com", "ebay": "ebay.com", "mediamarkt": "mediamarkt.es", "game": "game.es", "juguetilandia": "juguetilandia.com", "tcgacademy": "tcgacademy.es", "dracotienda": "dracotienda.com", "nipponstore": "nipponstore.es", "tcgfactory": "tcgfactory.com", "todohits": "todohits.com", "cardzone": "cardzone.es", "dungeonmarvels": "dungeonmarvels.com", "pokemillon": "pokemillon.com", "zacatrus": "zacatrus.es", "elcorteingles": "elcorteingles.es"}
+    LOGOS_T = {"lego": "lego.com", "miravia": "miravia.es", "toysrus": "toysrus.es", "todoconsolas": "todoconsolas.com", "ebay": "ebay.com", "mediamarkt": "mediamarkt.es", "game": "game.es", "juguetilandia": "juguetilandia.com", "gatetogames": "gate-to-the-games.de", "ultrajeux": "ultrajeux.com", "tcgacademy": "tcgacademy.es", "dracotienda": "dracotienda.com", "nipponstore": "nipponstore.es", "tcgfactory": "tcgfactory.com", "todohits": "todohits.com", "cardzone": "cardzone.es", "dungeonmarvels": "dungeonmarvels.com", "pokemillon": "pokemillon.com", "zacatrus": "zacatrus.es", "elcorteingles": "elcorteingles.es"}
     def logo_tienda(t, nom):
         d = LOGOS_T.get(t)
         if d and os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "logos", d + ".png")):

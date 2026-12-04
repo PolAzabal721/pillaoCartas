@@ -16,11 +16,15 @@ PAISES = {
 }
 
 
-def envio(tienda, precio, tipo=None):
+def envio(tienda, precio, tipo=None, pais=None):
     """Envío a Alemania/Francia de cada tienda que envía allí (None = no envía)."""
     if tienda == "juguetilandia": return 0.0 if precio >= 90 else 9.99
     if tienda == "tcgacademy": return 5.99 if tipo in ("Sobre", "Sobre en cartón") and precio <= 20 else 16.95
     if tienda == "pokemillon": return 11.95
+    if tienda == "gatetogames":  # Alemania: su envío nacional; resto de la UE: zona 2 (página de envíos de la tienda)
+        peq = tipo in ("Blíster", "Sobre en cartón", "Baraja", "Lata")
+        if pais == "de": return 2.19 if tipo == "Sobre" else 3.79 if peq else 6.49
+        return 2.89 if tipo == "Sobre" else 5.89 if peq else 14.90
     return None
 
 
@@ -117,7 +121,7 @@ def datos_pais(datos, pais, ebay_por_producto, nombres=None):
         ofs = []
         for o in p["ofertas"]:
             if o["tienda"] == "ebay": continue
-            e = envio(o["tienda"], o["precio"], p.get("tipo"))
+            e = envio(o["tienda"], o["precio"], p.get("tipo"), pais)
             u = url_pais(o["tienda"], o.get("url"), pais)
             if e is None or not u: continue
             mj = re.search(r"-(\d+)\.htm", u) if o["tienda"] == "juguetilandia" else None

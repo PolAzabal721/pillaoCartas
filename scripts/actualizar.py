@@ -24,17 +24,18 @@ TIENDAS = {"todoconsolas": {"nombre": "Todo Consolas", "afiliado": True}, "media
            "todohits": {"nombre": "Todo Hits", "afiliado": False}, "cardzone": {"nombre": "CardZone", "afiliado": False},
            "pokemillon": {"nombre": "Pokemillon", "afiliado": False},
            "zacatrus": {"nombre": "Zacatrus", "afiliado": False},
-           "juguetilandia": {"nombre": "Juguetilandia", "afiliado": False}}
+           "juguetilandia": {"nombre": "Juguetilandia", "afiliado": False},
+           "gatetogames": {"nombre": "Gate to the Games", "afiliado": False}, "ultrajeux": {"nombre": "UltraJeux", "afiliado": False}}
 JUEGOS = [("Pokémon", r"pok[eé]mon"), ("One Piece", r"one piece"), ("Lorcana", r"lorcana"), ("Magic", r"magic:? the gathering|\bmtg\b"),
           ("Yu-Gi-Oh!", r"yu-?gi-?oh"), ("Dragon Ball", r"dragon ball"), ("Digimon", r"digimon")]
 TIPOS = [("Colección", r"\bex box\b|premium collection|illustration box|gift set|illumineer'?s trove|collector chest|surprise box"),
-         ("Elite Trainer Box", r"\b(etb|elite trainer)\b|entrenador [eé]lite"), ("Caja de sobres", r"\b(caja|booster box|display)\b|\b(1\d|2\d|3[0-6]) sobres\b"), ("Blíster", r"\bbl[ií]ster\b"),
-         ("Lata", r"\b(lata|latas|minilata|tins?)\b"), ("Bundle", r"\bbundle\b"), ("Colección", r"\bcolecci[oó]n\b|\bcollection\b"),
+         ("Elite Trainer Box", r"\b(etb|elite trainer)\b|entrenador [eé]lite|dresseur d.[ée]lite|top[- ]?trainer[- ]?box"), ("Caja de sobres", r"\b(caja|booster box|display)\b|\b(1\d|2\d|3[0-6]) sobres\b"), ("Blíster", r"\bbl[ií]ster\b"),
+         ("Lata", r"\b(lata|latas|minilata|tins?|pok[eé]box)\b"), ("Bundle", r"\bbundle\b"), ("Colección", r"\bcolecci[oó]n\b|\bcollection\b|\bcoffret\b|\bkollektion\b"),
          ("Baraja", r"\b(baraja|mazo|deck|starter)\b"), ("Sobre en cartón", r"\bcart[oó]n\b|sleeved|blister booster"), ("Sobre", r"\bsobres?\b|\bbooster\b|double pack")]
 FUERA = re.compile(r"manga|papeler|mochila|estuche escolar|dvd|blu-?ray|pel[ií]cula|steelbook|portafolio|portfolio|archivador|carpeta|fundas?|porta ?mazo|tapete|alfombrilla|"
                    r"rat[oó]n|auricular|figura|peluche|camiseta|taza|cromos|panini|pulsera|reacondicionado|abiert|doble|lote|\bpack de\b|\b\d+ ?x\b|&|opened|proxy|replica|r[eé]plica|custom|cartas? suelta|single|\bpsa\b|\bbgs\b|\bcgc\b|graded|gradead|\b\d{1,3}/\d{2,3}\b|full art|alt art|secret rare|\bholo\b|reverse|promo\b", re.I)
-IDIOMA = [("ES", r"\(es\)|espa[nñ]ol|castellano|spanish|\bspa\b"), ("EN", r"\(en\)|ingl[eé]s|english|\beng?\b|importaci[oó]n uk"), ("JP", r"japon[eé]s|japonesa|japanese|\bjp\b|\bjap\b"),
-          ("LAT", r"\(lat\)|latam"), ("IT", r"\bita\b|italiano"), ("FR", r"franc[eé]s|french|\bfr\b"), ("DE", r"alem[aá]n|german|deutsch|\(de\)"),
+IDIOMA = [("ES", r"\(es\)|espa[nñ]ol|castellano|spanish|\bspa\b"), ("EN", r"\(en\)|ingl[eé]s|english|englisch|anglais|\beng?\b|importaci[oó]n uk"), ("JP", r"japon[eé]s|japonesa|japanese|\bjp\b|\bjap\b"),
+          ("LAT", r"\(lat\)|latam"), ("IT", r"\bita\b|italiano"), ("FR", r"franc[eé]s|fran[çc]ais|french|\bfr\b"), ("DE", r"alem[aá]n|german|deutsch|\(de\)"),
           ("KO", r"coreano|korean|\bkor\b|\bkr\b"), ("ZH", r"chino|chinese|simplificado|tradicional|\bchn\b")]
 
 
@@ -62,7 +63,7 @@ def sellado(nombre):
 # («Scarlet & Violet», «Pack de 3 sobres», «Manga Booster» o «Double Pack» son productos buenos)
 FUERA_WEB = re.compile(r"papeler|mochila|estuche escolar|dvd|blu-?ray|pel[ií]cula|steelbook|portafolio|portfolio|archivador|carpeta|fundas?|porta ?mazo|tapete|playmat|alfombrilla|"
                        r"rat[oó]n|auricular|figura|funko|peluche|camiseta|taza|cromos|panini|pulsera|reacondicionado|abiert|lote|opened|proxy|r[eé]plica|custom|cartas? suelta|single|"
-                       r"\bpsa\b|\bbgs\b|\bcgc\b|graded|binder|[aá]lbum|holder|dados|monopoly|c[oó]digo descargable|nintendo switch|\bswitch\b|expansion pass|puzzle|protector|metacrilato|embalaje da[nñ]ado|caja de mazo|deck ?box", re.I)
+                       r"\bpsa\b|\bbgs\b|\bcgc\b|graded|binder|[aá]lbum|holder|dados|monopoly|c[oó]digo descargable|nintendo switch|\bswitch\b|expansion pass|puzzle|protector|metacrilato|embalaje da[nñ]ado|caja de mazo|deck ?box|gemischte|einzelkarte|sparset|prot[èe]ge|classeur|tapis|sleeves?|h[üu]llen?|spielmatte|ordner", re.I)
 JUEGO_URL = [("Magic", r"magic"), ("Pokémon", r"pokemon"), ("Lorcana", r"lorcana"), ("One Piece", r"one-piece"), ("Dragon Ball", r"dragon-ball"),
              ("Yu-Gi-Oh!", r"yu-?gi-?oh"), ("Digimon", r"digimon")]
 
@@ -75,6 +76,13 @@ def sellado_web(x):
         if not j: return False
         x["nombre"] = n = f"{n} {'Magic: The Gathering' if j == 'Magic' else j}"
     return bool(que(n, TIPOS)) and not FUERA_WEB.search(n)
+
+
+def envio_gttg(tipo, pais):
+    """Envío de Gate to the Games según el peso (su página de envíos): sobre suelto, cosas pequeñas o cajas grandes."""
+    peq = tipo in ("Blíster", "Sobre en cartón", "Baraja", "Lata")
+    if pais == "de": return 2.19 if tipo == "Sobre" else 3.79 if peq else 6.49
+    return 2.89 if tipo == "Sobre" else 5.89 if peq else 14.90   # resto de la UE (España, Francia, Países Bajos…)
 
 
 def descargar():
@@ -156,10 +164,18 @@ def descargar():
              lambda u: "juguetilandia.com/producto/" in u and bool(CARTA.search(u)) and bool(re.search(r"sobre|caja|lata|blister|baraja|booster|coleccion|etb", u, re.I))),
             ("pokemillon", ["https://www.pokemillon.com/sitemap.xml"],
              lambda u: "/products/" in u and bool(re.search(r"sobre|caja|lata|blister|etb|elite|booster|display|coleccion|bundle|tin", u, re.I))),
+            # Alemania y Francia (sin afiliado): Gate to the Games desde su mapa (solo producto sellado, nada de cartas sueltas);
+            # UltraJeux no tiene mapa: se recorren sus categorías de producto sellado (tiendas_web.urls_ultrajeux)
+            ("gatetogames", ["https://www.gate-to-the-games.de/sitemap_index.xml"],
+             lambda u: bool(re.search(r"pokemon|magic|lorcana|one-piece|yu-?gi-?oh|dragon-ball|digimon", u, re.I)) and not re.search(r"einzelkarte|-karte$|gemischte|sparset|huellen|sleeves|deck-?box|playmat|spielmatte|ordner|album", u, re.I)
+                       and bool(re.search(r"display|booster|top-trainer|trainer-box|tin|blister|bundle|kollektion|collection|box|starter|deck", u, re.I))),
+            ("ultrajeux", [], None),
             ("zacatrus", ["https://zacatrus.es/media/sitemap.xml"],
              lambda u: u.endswith(".html") and bool(CARTA.search(u)) and bool(re.search(r"sobre|booster|caja|display|baraja|mazo|deck|lata|blister|etb|bundle|coleccion", u, re.I))),
         ])
         n0 = len(filas); filas += [x for x in web if sellado_web(x)]
+        for x in filas[n0:]:
+            if x["tienda"] == "gatetogames": x["envio"] = envio_gttg(que(x["nombre"], TIPOS), "es")
         for t in ("todohits", "cardzone", "tcgacademy"):
             for x in [y for y in web if y["tienda"] == t][:5]: print("  muestra", t, "| stock", x["stock"], "|", x["nombre"][:60], "|", x["url"][-60:])
         # Para revisar el filtro: unos cuantos descartados de cada tienda y por qué
