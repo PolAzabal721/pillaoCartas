@@ -51,7 +51,8 @@ var _TT = {"Caja de sobres": "Display", "Sobre": "Booster", "Sobre en cartón": 
   var COLOR = { "Pokémon": "#ffcb2e", "Magic": "#e0773a", "Lorcana": "#7aa7ff", "Dragon Ball": "#ff8a3d", "Yu-Gi-Oh!": "#b98cff", "Digimon": "#4fd1ff", "One Piece": "#ff5a5f", "Star Wars": "#e8e8e8" };
   function color(j) { return COLOR[j] || "#b98cff"; }
   function coleccion(p) { return String(p.coleccion || p.nombre).replace(/^Colecci[oó]n\s+/i, "").replace(/\bTcg\b/i, "").trim() || p.nombre; }
-  function img(p, carga) { return p.img ? '<img src="' + esc(p.img) + '" alt="" loading="' + carga + '" decoding="async" referrerpolicy="no-referrer">' : ""; }
+  function altDe(p) { return esc(p.tipo + " " + coleccion(p) + " de " + p.juego); }
+  function img(p, carga) { return p.img ? '<img src="' + esc(p.img) + '" alt="' + altDe(p) + '" loading="' + carga + '" decoding="async" referrerpolicy="no-referrer">' : ""; }
 
   function tarjeta(p, i) {
     var b = mejor(p), nt = tiendas(p).length, ps = porSobre(p, b), k = D.productos.indexOf(p);
@@ -115,7 +116,7 @@ var _TT = {"Caja de sobres": "Display", "Sobre": "Booster", "Sobre en cartón": 
     var d = document.createElement("li"); d.className = "desp"; d.id = "desp"; d.style.setProperty("--g", color(p.juego));
     var hermanos = [].slice.call(li.parentNode.children).filter(function (x) { return x.offsetTop === top; });
     d.style.setProperty("--x", ((hermanos.indexOf(li) + .5) / hermanos.length * 100).toFixed(2) + "%");
-    d.innerHTML = '<div class="desp__cab">' + (p.img ? '<a class="desp__foto" href="' + fichaUrl(p) + '" tabindex="-1" aria-hidden="true"><img src="' + esc(p.img) + '" alt="" referrerpolicy="no-referrer"></a>' : "") + '<div><p class="sup"><i></i>' + esc(p.juego) + " · " + esc(_t(p.tipo)) + (p.idioma ? " · " + esc(p.idioma) : "") + "</p>" +
+    d.innerHTML = '<div class="desp__cab">' + (p.img ? '<a class="desp__foto" href="' + fichaUrl(p) + '" tabindex="-1" aria-hidden="true"><img src="' + esc(p.img) + '" alt="' + altDe(p) + '" referrerpolicy="no-referrer"></a>' : "") + '<div><p class="sup"><i></i>' + esc(p.juego) + " · " + esc(_t(p.tipo)) + (p.idioma ? " · " + esc(p.idioma) : "") + "</p>" +
       "<h3><a class=\"desp__nom\" href=\"" + fichaUrl(p) + "\">" + esc(coleccion(p)) + "</a></h3><p class=\"desp__n\">" + p.ofertas.length + (p.ofertas.length > 1 ? " Angebote" : " Angebot") + " von " + nt + (nt > 1 ? " Shops" : " Shop") + ", inklusive Versand</p></div>" +
       '<a class="desp__ficha" href="' + fichaUrl(p) + '">Details und Preisverlauf<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>' +
       '<button type="button" class="desp__x" aria-label="Schließen">' + X_CERRAR + "</button></div>" +
