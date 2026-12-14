@@ -23,6 +23,7 @@ jobs:
           EPN_CAMPID: ${{ secrets.EPN_CAMPID }}
           ADMITAD_MIRAVIA_FEED: ${{ secrets.ADMITAD_MIRAVIA_FEED }}
           TD_TOYSRUS_FEED: ${{ secrets.TD_TOYSRUS_FEED }}
+          PYTHONUNBUFFERED: "1"   # que el registro salga al momento (si se corta por tiempo, se ve dónde)
         run: pip install -q pillow && python3 scripts/actualizar.py
       - name: Logos de tiendas que falten
         continue-on-error: true
