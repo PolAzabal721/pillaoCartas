@@ -118,6 +118,12 @@ def urls_ultrajeux():
     return list(dict.fromkeys(urls))
 
 
+# Tope para leer todas las tiendas web: si una va muy lenta (antes Gate to the Games tenía la tarea
+# parada más de una hora y GitHub la cortaba a los 90 minutos sin guardar nada), se queda con lo leído.
+MINUTOS = 40
+HASTA = [float("inf")]
+
+
 def leer_tienda(tienda, sitemaps, filtro, pausa=1.0, maximo=3000):
     """Fichas de una tienda: URLs de sus sitemaps que pasan `filtro(url)`, una a una."""
     urls = urls_ultrajeux() if tienda == "ultrajeux" else []
@@ -133,9 +139,12 @@ def leer_tienda(tienda, sitemaps, filtro, pausa=1.0, maximo=3000):
             urls += [u for u in _locs(x2) if filtro(u)]
         urls += [u for u in _locs(x) if filtro(u)]
     urls = list(dict.fromkeys(urls))[:maximo]
+    print(f"{tienda}: {len(urls)} fichas que leer")
     filas, fallos = [], 0
     primero = True
-    for u in urls:
+    for n, u in enumerate(urls):
+        if time.time() > HASTA[0]:  # tope de tiempo: se queda con lo leído para que la tarea no se corte entera
+            print(f"{tienda}: se corta por tiempo tras {n} de {len(urls)} fichas"); break
         try:
             if "/products/" in u and tienda in SHOPIFY:  # Shopify: su JSON público de cada producto
                 p = _shopify(json.loads(_get(u.split("?")[0] + ".js")))
@@ -157,6 +166,7 @@ def leer_tienda(tienda, sitemaps, filtro, pausa=1.0, maximo=3000):
 def leer_todas(conf):
     """conf: lista de (tienda, sitemaps, filtro). Cada tienda en su hilo (así tarda lo que la más lenta)."""
     res = {}
+    HASTA[0] = time.time() + MINUTOS * 60
     def hilo(t, s, f):
         try: res[t] = leer_tienda(t, s, f)
         except Exception as e: print(f"{t} falla, sigo sin ella:", e); res[t] = []
