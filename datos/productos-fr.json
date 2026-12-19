@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T12:46:22+00:00",
+ "actualizado": "2026-12-19T17:48:27+00:00",
  "pais": "fr",
  "tiendas": {
   "ebay": {
@@ -614,6 +614,50 @@
    "u": "/fr/producto/pokemon-caja-de-sobres-karmesin-purpur-deutsch-de/"
   },
   {
+   "id": "Pokémon|Sobre|karmesin purpur entwicklungen in paldea deutsch|DE",
+   "juego": "Pokémon",
+   "tipo": "Sobre",
+   "coleccion": "Karmesin & Purpur Entwicklungen in Paldea (deutsch",
+   "idioma": "DE",
+   "nombre": "Karmesin & Purpur Entwicklungen in Paldea Booster (deutsch) Pokemon",
+   "img": "https://www.gate-to-the-games.de/media/image/product/115567/lg/pokemon-karten-karmesin-purpur-entwicklungen-in-paldea-booster-deutsch.png",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 8.95,
+     "envio": 2.89,
+     "total": 11.84,
+     "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Karmesin-Purpur-Entwicklungen-in-Paldea-Booster-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/fr/producto/pokemon-sobre-karmesin-purpur-entwicklungen-in-paldea-deutsch-de/"
+  },
+  {
+   "id": "Pokémon|Caja de sobres|karmesin purpur entwicklungen in paldea deutsch|DE",
+   "juego": "Pokémon",
+   "tipo": "Caja de sobres",
+   "coleccion": "Karmesin & Purpur Entwicklungen in Paldea ( ) (deutsch",
+   "idioma": "DE",
+   "nombre": "Karmesin & Purpur Entwicklungen in Paldea Display (36 Booster) (deutsch) Pokemon",
+   "img": "https://www.gate-to-the-games.de/media/image/product/115566/lg/pokemon-karten-karmesin-purpur-entwicklungen-in-paldea-display-36-booster-deutsch.png",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 159.9,
+     "envio": 14.9,
+     "total": 174.8,
+     "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Karmesin-Purpur-Entwicklungen-in-Paldea-Display-18-Booster-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/fr/producto/pokemon-caja-de-sobres-karmesin-purpur-entwicklungen-in-paldea-deutsch-de/"
+  },
+  {
    "id": "Pokémon|Sobre|karmesin purpur sv1de deutsch gunstig|DE",
    "juego": "Pokémon",
    "tipo": "Sobre",
@@ -656,6 +700,28 @@
     }
    ],
    "u": "/fr/producto/pokemon-caja-de-sobres-karmesin-purpur-sv1de-deutsch-de/"
+  },
+  {
+   "id": "Pokémon|Lata|koraidon ex sommer tin box 2023 deutsch gunstig|DE",
+   "juego": "Pokémon",
+   "tipo": "Lata",
+   "coleccion": "Koraidon ex Sommer Tin Box 2023 (deutsch) günstig",
+   "idioma": "DE",
+   "nombre": "Koraidon ex Sommer Tin Box 2023 (deutsch) Pokemon günstig",
+   "img": "https://www.gate-to-the-games.de/media/image/product/116111/lg/pokemon-karten-koraidon-ex-sommer-tin-box-2023-deutsch.png",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 34.9,
+     "envio": 5.89,
+     "total": 40.79,
+     "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Koraidon-ex-Sommer-Tin-Box-2023-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/fr/producto/pokemon-lata-koraidon-ex-sommer-tin-box-2023-deutsch-gunstig-de/"
   },
   {
    "id": "Pokémon|Baraja|league battle deck ice rider calyrex vmax|?",
@@ -766,6 +832,28 @@
     }
    ],
    "u": "/fr/producto/pokemon-baraja-liga-kampf-deck-ur-palkia-vstar-deutsch-de/"
+  },
+  {
+   "id": "Pokémon|Lata|miraidon ex sommer tin box 2023 deutsch gunstig|DE",
+   "juego": "Pokémon",
+   "tipo": "Lata",
+   "coleccion": "Miraidon ex Sommer Tin Box 2023 (deutsch) günstig",
+   "idioma": "DE",
+   "nombre": "Miraidon ex Sommer Tin Box 2023 (deutsch) Pokemon günstig",
+   "img": "https://www.gate-to-the-games.de/media/image/product/116110/lg/pokemon-karten-miraidon-ex-sommer-tin-box-2023-deutsch.png",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 34.9,
+     "envio": 5.89,
+     "total": 40.79,
+     "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Miraidon-ex-Sommer-Tin-Box-2023-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/fr/producto/pokemon-lata-miraidon-ex-sommer-tin-box-2023-deutsch-gunstig-de/"
   },
   {
    "id": "Pokémon|Colección|amigento kollektion deutsch gunstig kaufen bei gttg|DE",
@@ -1539,6 +1627,28 @@
    "u": "/fr/producto/pokemon-lata-mini-ciudad-luminalia-2/"
   },
   {
+   "id": "Pokémon|Caja de sobres|paldea evolved englisch|EN",
+   "juego": "Pokémon",
+   "tipo": "Caja de sobres",
+   "coleccion": "Paldea Evolved ( ) (englisch",
+   "idioma": "EN",
+   "nombre": "Scarlet & Violet Paldea Evolved Display (36 Booster) (englisch) Pokemon",
+   "img": "https://www.gate-to-the-games.de/media/image/product/115575/lg/pokemon-karten-scarlet-violet-paldea-evolved-display-36-booster-englisch.png",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 399.9,
+     "envio": 14.9,
+     "total": 414.8,
+     "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Scarlet-Violet-Paldea-Evolved-Display-36-Booster-englisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/fr/producto/pokemon-caja-de-sobres-paldea-evolved-englisch-en/"
+  },
+  {
    "id": "Pokémon|Caja de sobres|schwarz weiss kaufen im shop gttg|?",
    "juego": "Pokémon",
    "tipo": "Caja de sobres",
@@ -1581,28 +1691,6 @@
     }
    ],
    "u": "/fr/producto/pokemon-sobre-schwert-schild-astralglanz-deutsch-de/"
-  },
-  {
-   "id": "Pokémon|Caja de sobres|schwert schild astralglanz|?",
-   "juego": "Pokémon",
-   "tipo": "Caja de sobres",
-   "coleccion": "Schwert & Schild Astralglanz",
-   "idioma": "",
-   "nombre": "Schwert & Schild Astralglanz Display (36 Booster) Pokemon",
-   "img": "https://www.gate-to-the-games.de/media/image/product/105805/lg/pokemon-karten-schwert-schild-astralglanz-display-36-booster-deutsch.jpg",
-   "sobres": 36,
-   "ofertas": [
-    {
-     "tienda": "gatetogames",
-     "precio": 493.9,
-     "envio": 14.9,
-     "total": 508.8,
-     "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Schwert-Schild-Astralglanz-Display-36-Booster-deutsch",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/pokemon-caja-de-sobres-schwert-schild-astralglanz/"
   },
   {
    "id": "Pokémon|Caja de sobres|schwert schild drachenwandel deutsch|DE",
@@ -3041,6 +3129,94 @@
     }
    ],
    "u": "/fr/producto/yu-gi-oh-caja-de-sobres-battles-of-legend-hero-s-revenge-box/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Sobre|battles of legend monstrous revenge 5 stuck deutsch|DE",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Sobre",
+   "coleccion": "Battles of Legend: Monstrous Revenge (5 Stück) - deutsch",
+   "idioma": "DE",
+   "nombre": "Battles of Legend: Monstrous Revenge Booster (5 Stück) - deutsch Yugioh",
+   "img": "https://www.gate-to-the-games.de/media/image/product/115556/lg/yugioh-karten-battles-of-legend-monstrous-revenge-booster-5-stueck-deutsch.png",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 13.49,
+     "envio": 2.89,
+     "total": 16.38,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Battles-of-Legend-Monstrous-Revenge-Booster-5-Stueck-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/fr/producto/yu-gi-oh-sobre-battles-of-legend-monstrous-revenge-5-stuck-deutsch-de/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Sobre|battles of legend monstrous revenge deutsch|DE",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Sobre",
+   "coleccion": "Battles of Legend: Monstrous Revenge - deutsch",
+   "idioma": "DE",
+   "nombre": "Battles of Legend: Monstrous Revenge Booster - deutsch Yugioh",
+   "img": "https://www.gate-to-the-games.de/media/image/product/115555/lg/yugioh-karten-battles-of-legend-monstrous-revenge-booster-deutsch.png",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 2.99,
+     "envio": 2.89,
+     "total": 5.88,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Battles-of-Legend-Monstrous-Revenge-Booster-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/fr/producto/yu-gi-oh-sobre-battles-of-legend-monstrous-revenge-deutsch-de/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Sobre|battles of legend monstrous revenge englisch|EN",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Sobre",
+   "coleccion": "Battles of Legend: Monstrous Revenge - englisch",
+   "idioma": "EN",
+   "nombre": "Battles of Legend: Monstrous Revenge Booster - englisch Yugioh",
+   "img": "https://www.gate-to-the-games.de/media/image/product/115557/lg/yugioh-karten-battles-of-legend-monstrous-revenge-booster-englisch.png",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 2.99,
+     "envio": 2.89,
+     "total": 5.88,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Battles-of-Legend-Monstrous-Revenge-Booster-englisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/fr/producto/yu-gi-oh-sobre-battles-of-legend-monstrous-revenge-englisch-en/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|battles of legend monstrous revenge englisch|EN",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "Battles of Legend: Monstrous Revenge - englisch",
+   "idioma": "EN",
+   "nombre": "Battles of Legend: Monstrous Revenge Display - englisch Yugioh",
+   "img": "https://www.gate-to-the-games.de/media/image/product/115558/lg/yugioh-karten-battles-of-legend-monstrous-revenge-display-englisch.png",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 54.9,
+     "envio": 14.9,
+     "total": 69.8,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Battles-of-Legend-Monstrous-Revenge-Display-englisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/fr/producto/yu-gi-oh-caja-de-sobres-battles-of-legend-monstrous-revenge-englisch-en/"
   },
   {
    "id": "Yu-Gi-Oh!|Caja de sobres|battles of legend relentless revenge box|?",
@@ -4698,6 +4874,94 @@
    "u": "/fr/producto/yu-gi-oh-sobre-duel-overload-auf-deutsch-gunstig-bestellen-bei-gttg-de/"
   },
   {
+   "id": "Yu-Gi-Oh!|Sobre|duelist nexus 5 stuck deutsch gunstig|DE",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Sobre",
+   "coleccion": "Duelist Nexus (5 Stück) - deutsch günstig",
+   "idioma": "DE",
+   "nombre": "Duelist Nexus Booster (5 Stück) - deutsch Yugioh günstig",
+   "img": "https://www.gate-to-the-games.de/media/image/product/115681/lg/yugioh-karten-duelist-nexus-booster-5-stueck-deutsch.png",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 13.49,
+     "envio": 2.89,
+     "total": 16.38,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Duelist-Nexus-Booster-5-Stueck-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/fr/producto/yu-gi-oh-sobre-duelist-nexus-5-stuck-deutsch-gunstig-de/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Sobre|duelist nexus deutsch gunstig online|DE",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Sobre",
+   "coleccion": "Duelist Nexus - deutsch günstig online",
+   "idioma": "DE",
+   "nombre": "Duelist Nexus Booster - deutsch Yugioh günstig online",
+   "img": "https://www.gate-to-the-games.de/media/image/product/115680/lg/yugioh-karten-duelist-nexus-booster-deutsch.png",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 2.79,
+     "envio": 2.89,
+     "total": 5.68,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Duelist-Nexus-Booster-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/fr/producto/yu-gi-oh-sobre-duelist-nexus-deutsch-gunstig-online-de/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Sobre|duelist nexus englisch gunstig online|EN",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Sobre",
+   "coleccion": "Duelist Nexus - englisch günstig online",
+   "idioma": "EN",
+   "nombre": "Duelist Nexus Booster - englisch Yugioh günstig online",
+   "img": "https://www.gate-to-the-games.de/media/image/product/115683/lg/yugioh-karten-duelist-nexus-booster-englisch.png",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 2.79,
+     "envio": 2.89,
+     "total": 5.68,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Duelist-Nexus-Booster-englisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/fr/producto/yu-gi-oh-sobre-duelist-nexus-englisch-gunstig-online-en/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|duelist nexus englisch gunstig online|EN",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "Duelist Nexus - englisch günstig online",
+   "idioma": "EN",
+   "nombre": "Duelist Nexus Display - englisch Yugioh günstig online",
+   "img": "https://www.gate-to-the-games.de/media/image/product/115682/lg/yugioh-karten-duelist-nexus-display-englisch.png",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 39.99,
+     "envio": 14.9,
+     "total": 54.89,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Duelist-Nexus-Display-englisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/fr/producto/yu-gi-oh-caja-de-sobres-duelist-nexus-englisch-gunstig-online-en/"
+  },
+  {
    "id": "Yu-Gi-Oh!|Sobre|duelist dimensional guardians|?",
    "juego": "Yu-Gi-Oh!",
    "tipo": "Sobre",
@@ -5556,6 +5820,28 @@
    "u": "/fr/producto/yu-gi-oh-caja-de-sobres-legendary-duelists-duels-from-the-deep-deutsch-de/"
   },
   {
+   "id": "Yu-Gi-Oh!|Caja de sobres|legendary duelists soulburning volcano deutsch|DE",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "Legendary Duelists: Soulburning Volcano - deutsch",
+   "idioma": "DE",
+   "nombre": "Legendary Duelists: Soulburning Volcano Display - deutsch Yugioh",
+   "img": "https://www.gate-to-the-games.de/media/image/product/116645/lg/yugioh-karten-legendary-duelists-soulburning-volcano-display-deutsch.png",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 44.9,
+     "envio": 14.9,
+     "total": 59.8,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Legendary-Duelists-Soulburning-Volcano-Display-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/fr/producto/yu-gi-oh-caja-de-sobres-legendary-duelists-soulburning-volcano-deutsch-de/"
+  },
+  {
    "id": "Yu-Gi-Oh!|Sobre|legendary duelists synchro storm deutsch gunstig|DE",
    "juego": "Yu-Gi-Oh!",
    "tipo": "Sobre",
@@ -6214,6 +6500,50 @@
     }
    ],
    "u": "/fr/producto/yu-gi-oh-lata-mega-tin-box-2022-tin-of-the-pharaoh-s-gods/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Lata|mega tin box 2023 25th anniversary tin dueling heroes deutsch|DE",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Lata",
+   "coleccion": "Mega Tin Box 2023: 25th Anniversary Tin: Dueling Heroes - deutsch",
+   "idioma": "DE",
+   "nombre": "Mega Tin Box 2023: 25th Anniversary Tin: Dueling Heroes - deutsch Yugioh",
+   "img": "https://www.gate-to-the-games.de/media/image/product/115677/lg/yugioh-mega-tin-box-2023-25th-anniversary-tin-dueling-heroes-deutsch.png",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 14.9,
+     "envio": 5.89,
+     "total": 20.79,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Mega-Tin-Box-2023-25th-Anniversary-Tin-Dueling-Heroes-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/fr/producto/yu-gi-oh-lata-mega-tin-box-2023-25th-anniversary-tin-dueling-heroes-deutsch-de/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Lata|mega tin box 2023 25th anniversary tin dueling heroes englisch|EN",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Lata",
+   "coleccion": "Mega Tin Box 2023: 25th Anniversary Tin: Dueling Heroes - englisch",
+   "idioma": "EN",
+   "nombre": "Mega Tin Box 2023: 25th Anniversary Tin: Dueling Heroes - englisch Yugioh",
+   "img": "https://www.gate-to-the-games.de/media/image/product/115678/lg/yugioh-mega-tin-box-2023-25th-anniversary-tin-dueling-heroes-englisch.png",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 15.9,
+     "envio": 5.89,
+     "total": 21.79,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Mega-Tin-Box-2023-25th-Anniversary-Tin-Dueling-Heroes-englisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/fr/producto/yu-gi-oh-lata-mega-tin-box-2023-25th-anniversary-tin-dueling-heroes-englisch-en/"
   },
   {
    "id": "Yu-Gi-Oh!|Lata|mega tin 2021 tin of ancient battles deutsch|DE",
@@ -7031,6 +7361,28 @@
    "u": "/fr/producto/yu-gi-oh-caja-de-sobres-phantom-rage-box-deutsch-gunstig-kaufen-de/"
   },
   {
+   "id": "Yu-Gi-Oh!|Sobre|pharaoh s servant deutsch 25th gunstig|DE",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Sobre",
+   "coleccion": "Pharaoh's Servant - Deutsch 25th günstig",
+   "idioma": "DE",
+   "nombre": "Pharaoh's Servant Booster - Deutsch 25th Yugioh günstig",
+   "img": "https://www.gate-to-the-games.de/media/image/product/115594/lg/yugioh-karten-pharaohs-servant-booster-deutsch-25th-quarter-century.png",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 6.49,
+     "envio": 2.89,
+     "total": 9.38,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Pharaohs-Servant-Booster-Deutsch-25th-Quarter-Century",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/fr/producto/yu-gi-oh-sobre-pharaoh-s-servant-deutsch-25th-gunstig-de/"
+  },
+  {
    "id": "Yu-Gi-Oh!|Caja de sobres|pharaohs servant 25th anniversary deutsch|DE",
    "juego": "Yu-Gi-Oh!",
    "tipo": "Caja de sobres",
@@ -7315,6 +7667,50 @@
     }
    ],
    "u": "/fr/producto/yu-gi-oh-caja-de-sobres-rising-rampage-englisch-gunstig-online-en/"
+  },
+  {
+   "id": "One Piece|Baraja|st07|?",
+   "juego": "One Piece",
+   "tipo": "Baraja",
+   "coleccion": "STARTER DECK - Big Mom Pirates ST-07 (japanisch) günstig",
+   "idioma": "",
+   "nombre": "STARTER DECK - Big Mom Pirates ST-07 (japanisch) One Piece günstig",
+   "img": "https://www.gate-to-the-games.de/media/image/product/115582/lg/one-piece-card-game-starter-deck-big-mom-pirates-st-07-japanisch.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 23.9,
+     "envio": 5.89,
+     "total": 29.79,
+     "url": "https://www.gate-to-the-games.de/One-Piece-Card-Game-STARTER-DECK-Big-Mom-Pirates-ST-07-japanisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/fr/producto/one-piece-baraja-st07/"
+  },
+  {
+   "id": "One Piece|Baraja|st08|?",
+   "juego": "One Piece",
+   "tipo": "Baraja",
+   "coleccion": "STARTER DECK - Monkey D. Luffy ST-08 (japanisch) günstig",
+   "idioma": "",
+   "nombre": "STARTER DECK - Monkey D. Luffy ST-08 (japanisch) One Piece günstig",
+   "img": "https://www.gate-to-the-games.de/media/image/product/115583/lg/one-piece-card-game-starter-deck-monkey-d-luffy-st-08-japanisch.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 19.9,
+     "envio": 5.89,
+     "total": 25.79,
+     "url": "https://www.gate-to-the-games.de/One-Piece-Card-Game-STARTER-DECK-Monkey-D-Luffy-ST-08-japanisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/fr/producto/one-piece-baraja-st08/"
   },
   {
    "id": "One Piece|Baraja|st06|?",
