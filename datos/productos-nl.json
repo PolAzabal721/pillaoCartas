@@ -1,10 +1,14 @@
 {
- "actualizado": "2026-12-22T14:41:22+00:00",
+ "actualizado": "2026-12-23T00:13:20+00:00",
  "pais": "nl",
  "tiendas": {
   "ebay": {
    "nombre": "eBay",
    "afiliado": true
+  },
+  "tcgacademy": {
+   "nombre": "TCG Academy",
+   "afiliado": false
   },
   "pokemillon": {
    "nombre": "Pokemillon",
@@ -77,6 +81,28 @@
     }
    ],
    "u": "/nl/producto/pokemon-bundle-151/"
+  },
+  {
+   "id": "Pokémon|Caja de sobres|m2a|?",
+   "juego": "Pokémon",
+   "tipo": "Caja de sobres",
+   "coleccion": "Mega Dream EX (M2A",
+   "idioma": "",
+   "nombre": "Caja de Sobres — Mega Dream EX (M2A) Pokémon",
+   "img": "https://www.tcgacademy.es/f/products/pokemon/pokemon-kr-mega-dream-ex-m2a-box-ajustada-pOA8cOWorQHFgGqO58lDeeUp1GzQBL.jpg",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 85.95,
+     "envio": 16.95,
+     "total": 102.9,
+     "url": "https://www.tcgacademy.es/pokemon/booster-box/pokemon-kr-mega-dream-ex-m2a-box",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-caja-de-sobres-m2a/"
   },
   {
    "id": "Pokémon|Colección|mega greninja ex|EN",
@@ -179,6 +205,46 @@
     }
    ],
    "u": "/nl/producto/pokemon-sobre-5/"
+  },
+  {
+   "id": "Pokémon|Elite Trainer Box|pitch black|EN",
+   "juego": "Pokémon",
+   "tipo": "Elite Trainer Box",
+   "coleccion": "Pitch Black",
+   "idioma": "EN",
+   "nombre": "Pokemon TCG Pitch Black Elite Trainer Box (Importacion UK) - Nuevo precintado",
+   "img": "https://img3.slatic.net/g/fb/kf/Efde676c700c54da8a5f4c14625e7ac47R.webp",
+   "sobres": 9,
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 85.0,
+     "envio": 14.49,
+     "total": 99.49,
+     "url": "https://www.ebay.nl/itm/860240761960?_skw=Pok%C3%A9mon+Pitch+Black+elite+trainer&hash=itemc84a585468%3Ag%3AkCsAAeSwNuBq-Mhg&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiLsDgog4nvK97XbFeXTbhyuNohZs9uGYCl8dHmGkoK6RdJ2dB4H5VHH4QRjGHePAs18g59INUJYXOVR8KDYES8Td3Km9lmIaf4aF4uCZvuadoHXaHgFUdfxUPxAlDWE2skUqooAX%2FyNzHiuPgo4mj8kX2kcTh4gJ10v5maivWj%2F1iCaCrHoyQqdKcvOOguASl42ufN8JtEIFmTM7oQMkyHQYNEBrwrugpMXn49Hzrx6vQA0n0%2Fba1XpjIkIVeUMpAXsWuzHoxnoSeS6WlU9GkzIdj7m521wrEqHfEvrAYDJXZcmEXcYIn1tUTjjefLjgOA%3D&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=cartasnl&toolid=10049",
+     "stock": true,
+     "titulo": "Pokémon TCG Mega Evolution Pitch Black Elite Trainer Box ETB English Sealed"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 95.0,
+     "envio": 17.0,
+     "total": 112.0,
+     "url": "https://www.ebay.nl/itm/407177081993?_skw=Pok%C3%A9mon+Pitch+Black+elite+trainer&hash=item5ecda53489%3Ag%3AteoAAeSwsDVqkeYV&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=cartasnl&toolid=10049",
+     "stock": true,
+     "titulo": "Pokémon Pitch Black Elite Trainer Box ETB ENG ENGLISH - Sealed, in hand"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 101.5,
+     "envio": 12.0,
+     "total": 113.5,
+     "url": "https://www.ebay.nl/itm/366546615210?_skw=Pok%C3%A9mon+Pitch+Black+elite+trainer&hash=item5557e17baa%3Ag%3A8H8AAeSwNm9qWROH&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=cartasnl&toolid=10049",
+     "stock": true,
+     "titulo": "Pokémon - Pitch Black - Elite Trainer Box ETB ENG Sealed | In Hand"
+    }
+   ],
+   "u": "/nl/producto/pokemon-elite-trainer-box-pitch-black-en/"
   },
   {
    "id": "Pokémon|Baraja|deck|EN",
@@ -316,6 +382,182 @@
     }
    ],
    "u": "/nl/producto/pokemon-caja-de-sobres-plegable-pikachu-happy-meal-2026-m26/"
+  },
+  {
+   "id": "Pokémon|Caja de sobres|sv2a|?",
+   "juego": "Pokémon",
+   "tipo": "Caja de sobres",
+   "coleccion": "151 (SV2a",
+   "idioma": "",
+   "nombre": "Caja de Sobres — 151 (SV2a) Pokémon",
+   "img": "https://www.tcgacademy.es/images/products/pokemon-kr-151.webp",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 230.0,
+     "envio": 16.95,
+     "total": 246.95,
+     "url": "https://www.tcgacademy.es/pokemon/booster-box/pokemon-151-box-ko",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-caja-de-sobres-sv2a/"
+  },
+  {
+   "id": "Pokémon|Caja de sobres|m6a|?",
+   "juego": "Pokémon",
+   "tipo": "Caja de sobres",
+   "coleccion": "30th Celebration (M6a",
+   "idioma": "",
+   "nombre": "Caja de Sobres — 30th Celebration (M6a) Sellado Pokémon",
+   "img": "https://www.tcgacademy.es/f/products/img-7l3ylc9l.jpg",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 149.95,
+     "envio": 16.95,
+     "total": 166.9,
+     "url": "https://www.tcgacademy.es/pokemon/booster-box/caja-de-sobres-30-aniversario-pokemon-booster-box",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-caja-de-sobres-m6a/"
+  },
+  {
+   "id": "Pokémon|Caja de sobres|sv5m|?",
+   "juego": "Pokémon",
+   "tipo": "Caja de sobres",
+   "coleccion": "Cyber Judge (SV5M",
+   "idioma": "",
+   "nombre": "Caja de Sobres — Cyber Judge (SV5M) Pokémon",
+   "img": "https://www.tcgacademy.es/f/products/pokemon/pokemon-kr-cyber-judge-box-ajustada-yg7ixrCckTq8XCb6pj0UlTLMHOe9jP.jpg",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 49.95,
+     "envio": 16.95,
+     "total": 66.9,
+     "url": "https://www.tcgacademy.es/pokemon/booster-box/pokemon-kr-cyber-judge-box",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-caja-de-sobres-sv5m/"
+  },
+  {
+   "id": "Pokémon|Caja de sobres|s6a|?",
+   "juego": "Pokémon",
+   "tipo": "Caja de sobres",
+   "coleccion": "Eevee Heroes (S6a",
+   "idioma": "",
+   "nombre": "Caja de Sobres — Eevee Heroes (S6a) Pokémon",
+   "img": "https://www.tcgacademy.es/f/products/pokemon/pokemon-kr-eevee-heroes-s6a-box-1.jpg",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 239.95,
+     "envio": 16.95,
+     "total": 256.9,
+     "url": "https://www.tcgacademy.es/pokemon/booster-box/pokemon-kr-eevee-heroes-s6a-box",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-caja-de-sobres-s6a/"
+  },
+  {
+   "id": "Pokémon|Caja de sobres|m1s|?",
+   "juego": "Pokémon",
+   "tipo": "Caja de sobres",
+   "coleccion": "Mega Symphonia (M1S",
+   "idioma": "",
+   "nombre": "Caja de Sobres — Mega Symphonia (M1S) Pokémon",
+   "img": "https://www.tcgacademy.es/images/products/store/pokemon-kr-mega-symphonia.webp",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 49.95,
+     "envio": 16.95,
+     "total": 66.9,
+     "url": "https://www.tcgacademy.es/pokemon/booster-box/pokemon-kr-mega-symphonia-box",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-caja-de-sobres-m1s/"
+  },
+  {
+   "id": "Pokémon|Caja de sobres|sv3|?",
+   "juego": "Pokémon",
+   "tipo": "Caja de sobres",
+   "coleccion": "Ruler of the Black Flame (SV3",
+   "idioma": "",
+   "nombre": "Caja de Sobres — Ruler of the Black Flame (SV3) Pokémon",
+   "img": "https://www.tcgacademy.es/images/products/store/pokemon-kr-ruler-black-flame.webp",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 74.95,
+     "envio": 16.95,
+     "total": 91.9,
+     "url": "https://www.tcgacademy.es/pokemon/booster-box/pokemon-kr-ruler-black-flame-box",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-caja-de-sobres-sv3/"
+  },
+  {
+   "id": "Pokémon|Caja de sobres|sv8a|?",
+   "juego": "Pokémon",
+   "tipo": "Caja de sobres",
+   "coleccion": "Terastal Festival EX (SV8a",
+   "idioma": "",
+   "nombre": "Caja de Sobres — Terastal Festival EX (SV8a) Pokémon",
+   "img": "https://www.tcgacademy.es/images/products/store/pokemon-kr-terastal-festival-2.webp",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 79.95,
+     "envio": 16.95,
+     "total": 96.9,
+     "url": "https://www.tcgacademy.es/pokemon/booster-box/pokemon-kr-terastal-festival-box",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-caja-de-sobres-sv8a/"
+  },
+  {
+   "id": "Pokémon|Caja de sobres|s12a|?",
+   "juego": "Pokémon",
+   "tipo": "Caja de sobres",
+   "coleccion": "VSTAR Universe (S12a",
+   "idioma": "",
+   "nombre": "Caja de Sobres — VSTAR Universe (S12a) Pokémon",
+   "img": "https://www.tcgacademy.es/images/products/store/pokemon-kr-vstar-universe.jpg",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 139.95,
+     "envio": 16.95,
+     "total": 156.9,
+     "url": "https://www.tcgacademy.es/pokemon/booster-box/pokemon-kr-vstar-universe-box",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-caja-de-sobres-s12a/"
   },
   {
    "id": "Pokémon|Caja de sobres|ninja spinner|JP",
@@ -584,6 +826,182 @@
    "u": "/nl/producto/pokemon-bundle-first-partner-accessory-von-ultra-pro/"
   },
   {
+   "id": "Pokémon|Caja de sobres|karmesin purpur deutsch|DE",
+   "juego": "Pokémon",
+   "tipo": "Caja de sobres",
+   "coleccion": "Karmesin & Purpur ( ) (deutsch",
+   "idioma": "DE",
+   "nombre": "Karmesin & Purpur Display (18 Booster) (deutsch) Pokemon",
+   "img": "https://www.gate-to-the-games.de/media/image/product/111624/lg/pokemon-karten-karmesin-purpur-display-18-booster-deutsch.jpg",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 159.9,
+     "envio": 14.9,
+     "total": 174.8,
+     "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Karmesin-Purpur-Display-18-Booster-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-caja-de-sobres-karmesin-purpur-deutsch-de/"
+  },
+  {
+   "id": "Pokémon|Sobre|karmesin purpur entwicklungen in paldea deutsch|DE",
+   "juego": "Pokémon",
+   "tipo": "Sobre",
+   "coleccion": "Karmesin & Purpur Entwicklungen in Paldea (deutsch",
+   "idioma": "DE",
+   "nombre": "Karmesin & Purpur Entwicklungen in Paldea Booster (deutsch) Pokemon",
+   "img": "https://www.gate-to-the-games.de/media/image/product/115567/lg/pokemon-karten-karmesin-purpur-entwicklungen-in-paldea-booster-deutsch.png",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 8.95,
+     "envio": 2.89,
+     "total": 11.84,
+     "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Karmesin-Purpur-Entwicklungen-in-Paldea-Booster-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-sobre-karmesin-purpur-entwicklungen-in-paldea-deutsch-de/"
+  },
+  {
+   "id": "Pokémon|Caja de sobres|karmesin purpur entwicklungen in paldea deutsch|DE",
+   "juego": "Pokémon",
+   "tipo": "Caja de sobres",
+   "coleccion": "Karmesin & Purpur Entwicklungen in Paldea ( ) (deutsch",
+   "idioma": "DE",
+   "nombre": "Karmesin & Purpur Entwicklungen in Paldea Display (36 Booster) (deutsch) Pokemon",
+   "img": "https://www.gate-to-the-games.de/media/image/product/115566/lg/pokemon-karten-karmesin-purpur-entwicklungen-in-paldea-display-36-booster-deutsch.png",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 159.9,
+     "envio": 14.9,
+     "total": 174.8,
+     "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Karmesin-Purpur-Entwicklungen-in-Paldea-Display-18-Booster-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-caja-de-sobres-karmesin-purpur-entwicklungen-in-paldea-deutsch-de/"
+  },
+  {
+   "id": "Pokémon|Sobre|karmesin purpur obsidian flammen gunstig|?",
+   "juego": "Pokémon",
+   "tipo": "Sobre",
+   "coleccion": "Karmesin & Purpur Obsidian Flammen günstig",
+   "idioma": "",
+   "nombre": "Karmesin & Purpur Obsidian Flammen Booster Pokemon günstig",
+   "img": "https://www.gate-to-the-games.de/media/image/product/116677/lg/pokemon-karten-karmesin-purpur-obsidian-flammen-booster-deutsch.jpg",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 8.95,
+     "envio": 2.89,
+     "total": 11.84,
+     "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Karmesin-Purpur-Obsidian-Flammen-Booster-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-sobre-karmesin-purpur-obsidian-flammen-gunstig/"
+  },
+  {
+   "id": "Pokémon|Elite Trainer Box|karmesin purpur obsidian flammen top trainer box glumanda|?",
+   "juego": "Pokémon",
+   "tipo": "Elite Trainer Box",
+   "coleccion": "Karmesin & Purpur Obsidian Flammen Top Trainer Box Glumanda",
+   "idioma": "",
+   "nombre": "Karmesin & Purpur Obsidian Flammen Top Trainer Box Glumanda Pokemon",
+   "img": "https://www.gate-to-the-games.de/media/image/product/116675/lg/pokemon-karten-karmesin-purpur-obsidian-flammen-top-trainer-box-glumanda-deutsch.png",
+   "sobres": 9,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 249.9,
+     "envio": 14.9,
+     "total": 264.8,
+     "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Karmesin-Purpur-Obsidian-Flammen-Top-Trainer-Box-Glumanda-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-elite-trainer-box-karmesin-purpur-obsidian-flammen-top-trainer-box-gluma/"
+  },
+  {
+   "id": "Pokémon|Sobre|karmesin purpur sv1de deutsch gunstig|DE",
+   "juego": "Pokémon",
+   "tipo": "Sobre",
+   "coleccion": "Karmesin & Purpur SV1DE (deutsch) günstig",
+   "idioma": "DE",
+   "nombre": "Karmesin & Purpur SV1DE Booster (deutsch) Pokemon günstig",
+   "img": "https://www.gate-to-the-games.de/media/image/product/110776/lg/pokemon-karten-karmesin-purpur-sv1de-booster-deutsch.png",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 7.99,
+     "envio": 2.89,
+     "total": 10.88,
+     "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Karmesin-Purpur-SV1DE-Booster-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-sobre-karmesin-purpur-sv1de-deutsch-gunstig-de/"
+  },
+  {
+   "id": "Pokémon|Caja de sobres|karmesin purpur sv1de deutsch|DE",
+   "juego": "Pokémon",
+   "tipo": "Caja de sobres",
+   "coleccion": "Karmesin & Purpur SV1DE ( ) (deutsch",
+   "idioma": "DE",
+   "nombre": "Karmesin & Purpur SV1DE Display (36 Booster) (deutsch) Pokemon",
+   "img": "https://www.gate-to-the-games.de/media/image/product/110775/lg/pokemon-karten-karmesin-purpur-sv1de-display-36-booster-deutsch.png",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 299.9,
+     "envio": 14.9,
+     "total": 314.8,
+     "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Karmesin-Purpur-SV1DE-Display-36-Booster-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-caja-de-sobres-karmesin-purpur-sv1de-deutsch-de/"
+  },
+  {
+   "id": "Pokémon|Lata|koraidon ex sommer tin box 2023 deutsch gunstig|DE",
+   "juego": "Pokémon",
+   "tipo": "Lata",
+   "coleccion": "Koraidon ex Sommer Tin Box 2023 (deutsch) günstig",
+   "idioma": "DE",
+   "nombre": "Koraidon ex Sommer Tin Box 2023 (deutsch) Pokemon günstig",
+   "img": "https://www.gate-to-the-games.de/media/image/product/116111/lg/pokemon-karten-koraidon-ex-sommer-tin-box-2023-deutsch.png",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 34.9,
+     "envio": 5.89,
+     "total": 40.79,
+     "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Koraidon-ex-Sommer-Tin-Box-2023-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-lata-koraidon-ex-sommer-tin-box-2023-deutsch-gunstig-de/"
+  },
+  {
    "id": "Pokémon|Baraja|league battle deck ice rider calyrex vmax|?",
    "juego": "Pokémon",
    "tipo": "Baraja",
@@ -670,6 +1088,50 @@
     }
    ],
    "u": "/nl/producto/pokemon-baraja-league-battle-deck-inteleon-vmax-englisch-en/"
+  },
+  {
+   "id": "Pokémon|Baraja|liga kampf deck ur palkia vstar deutsch|DE",
+   "juego": "Pokémon",
+   "tipo": "Baraja",
+   "coleccion": "Liga Kampf Deck - Ur-Palkia VSTAR (deutsch",
+   "idioma": "DE",
+   "nombre": "Liga Kampf Deck - Ur-Palkia VSTAR (deutsch) Pokemon",
+   "img": "https://www.gate-to-the-games.de/media/image/product/111860/lg/pokemon-liga-kampf-deck-ur-palkia-vstar-deutsch.png",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 34.9,
+     "envio": 5.89,
+     "total": 40.79,
+     "url": "https://www.gate-to-the-games.de/Pokemon-Liga-Kampf-Deck-Ur-Palkia-VSTAR-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-baraja-liga-kampf-deck-ur-palkia-vstar-deutsch-de/"
+  },
+  {
+   "id": "Pokémon|Lata|miraidon ex sommer tin box 2023 deutsch gunstig|DE",
+   "juego": "Pokémon",
+   "tipo": "Lata",
+   "coleccion": "Miraidon ex Sommer Tin Box 2023 (deutsch) günstig",
+   "idioma": "DE",
+   "nombre": "Miraidon ex Sommer Tin Box 2023 (deutsch) Pokemon günstig",
+   "img": "https://www.gate-to-the-games.de/media/image/product/116110/lg/pokemon-karten-miraidon-ex-sommer-tin-box-2023-deutsch.png",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 34.9,
+     "envio": 5.89,
+     "total": 40.79,
+     "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Miraidon-ex-Sommer-Tin-Box-2023-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-lata-miraidon-ex-sommer-tin-box-2023-deutsch-gunstig-de/"
   },
   {
    "id": "Pokémon|Lata|5 pokeball|EN",
@@ -1402,46 +1864,6 @@
    "u": "/nl/producto/pokemon-caja-de-sobres-night-wanderer-jp/"
   },
   {
-   "id": "Pokémon|Elite Trainer Box|pitch black|EN",
-   "juego": "Pokémon",
-   "tipo": "Elite Trainer Box",
-   "coleccion": "Pitch Black",
-   "idioma": "EN",
-   "nombre": "Pokemon TCG Pitch Black Elite Trainer Box (Importacion UK) - Nuevo precintado",
-   "img": "https://img3.slatic.net/g/fb/kf/Efde676c700c54da8a5f4c14625e7ac47R.webp",
-   "sobres": 9,
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 85.0,
-     "envio": 14.49,
-     "total": 99.49,
-     "url": "https://www.ebay.nl/itm/860240761960?_skw=Pok%C3%A9mon+Pitch+Black+elite+trainer&hash=itemc84a585468%3Ag%3AkCsAAeSwNuBq-Mhg&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiLsDgog4nvK97XbFeXTbhyuNohZs9uGYCl8dHmGkoK6RdJ2dB4H5VHH4QRjGHePAs18g59INUJYXOVR8KDYES8Td3Km9lmIaf4aF4uCZvuadoHXaHgFUdfxUPxAlDWE2skUqooAX%2FyNzHiuPgo4mj8kX2kcTh4gJ10v5maivWj%2F1iCaCrHoyQqdKcvOOguASl42ufN8JtEIFmTM7oQMkyHQYNEBrwrugpMXn49Hzrx6vQA0n0%2Fba1XpjIkIVeUMpAXsWuzHoxnoSeS6WlU9GkzIdj7m521wrEqHfEvrAYDJXZcmEXcYIn1tUTjjefLjgOA%3D&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=cartasnl&toolid=10049",
-     "stock": true,
-     "titulo": "Pokémon TCG Mega Evolution Pitch Black Elite Trainer Box ETB English Sealed"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 95.0,
-     "envio": 17.0,
-     "total": 112.0,
-     "url": "https://www.ebay.nl/itm/407177081993?_skw=Pok%C3%A9mon+Pitch+Black+elite+trainer&hash=item5ecda53489%3Ag%3AteoAAeSwsDVqkeYV&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=cartasnl&toolid=10049",
-     "stock": true,
-     "titulo": "Pokémon Pitch Black Elite Trainer Box ETB ENG ENGLISH - Sealed, in hand"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 101.5,
-     "envio": 12.0,
-     "total": 113.5,
-     "url": "https://www.ebay.nl/itm/366546615210?_skw=Pok%C3%A9mon+Pitch+Black+elite+trainer&hash=item5557e17baa%3Ag%3A8H8AAeSwNm9qWROH&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=cartasnl&toolid=10049",
-     "stock": true,
-     "titulo": "Pokémon - Pitch Black - Elite Trainer Box ETB ENG Sealed | In Hand"
-    }
-   ],
-   "u": "/nl/producto/pokemon-elite-trainer-box-pitch-black-en/"
-  },
-  {
    "id": "Pokémon|Caja de sobres|game mega munikis zero|JP",
    "juego": "Pokémon",
    "tipo": "Caja de sobres",
@@ -1544,6 +1966,28 @@
    "u": "/nl/producto/pokemon-lata-mega-clefable-ex-4-carta-promo/"
   },
   {
+   "id": "Pokémon|Caja de sobres|paldea evolved englisch|EN",
+   "juego": "Pokémon",
+   "tipo": "Caja de sobres",
+   "coleccion": "Paldea Evolved ( ) (englisch",
+   "idioma": "EN",
+   "nombre": "Scarlet & Violet Paldea Evolved Display (36 Booster) (englisch) Pokemon",
+   "img": "https://www.gate-to-the-games.de/media/image/product/115575/lg/pokemon-karten-scarlet-violet-paldea-evolved-display-36-booster-englisch.png",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 399.9,
+     "envio": 14.9,
+     "total": 414.8,
+     "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Scarlet-Violet-Paldea-Evolved-Display-36-Booster-englisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-caja-de-sobres-paldea-evolved-englisch-en/"
+  },
+  {
    "id": "Pokémon|Caja de sobres|schwarz weiss kaufen im shop gttg|?",
    "juego": "Pokémon",
    "tipo": "Caja de sobres",
@@ -1630,6 +2074,50 @@
     }
    ],
    "u": "/nl/producto/pokemon-caja-de-sobres-schwert-schild-fusions-angriff/"
+  },
+  {
+   "id": "Pokémon|Sobre|schwert schild silberne sturmwinde deutsch|DE",
+   "juego": "Pokémon",
+   "tipo": "Sobre",
+   "coleccion": "Schwert & Schild Silberne Sturmwinde (deutsch",
+   "idioma": "DE",
+   "nombre": "Schwert & Schild Silberne Sturmwinde Booster (deutsch) Pokemon",
+   "img": "https://www.gate-to-the-games.de/media/image/product/108922/lg/pokemon-karten-schwert-schild-silberne-sturmwinde-booster-deutsch.png",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 17.9,
+     "envio": 2.89,
+     "total": 20.79,
+     "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Schwert-Schild-Silberne-Sturmwinde-Booster-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-sobre-schwert-schild-silberne-sturmwinde-deutsch-de/"
+  },
+  {
+   "id": "Pokémon|Caja de sobres|schwert schild silberne sturmwinde deutsch|DE",
+   "juego": "Pokémon",
+   "tipo": "Caja de sobres",
+   "coleccion": "Schwert & Schild Silberne Sturmwinde ( ) (deutsch",
+   "idioma": "DE",
+   "nombre": "Schwert & Schild Silberne Sturmwinde Display (36 Booster) (deutsch) Pokemon",
+   "img": "https://www.gate-to-the-games.de/media/image/product/108925/lg/pokemon-karten-schwert-schild-silberne-sturmwinde-display-36-booster-deutsch.jpg",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 599.9,
+     "envio": 14.9,
+     "total": 614.8,
+     "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Schwert-Schild-Silberne-Sturmwinde-Display-36-Booster-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-caja-de-sobres-schwert-schild-silberne-sturmwinde-deutsch-de/"
   },
   {
    "id": "Pokémon|Sobre|schwert schild strahlende sterne deutsch|DE",
@@ -1980,6 +2468,94 @@
    "u": "/nl/producto/pokemon-baraja-v-battle-deck-victini-v-englisch-gunstig-online-en/"
   },
   {
+   "id": "Pokémon|Sobre|zenit der konige deutsch gunstig online|DE",
+   "juego": "Pokémon",
+   "tipo": "Sobre",
+   "coleccion": "Zenit der Könige: (deutsch) günstig online",
+   "idioma": "DE",
+   "nombre": "Zenit der Könige: Booster (deutsch) Pokemon günstig online",
+   "img": "https://www.gate-to-the-games.de/media/image/product/110521/lg/pokemon-karten-zenit-der-koenige-booster-deutsch.png",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 39.9,
+     "envio": 2.89,
+     "total": 42.79,
+     "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Zenit-der-Koenige-Booster-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-sobre-zenit-der-konige-deutsch-gunstig-online-de/"
+  },
+  {
+   "id": "Pokémon|Lata|zenit der konige galar zapdos tin box deutsch|DE",
+   "juego": "Pokémon",
+   "tipo": "Lata",
+   "coleccion": "Zenit der Könige: Galar Zapdos Tin Box (deutsch",
+   "idioma": "DE",
+   "nombre": "Zenit der Könige: Galar Zapdos Tin Box (deutsch) Pokemon",
+   "img": "https://www.gate-to-the-games.de/media/image/product/110515/lg/pokemon-karten-zenit-der-koenige-galar-zapdos-tin-box-deutsch.png",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 119.9,
+     "envio": 5.89,
+     "total": 125.79,
+     "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Zenit-der-Koenige-Galar-Zapdos-Tin-Box-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/pokemon-lata-zenit-der-konige-galar-zapdos-tin-box-deutsch-de/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|glorious victors|EN",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "Glorious Victors !",
+   "idioma": "EN",
+   "nombre": "Booster Box Display (24 Sobres) Inglés Glorious Victors — Yu-Gi-Oh!",
+   "img": "https://www.tcgacademy.es/f/products/img-UKKRx3g1X2GGkgaQ94nra8W1fEiN1Z.jpg",
+   "sobres": 24,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 75.0,
+     "envio": 16.95,
+     "total": 91.95,
+     "url": "https://www.tcgacademy.es/yugioh/booster-box/yugioh-glorious-victors-booster-box-display-24-sobres-en",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-glorious-victors-en/"
+  },
+  {
+   "id": "Magic|Caja de sobres|the hobbit magic the gathering|ES",
+   "juego": "Magic",
+   "tipo": "Caja de sobres",
+   "coleccion": "The Hobbit Magic: The Gathering",
+   "idioma": "ES",
+   "nombre": "Booster Box Español — The Hobbit — Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/magic-the-gathering-the-hobbit-caja-de-sobres-30-esp.webp",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 179.95,
+     "envio": 16.95,
+     "total": 196.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/booster-box/booster-box-castellano",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-caja-de-sobres-the-hobbit-magic-the-gathering-es/"
+  },
+  {
    "id": "One Piece|Caja de sobres|op15|JP",
    "juego": "One Piece",
    "tipo": "Caja de sobres",
@@ -2120,6 +2696,28 @@
     }
    ],
    "u": "/nl/producto/one-piece-caja-de-sobres-op16-jp/"
+  },
+  {
+   "id": "Magic|Caja de sobres|juego tortugas ninja magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Caja de sobres",
+   "coleccion": "Juego Tortugas Ninja Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Caja de Sobres de Juego — Tortugas Ninja Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/images/products/store/tmnt-play-booster-box-en.webp",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 89.95,
+     "envio": 16.95,
+     "total": 106.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/booster-box/magic-tmnt-play-booster-box-en",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-caja-de-sobres-juego-tortugas-ninja-magic-the-gathering/"
   },
   {
    "id": "Yu-Gi-Oh!|Colección|legendary collection|EN",
@@ -2326,6 +2924,28 @@
    "u": "/nl/producto/magic-baraja-fallout-en/"
   },
   {
+   "id": "One Piece|Caja de sobres|op14|?",
+   "juego": "One Piece",
+   "tipo": "Caja de sobres",
+   "coleccion": "OP14 The Azure Sea's Seven EB04",
+   "idioma": "",
+   "nombre": "One Piece Caja 24 Sobres OP14 The Azure Sea's Seven EB04",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/OP-14_Mejor_Carta_Pokemillon.png?v=1771337446",
+   "sobres": 24,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 229.99,
+     "envio": 11.95,
+     "total": 241.94,
+     "url": "https://www.pokemillon.com/products/caja-op-14-the-azure-sea-seven?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/one-piece-caja-de-sobres-op14/"
+  },
+  {
    "id": "One Piece|Sobre|eb05|?",
    "juego": "One Piece",
    "tipo": "Sobre",
@@ -2436,6 +3056,28 @@
    "u": "/nl/producto/one-piece-sobre-op18/"
   },
   {
+   "id": "Magic|Caja de sobres|play reality fracture magic the gathering|EN",
+   "juego": "Magic",
+   "tipo": "Caja de sobres",
+   "coleccion": "Play Reality Fracture Magic: The Gathering",
+   "idioma": "EN",
+   "nombre": "Play Booster Box — Inglés — Reality Fracture — Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/play-booster-box-ingles-reality-fracture.jpg",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 134.95,
+     "envio": 16.95,
+     "total": 151.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/booster-box/play-booster-box-reality-fracture-ingles",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-caja-de-sobres-play-reality-fracture-magic-the-gathering-en/"
+  },
+  {
    "id": "One Piece|Baraja|st04|?",
    "juego": "One Piece",
    "tipo": "Baraja",
@@ -2502,26 +3144,48 @@
    "u": "/nl/producto/yu-gi-oh-caja-de-sobres-beyond-the-brave/"
   },
   {
-   "id": "Yu-Gi-Oh!|Caja de sobres|battles of legend glorious gallery|?",
+   "id": "Yu-Gi-Oh!|Sobre|amazing defenders englisch gunstig online|EN",
    "juego": "Yu-Gi-Oh!",
-   "tipo": "Caja de sobres",
-   "coleccion": "! Battles of Legend: Glorious Gallery !",
-   "idioma": "",
-   "nombre": "Yugioh! | Booster Box 24 Sobres Battles of Legend: Glorious Gallery Yu-Gi-Oh!",
-   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-05-27195815.png?v=1782470542",
-   "sobres": 24,
+   "tipo": "Sobre",
+   "coleccion": "Amazing Defenders - englisch günstig online",
+   "idioma": "EN",
+   "nombre": "Amazing Defenders Booster - englisch Yugioh günstig online",
+   "img": "https://www.gate-to-the-games.de/media/image/product/109504/lg/yugioh-karten-amazing-defenders-booster-englisch.png",
+   "sobres": 1,
    "ofertas": [
     {
-     "tienda": "pokemillon",
-     "precio": 62.9,
-     "envio": 11.95,
-     "total": 74.85,
-     "url": "https://www.pokemillon.com/products/yu-gi-oh-caja-battles-of-legend-glorious-gallery?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "tienda": "gatetogames",
+     "precio": 2.79,
+     "envio": 2.89,
+     "total": 5.68,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Amazing-Defenders-Booster-englisch",
      "stock": true,
      "titulo": null
     }
    ],
-   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-battles-of-legend-glorious-gallery/"
+   "u": "/nl/producto/yu-gi-oh-sobre-amazing-defenders-englisch-gunstig-online-en/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|amazing defenders englisch gunstig online|EN",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "Amazing Defenders - englisch günstig online",
+   "idioma": "EN",
+   "nombre": "Amazing Defenders Display - englisch Yugioh günstig online",
+   "img": "https://www.gate-to-the-games.de/media/image/product/109503/lg/yugioh-karten-amazing-defenders-display-englisch.jpg",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 79.9,
+     "envio": 14.9,
+     "total": 94.8,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Amazing-Defenders-Display-englisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-amazing-defenders-englisch-gunstig-online-en/"
   },
   {
    "id": "Yu-Gi-Oh!|Sobre|ancient guardians 5 stuck auf deutsch gunstig bestellen|DE",
@@ -2744,6 +3408,116 @@
    "u": "/nl/producto/yu-gi-oh-caja-de-sobres-battles-of-legend-hero-s-revenge-box/"
   },
   {
+   "id": "Yu-Gi-Oh!|Sobre|battles of legend monstrous revenge 5 stuck deutsch|DE",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Sobre",
+   "coleccion": "Battles of Legend: Monstrous Revenge (5 Stück) - deutsch",
+   "idioma": "DE",
+   "nombre": "Battles of Legend: Monstrous Revenge Booster (5 Stück) - deutsch Yugioh",
+   "img": "https://www.gate-to-the-games.de/media/image/product/115556/lg/yugioh-karten-battles-of-legend-monstrous-revenge-booster-5-stueck-deutsch.png",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 13.49,
+     "envio": 2.89,
+     "total": 16.38,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Battles-of-Legend-Monstrous-Revenge-Booster-5-Stueck-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-sobre-battles-of-legend-monstrous-revenge-5-stuck-deutsch-de/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Sobre|battles of legend monstrous revenge deutsch|DE",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Sobre",
+   "coleccion": "Battles of Legend: Monstrous Revenge - deutsch",
+   "idioma": "DE",
+   "nombre": "Battles of Legend: Monstrous Revenge Booster - deutsch Yugioh",
+   "img": "https://www.gate-to-the-games.de/media/image/product/115555/lg/yugioh-karten-battles-of-legend-monstrous-revenge-booster-deutsch.png",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 2.99,
+     "envio": 2.89,
+     "total": 5.88,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Battles-of-Legend-Monstrous-Revenge-Booster-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-sobre-battles-of-legend-monstrous-revenge-deutsch-de/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Sobre|battles of legend monstrous revenge englisch|EN",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Sobre",
+   "coleccion": "Battles of Legend: Monstrous Revenge - englisch",
+   "idioma": "EN",
+   "nombre": "Battles of Legend: Monstrous Revenge Booster - englisch Yugioh",
+   "img": "https://www.gate-to-the-games.de/media/image/product/115557/lg/yugioh-karten-battles-of-legend-monstrous-revenge-booster-englisch.png",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 2.99,
+     "envio": 2.89,
+     "total": 5.88,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Battles-of-Legend-Monstrous-Revenge-Booster-englisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-sobre-battles-of-legend-monstrous-revenge-englisch-en/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Sobre|battles of legend monstrous revenge tuckbox deutsch gunstig online|DE",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Sobre",
+   "coleccion": "Battles of Legend: Monstrous Revenge Tuckbox - deutsch günstig online",
+   "idioma": "DE",
+   "nombre": "Battles of Legend: Monstrous Revenge Booster Tuckbox - deutsch Yugioh günstig online",
+   "img": "https://www.gate-to-the-games.de/media/image/product/117372/lg/yugioh-karten-battles-of-legend-monstrous-revenge-tuckbox-deutsch.jpg",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 8.39,
+     "envio": 2.89,
+     "total": 11.28,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Battles-of-Legend-Monstrous-Revenge-Tuckbox-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-sobre-battles-of-legend-monstrous-revenge-tuckbox-deutsch-gunstig-onlin/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|battles of legend monstrous revenge englisch|EN",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "Battles of Legend: Monstrous Revenge - englisch",
+   "idioma": "EN",
+   "nombre": "Battles of Legend: Monstrous Revenge Display - englisch Yugioh",
+   "img": "https://www.gate-to-the-games.de/media/image/product/115558/lg/yugioh-karten-battles-of-legend-monstrous-revenge-display-englisch.png",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 54.9,
+     "envio": 14.9,
+     "total": 69.8,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Battles-of-Legend-Monstrous-Revenge-Display-englisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-battles-of-legend-monstrous-revenge-englisch-en/"
+  },
+  {
    "id": "Yu-Gi-Oh!|Caja de sobres|battles of legend relentless revenge box|?",
    "juego": "Yu-Gi-Oh!",
    "tipo": "Caja de sobres",
@@ -2830,6 +3604,28 @@
     }
    ],
    "u": "/nl/producto/one-piece-blister-the-world-s-strongest-warriors-op17-en/"
+  },
+  {
+   "id": "Dragon Ball|Caja de sobres|fb 13 dbscg fusion world|EN",
+   "juego": "Dragon Ball",
+   "tipo": "Caja de sobres",
+   "coleccion": "FB-13 DBSCG Fusion World",
+   "idioma": "EN",
+   "nombre": "Booster Box Display (24 sobres) Inglés FB-13 — DBSCG Fusion World Dragon Ball",
+   "img": null,
+   "sobres": 24,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 79.95,
+     "envio": 16.95,
+     "total": 96.9,
+     "url": "https://www.tcgacademy.es/dragon-ball/booster-box/dragon-ball-booster-box-display-24-sobres-ingles-fb-13-en",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/dragon-ball-caja-de-sobres-fb-13-dbscg-fusion-world-en/"
   },
   {
    "id": "Yu-Gi-Oh!|Sobre|breakers of shadow gunstig|?",
@@ -2978,6 +3774,28 @@
    "u": "/nl/producto/magic-bundle-gift-edition-marvel-super-heroes-en/"
   },
   {
+   "id": "Magic|Bundle|marvel super heroes magic the gathering|EN",
+   "juego": "Magic",
+   "tipo": "Bundle",
+   "coleccion": "Marvel Super Heroes Magic: The Gathering",
+   "idioma": "EN",
+   "nombre": "Bundle Inglés — Marvel Super Heroes — Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/bbnfsingepijrgnjemsri59n_EN.webp",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 59.95,
+     "envio": 16.95,
+     "total": 76.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/bundles/bundle-ingles-marvel",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-bundle-marvel-super-heroes-magic-the-gathering-en/"
+  },
+  {
    "id": "Magic|Bundle|secrets of strixhaven fat|?",
    "juego": "Magic",
    "tipo": "Bundle",
@@ -2998,6 +3816,28 @@
     }
    ],
    "u": "/nl/producto/magic-bundle-secrets-of-strixhaven-fat/"
+  },
+  {
+   "id": "Magic|Bundle|the hobbit magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Bundle",
+   "coleccion": "The Hobbit Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Bundle — The Hobbit — Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/magic-the-gathering-the-hobbit-bundle-ingles.webp",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 64.95,
+     "envio": 16.95,
+     "total": 81.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/bundles/bundle",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-bundle-the-hobbit-magic-the-gathering/"
   },
   {
    "id": "Yu-Gi-Oh!|Sobre|burst of destiny deutsch gunstig online|DE",
@@ -3132,6 +3972,50 @@
    "u": "/nl/producto/magic-caja-de-sobres-aetherdrift-play-boosters-en/"
   },
   {
+   "id": "Magic|Caja de sobres|juego marvel super heroes magic the gathering|ES",
+   "juego": "Magic",
+   "tipo": "Caja de sobres",
+   "coleccion": "Juego Marvel Super Heroes Magic: The Gathering",
+   "idioma": "ES",
+   "nombre": "Caja de Sobres de Juego Español — Marvel Super Heroes — Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/GFDFGHNBGHJ_SP_Play.webp",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 159.95,
+     "envio": 16.95,
+     "total": 176.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/booster-box/caja-de-sobres-de-juego-espanol",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-caja-de-sobres-juego-marvel-super-heroes-magic-the-gathering-es/"
+  },
+  {
+   "id": "Magic|Caja de sobres|juego marvel super heroes magic the gathering|EN",
+   "juego": "Magic",
+   "tipo": "Caja de sobres",
+   "coleccion": "Juego Marvel Super Heroes Magic: The Gathering",
+   "idioma": "EN",
+   "nombre": "Caja de Sobres de Juego Inglés — Marvel Super Heroes — Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/bbnfsingepijrgnj3sSoPf_EN.webp",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 159.95,
+     "envio": 16.95,
+     "total": 176.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/booster-box/caja-de-sobres-de-juego-ingles",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-caja-de-sobres-juego-marvel-super-heroes-magic-the-gathering-en/"
+  },
+  {
    "id": "Yu-Gi-Oh!|Caja de sobres|! alliance insight|EN",
    "juego": "Yu-Gi-Oh!",
    "tipo": "Caja de sobres",
@@ -3170,46 +4054,6 @@
     }
    ],
    "u": "/nl/producto/yu-gi-oh-caja-de-sobres-alliance-insight-en/"
-  },
-  {
-   "id": "Yu-Gi-Oh!|Caja de sobres|! glorious victors|EN",
-   "juego": "Yu-Gi-Oh!",
-   "tipo": "Caja de sobres",
-   "coleccion": "! Glorious Victors",
-   "idioma": "EN",
-   "nombre": "Caja de sobres ! Glorious Victors Yu-Gi-Oh! (EN)",
-   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-11-28213056.png?v=1795897974",
-   "sobres": 36,
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 22.61,
-     "envio": 22.85,
-     "total": 45.46,
-     "url": "https://www.ebay.nl/itm/117572606462?_skw=Yu-Gi-Oh%21+%21+Glorious+Victors+booster++box&hash=item1b5fdf99fe%3Ag%3AIWIAAeSwcfdrJDmZ&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=cartasnl&toolid=10049",
-     "stock": true,
-     "titulo": "Konami Yu-Gi-Oh! TCG Glorious Victors Booster Box 1st Edition English 2023"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 52.12,
-     "envio": 20.0,
-     "total": 72.12,
-     "url": "https://www.ebay.nl/itm/366879184171?_skw=Yu-Gi-Oh%21+%21+Glorious+Victors+booster++box&hash=item556bb4152b%3Ag%3APf4AAeSw9zFrHqJs&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=cartasnl&toolid=10049",
-     "stock": true,
-     "titulo": "YuGiOh Glorious Victors English Booster Box Factory Sealed "
-    },
-    {
-     "tienda": "ebay",
-     "precio": 56.53,
-     "envio": 19.12,
-     "total": 75.65,
-     "url": "https://www.ebay.nl/itm/206625310449?_skw=Yu-Gi-Oh%21+%21+Glorious+Victors+booster++box&hash=item301bd406f1%3Ag%3AY04AAeSwoX9qzqRm&amdata=enc%3AAQAMAAABEDjpraP0y%2FlFjxwOn%2FEnhiJkEdxx4CY9R07PoyBo55nGuRfEBHmr92rOyJzCHOAPgAoLLJxcuY7Gmsd%2Fg8S0rhPVYxSSPWwRoFran31om5M0PWd6Cg1itgjKVFlCplZDcZjetv6OGc2%2Bs7FxvfhYpA0vQ2uLQF%2BUxMGksItUnoxqPBzFI8HL4OnStyCmXAedK8fEXSo7erf212eFz14MQ%2B7pLZXvIDE%2BfJ2UozH%2BWrzSANrPd3BIdCS88rsnGqfELxCLROkGSgu3cN9CJTfRA62%2BVzkSxu1knRHL1oT63nPshTeKgeE0CtkgHGz4FVZlDbA6sF7qj1Jjkju46FQITO3WCzIr8Z4woW6kgt4UsTaw&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=cartasnl&toolid=10049",
-     "stock": true,
-     "titulo": "YuGiOh Glorious Victors English Booster Box Factory Sealed *IN STOCK"
-    }
-   ],
-   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-glorious-victors-en/"
   },
   {
    "id": "Yu-Gi-Oh!|Caja de sobres|! phantom revenge|EN",
@@ -3838,6 +4682,50 @@
    "u": "/nl/producto/magic-caja-de-sobres-marvel-spider-man-play-en/"
   },
   {
+   "id": "Magic|Baraja|case tortugas ninja turtle power commander deck x4 magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Baraja",
+   "coleccion": "Case Tortugas Ninja Turtle Power! Commander Deck (X4) Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Case Tortugas Ninja — Turtle Power! Commander Deck (X4) Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/img-IgcAtXb3jj6vIN7BOKJNm8vQBhS5FP.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 184.95,
+     "envio": 16.95,
+     "total": 201.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/commander/magic-tmnt-turtle-power-commander-deck-x4",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-baraja-case-tortugas-ninja-turtle-power-commander-deck-x4-magic-the-gather/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|chaos impact englisch gunstig online|EN",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "Chaos Impact - englisch günstig online",
+   "idioma": "EN",
+   "nombre": "Chaos Impact Display - englisch Yugioh günstig online",
+   "img": "https://www.gate-to-the-games.de/media/image/product/111743/lg/yugioh-karten-chaos-impact-display-englisch.png",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 99.99,
+     "envio": 14.9,
+     "total": 114.89,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Chaos-Impact-Display-englisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-chaos-impact-englisch-gunstig-online-en/"
+  },
+  {
    "id": "Yu-Gi-Oh!|Sobre|circuit break gunstig online|?",
    "juego": "Yu-Gi-Oh!",
    "tipo": "Sobre",
@@ -3880,6 +4768,28 @@
     }
    ],
    "u": "/nl/producto/yu-gi-oh-caja-de-sobres-circuit-break-box-deutsch-kaufen-de/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|code of the duelist englisch gunstig|EN",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "Code of the Duelist - englisch günstig",
+   "idioma": "EN",
+   "nombre": "Code of the Duelist Display - englisch Yugioh günstig",
+   "img": "https://www.gate-to-the-games.de/media/image/product/111744/lg/yugioh-karten-code-of-the-duelist-display-englisch.png",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 59.9,
+     "envio": 14.9,
+     "total": 74.8,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Code-of-the-Duelist-Display-englisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-code-of-the-duelist-englisch-gunstig-en/"
   },
   {
    "id": "Yu-Gi-Oh!|Sobre|cosmo blazer deutsch 1 auflage kaufen im shop gttg|DE",
@@ -3968,6 +4878,72 @@
     }
    ],
    "u": "/nl/producto/yu-gi-oh-caja-de-sobres-cybernetic-horizon-special-edition-gunstig/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Sobre|cyberstorm access deutsch gunstig online|DE",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Sobre",
+   "coleccion": "Cyberstorm Access - deutsch günstig online",
+   "idioma": "DE",
+   "nombre": "Cyberstorm Access Booster - deutsch Yugioh günstig online",
+   "img": "https://www.gate-to-the-games.de/media/image/product/111145/lg/yugioh-karten-cyberstorm-access-booster-deutsch.png",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 2.79,
+     "envio": 2.89,
+     "total": 5.68,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Cyberstorm-Access-Booster-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-sobre-cyberstorm-access-deutsch-gunstig-online-de/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|cyberstorm access deutsch gunstig online|DE",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "Cyberstorm Access - deutsch günstig online",
+   "idioma": "DE",
+   "nombre": "Cyberstorm Access Display - deutsch Yugioh günstig online",
+   "img": "https://www.gate-to-the-games.de/media/image/product/111144/lg/yugioh-karten-cyberstorm-access-display-deutsch.png",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 69.9,
+     "envio": 14.9,
+     "total": 84.8,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Cyberstorm-Access-Display-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-cyberstorm-access-deutsch-gunstig-online-de/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|cyberstorm access englisch gunstig online|EN",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "Cyberstorm Access - englisch günstig online",
+   "idioma": "EN",
+   "nombre": "Cyberstorm Access Display - englisch Yugioh günstig online",
+   "img": "https://www.gate-to-the-games.de/media/image/product/111148/lg/yugioh-karten-cyberstorm-access-display-englisch.png",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 49.9,
+     "envio": 14.9,
+     "total": 64.8,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Cyberstorm-Access-Display-englisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-cyberstorm-access-englisch-gunstig-online-en/"
   },
   {
    "id": "Yu-Gi-Oh!|Sobre|dark neostorm deutsch gunstig online|DE",
@@ -4366,6 +5342,50 @@
    "u": "/nl/producto/lorcana-caja-de-sobres-especial-tio-gilito/"
   },
   {
+   "id": "Lorcana|Baraja|das erste kapitel starter deck bernstein und amethyst englisch gunstig|EN",
+   "juego": "Lorcana",
+   "tipo": "Baraja",
+   "coleccion": "Das Erste Kapitel - Starter Deck Bernstein und Amethyst (Englisch) günstig",
+   "idioma": "EN",
+   "nombre": "Disney Lorcana: Das Erste Kapitel - Starter Deck Bernstein und Amethyst (Englisch) günstig",
+   "img": "https://www.gate-to-the-games.de/media/image/product/117624/lg/ravensburger-disney-lorcana-das-erste-kapitel-starter-deck-bernstein-und-amethyst-englisch.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 19.9,
+     "envio": 5.89,
+     "total": 25.79,
+     "url": "https://www.gate-to-the-games.de/Ravensburger-Disney-Lorcana-Das-Erste-Kapitel-Starter-Deck-Bernstein-und-Amethyst-Englisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/lorcana-baraja-das-erste-kapitel-starter-deck-bernstein-und-amethyst-englisch-gu/"
+  },
+  {
+   "id": "Lorcana|Baraja|das erste kapitel starter deck saphir und stahl englisch gunstig|EN",
+   "juego": "Lorcana",
+   "tipo": "Baraja",
+   "coleccion": "Das Erste Kapitel - Starter Deck Saphir und Stahl (Englisch) günstig",
+   "idioma": "EN",
+   "nombre": "Disney Lorcana: Das Erste Kapitel - Starter Deck Saphir und Stahl (Englisch) günstig",
+   "img": "https://www.gate-to-the-games.de/media/image/product/117623/lg/ravensburger-disney-lorcana-das-erste-kapitel-starter-deck-saphir-und-stahl-englisch.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 19.9,
+     "envio": 5.89,
+     "total": 25.79,
+     "url": "https://www.gate-to-the-games.de/Ravensburger-Disney-Lorcana-Das-Erste-Kapitel-Starter-Deck-Saphir-und-Stahl-Englisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/lorcana-baraja-das-erste-kapitel-starter-deck-saphir-und-stahl-englisch-gunstig/"
+  },
+  {
    "id": "Lorcana|Caja de sobres|the first chapter 1tfc 2025|JP",
    "juego": "Lorcana",
    "tipo": "Caja de sobres",
@@ -4518,6 +5538,94 @@
     }
    ],
    "u": "/nl/producto/yu-gi-oh-sobre-duel-overload-auf-deutsch-gunstig-bestellen-bei-gttg-de/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Sobre|duelist nexus 5 stuck deutsch gunstig|DE",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Sobre",
+   "coleccion": "Duelist Nexus (5 Stück) - deutsch günstig",
+   "idioma": "DE",
+   "nombre": "Duelist Nexus Booster (5 Stück) - deutsch Yugioh günstig",
+   "img": "https://www.gate-to-the-games.de/media/image/product/115681/lg/yugioh-karten-duelist-nexus-booster-5-stueck-deutsch.png",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 13.49,
+     "envio": 2.89,
+     "total": 16.38,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Duelist-Nexus-Booster-5-Stueck-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-sobre-duelist-nexus-5-stuck-deutsch-gunstig-de/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Sobre|duelist nexus deutsch gunstig online|DE",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Sobre",
+   "coleccion": "Duelist Nexus - deutsch günstig online",
+   "idioma": "DE",
+   "nombre": "Duelist Nexus Booster - deutsch Yugioh günstig online",
+   "img": "https://www.gate-to-the-games.de/media/image/product/115680/lg/yugioh-karten-duelist-nexus-booster-deutsch.png",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 2.79,
+     "envio": 2.89,
+     "total": 5.68,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Duelist-Nexus-Booster-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-sobre-duelist-nexus-deutsch-gunstig-online-de/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Sobre|duelist nexus englisch gunstig online|EN",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Sobre",
+   "coleccion": "Duelist Nexus - englisch günstig online",
+   "idioma": "EN",
+   "nombre": "Duelist Nexus Booster - englisch Yugioh günstig online",
+   "img": "https://www.gate-to-the-games.de/media/image/product/115683/lg/yugioh-karten-duelist-nexus-booster-englisch.png",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 2.79,
+     "envio": 2.89,
+     "total": 5.68,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Duelist-Nexus-Booster-englisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-sobre-duelist-nexus-englisch-gunstig-online-en/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|duelist nexus englisch gunstig online|EN",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "Duelist Nexus - englisch günstig online",
+   "idioma": "EN",
+   "nombre": "Duelist Nexus Display - englisch Yugioh günstig online",
+   "img": "https://www.gate-to-the-games.de/media/image/product/115682/lg/yugioh-karten-duelist-nexus-display-englisch.png",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 39.99,
+     "envio": 14.9,
+     "total": 54.89,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Duelist-Nexus-Display-englisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-duelist-nexus-englisch-gunstig-online-en/"
   },
   {
    "id": "Yu-Gi-Oh!|Sobre|duelist dimensional guardians|?",
@@ -4806,6 +5914,28 @@
    "u": "/nl/producto/yu-gi-oh-lata-gold-sarcophagus-mega-tin-box-2019-deutsch-gunstig-online-de/"
   },
   {
+   "id": "Yu-Gi-Oh!|Sobre|hidden arsenal 2 englisch gunstig online|EN",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Sobre",
+   "coleccion": "Hidden Arsenal 2 - englisch günstig online",
+   "idioma": "EN",
+   "nombre": "Hidden Arsenal 2 Booster - englisch Yugioh günstig online",
+   "img": "https://www.gate-to-the-games.de/media/image/product/117230/lg/yugioh-karten-hidden-arsenal-2-booster-englisch.png",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 14.49,
+     "envio": 2.89,
+     "total": 17.38,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Hidden-Arsenal-2-Booster-englisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-sobre-hidden-arsenal-2-englisch-gunstig-online-en/"
+  },
+  {
    "id": "Yu-Gi-Oh!|Caja de sobres|hidden arsenal chapter 1 englisch gunstig|EN",
    "juego": "Yu-Gi-Oh!",
    "tipo": "Caja de sobres",
@@ -4914,6 +6044,72 @@
     }
    ],
    "u": "/nl/producto/yu-gi-oh-caja-de-sobres-ignition-assault-special-edition-g-nstig/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|invasion of chaos 25th anniversary deutsch|DE",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "Invasion of Chaos 25th Anniversary - deutsch",
+   "idioma": "DE",
+   "nombre": "Invasion of Chaos 25th Anniversary Display - deutsch Yugioh",
+   "img": "https://www.gate-to-the-games.de/media/image/product/110663/lg/yugioh-karten-invasion-of-chaos-25th-anniversary-display-deutsch.jpg",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 139.9,
+     "envio": 14.9,
+     "total": 154.8,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Invasion-of-Chaos-25th-Anniversary-Display-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-invasion-of-chaos-25th-anniversary-deutsch-de/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|invasion of chaos 25th anniversary englisch|EN",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "Invasion of Chaos 25th Anniversary - englisch",
+   "idioma": "EN",
+   "nombre": "Invasion of Chaos 25th Anniversary Display - englisch Yugioh",
+   "img": "https://www.gate-to-the-games.de/media/image/product/110664/lg/yugioh-karten-invasion-of-chaos-25th-anniversary-display-englisch.png",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 129.9,
+     "envio": 14.9,
+     "total": 144.8,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Invasion-of-Chaos-25th-Anniversary-Display-englisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-invasion-of-chaos-25th-anniversary-englisch-en/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|invasion vengeance englisch gunstig|EN",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "Invasion: Vengeance - englisch günstig",
+   "idioma": "EN",
+   "nombre": "Invasion: Vengeance Display - englisch Yugioh günstig",
+   "img": "https://www.gate-to-the-games.de/media/image/product/111742/lg/yugioh-karten-invasion-vengeance-display-englisch.png",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 79.9,
+     "envio": 14.9,
+     "total": 94.8,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Invasion-Vengeance-Display-englisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-invasion-vengeance-englisch-gunstig-en/"
   },
   {
    "id": "Yu-Gi-Oh!|Sobre|king s court englisch gunstig online|EN",
@@ -5068,6 +6264,72 @@
     }
    ],
    "u": "/nl/producto/yu-gi-oh-caja-de-sobres-legacy-of-the-valiant-deutsch-1-auflage-de/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|legend of blue eyes white dragon 25th anniversary deutsch|DE",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "Legend of Blue-Eyes White Dragon 25th Anniversary - deutsch",
+   "idioma": "DE",
+   "nombre": "Legend of Blue-Eyes White Dragon 25th Anniversary Display - deutsch Yugioh",
+   "img": "https://www.gate-to-the-games.de/media/image/product/110665/lg/yugioh-karten-legend-of-blue-eyes-white-dragon-25th-anniversary-display-deutsch.jpg",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 179.9,
+     "envio": 14.9,
+     "total": 194.8,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Legend-of-Blue-Eyes-White-Dragon-25th-Anniversary-Display-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-legend-of-blue-eyes-white-dragon-25th-anniversary-deutsc/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Colección|legendary collection 25th anniversary edition deutsch|DE",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Colección",
+   "coleccion": "Legendary Collection: 25th Anniversary Edition (deutsch",
+   "idioma": "DE",
+   "nombre": "Legendary Collection: 25th Anniversary Edition (deutsch) Yugioh",
+   "img": "https://www.gate-to-the-games.de/media/image/product/110647/lg/yugioh-karten-legendary-collection-25th-anniversary-edition-deutsch.png",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 59.9,
+     "envio": 14.9,
+     "total": 74.8,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Legendary-Collection-25th-Anniversary-Edition-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-coleccion-legendary-collection-25th-anniversary-edition-deutsch-de/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Colección|legendary collection 25th anniversary edition englisch|EN",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Colección",
+   "coleccion": "Legendary Collection: 25th Anniversary Edition (englisch",
+   "idioma": "EN",
+   "nombre": "Legendary Collection: 25th Anniversary Edition (englisch) Yugioh",
+   "img": "https://www.gate-to-the-games.de/media/image/product/110648/lg/yugioh-karten-legendary-collection-25th-anniversary-edition-englisch.png",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 59.9,
+     "envio": 14.9,
+     "total": 74.8,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Legendary-Collection-25th-Anniversary-Edition-englisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-coleccion-legendary-collection-25th-anniversary-edition-englisch-en/"
   },
   {
    "id": "Yu-Gi-Oh!|Sobre|legendary duelists magical hero 5 stuck deutsch|DE",
@@ -5246,6 +6508,116 @@
    "u": "/nl/producto/yu-gi-oh-caja-de-sobres-legendary-duelists-duels-from-the-deep-deutsch-de/"
   },
   {
+   "id": "Yu-Gi-Oh!|Sobre|legendary duelists soulburning volcano 5 stuck deutsch|DE",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Sobre",
+   "coleccion": "Legendary Duelists: Soulburning Volcano (5 Stück) - deutsch",
+   "idioma": "DE",
+   "nombre": "Legendary Duelists: Soulburning Volcano Booster (5 Stück) - deutsch Yugioh",
+   "img": "https://www.gate-to-the-games.de/media/image/product/116647/lg/yugioh-karten-legendary-duelists-soulburning-volcano-booster-5-stueck-deutsch.png",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 9.95,
+     "envio": 2.89,
+     "total": 12.84,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Legendary-Duelists-Soulburning-Volcano-Booster-5-Stueck-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-sobre-legendary-duelists-soulburning-volcano-5-stuck-deutsch-de/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Sobre|legendary duelists soulburning volcano deutsch|DE",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Sobre",
+   "coleccion": "Legendary Duelists: Soulburning Volcano - deutsch",
+   "idioma": "DE",
+   "nombre": "Legendary Duelists: Soulburning Volcano Booster - deutsch Yugioh",
+   "img": "https://www.gate-to-the-games.de/media/image/product/116646/lg/yugioh-karten-legendary-duelists-soulburning-volcano-booster-deutsch.png",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 2.29,
+     "envio": 2.89,
+     "total": 5.18,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Legendary-Duelists-Soulburning-Volcano-Booster-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-sobre-legendary-duelists-soulburning-volcano-deutsch-de/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Sobre|legendary duelists soulburning volcano englisch|EN",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Sobre",
+   "coleccion": "Legendary Duelists: Soulburning Volcano - englisch",
+   "idioma": "EN",
+   "nombre": "Legendary Duelists: Soulburning Volcano Booster - englisch Yugioh",
+   "img": "https://www.gate-to-the-games.de/media/image/product/116649/lg/yugioh-karten-legendary-duelists-soulburning-volcano-booster-englisch.png",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 1.79,
+     "envio": 2.89,
+     "total": 4.68,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Legendary-Duelists-Soulburning-Volcano-Booster-englisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-sobre-legendary-duelists-soulburning-volcano-englisch-en/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|legendary duelists soulburning volcano deutsch|DE",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "Legendary Duelists: Soulburning Volcano - deutsch",
+   "idioma": "DE",
+   "nombre": "Legendary Duelists: Soulburning Volcano Display - deutsch Yugioh",
+   "img": "https://www.gate-to-the-games.de/media/image/product/116645/lg/yugioh-karten-legendary-duelists-soulburning-volcano-display-deutsch.png",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 44.9,
+     "envio": 14.9,
+     "total": 59.8,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Legendary-Duelists-Soulburning-Volcano-Display-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-legendary-duelists-soulburning-volcano-deutsch-de/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|legendary duelists soulburning volcano englisch|EN",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "Legendary Duelists: Soulburning Volcano - englisch",
+   "idioma": "EN",
+   "nombre": "Legendary Duelists: Soulburning Volcano Display - englisch Yugioh",
+   "img": "https://www.gate-to-the-games.de/media/image/product/116648/lg/yugioh-karten-legendary-duelists-soulburning-volcano-display-englisch.png",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 44.9,
+     "envio": 14.9,
+     "total": 59.8,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Legendary-Duelists-Soulburning-Volcano-Display-englisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-legendary-duelists-soulburning-volcano-englisch-en/"
+  },
+  {
    "id": "Yu-Gi-Oh!|Sobre|legendary duelists synchro storm deutsch gunstig|DE",
    "juego": "Yu-Gi-Oh!",
    "tipo": "Sobre",
@@ -5378,6 +6750,28 @@
    "u": "/nl/producto/yu-gi-oh-sobre-lightning-overdrive-deutsch-gunstig-online-de/"
   },
   {
+   "id": "Yu-Gi-Oh!|Sobre|lightning overdrive englisch gunstig online|EN",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Sobre",
+   "coleccion": "Lightning Overdrive Englisch günstig online",
+   "idioma": "EN",
+   "nombre": "Lightning Overdrive Booster Englisch Yugioh günstig online",
+   "img": "https://www.gate-to-the-games.de/media/image/product/110656/lg/yugioh-karten-lightning-overdrive-booster-englisch.jpg",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 2.49,
+     "envio": 2.89,
+     "total": 5.38,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Lightning-Overdrive-Booster-Englisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-sobre-lightning-overdrive-englisch-gunstig-online-en/"
+  },
+  {
    "id": "Yu-Gi-Oh!|Caja de sobres|lightning overdrive gunstig online|?",
    "juego": "Yu-Gi-Oh!",
    "tipo": "Caja de sobres",
@@ -5398,6 +6792,50 @@
     }
    ],
    "u": "/nl/producto/yu-gi-oh-caja-de-sobres-lightning-overdrive-gunstig-online/"
+  },
+  {
+   "id": "Magic|Baraja|magic marvel super heroes los cuatro fantasticos commander deck magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Baraja",
+   "coleccion": "Magic Marvel Super Heroes Los Cuatro Fantásticos Commander Deck Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Magic Marvel Super Heroes — Los Cuatro Fantásticos Commander Deck Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/images/products/magic-cuatro-fantasticos-commander.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 62.5,
+     "envio": 16.95,
+     "total": 79.45,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/commander/magic-cuatro-fantasticos-commander",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-baraja-magic-marvel-super-heroes-los-cuatro-fantasticos-commander-deck-mag/"
+  },
+  {
+   "id": "Magic|Baraja|magic marvel super heroes wakanda forever commander deck magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Baraja",
+   "coleccion": "Magic Marvel Super Heroes Wakanda Forever Commander Deck Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Magic Marvel Super Heroes — Wakanda Forever Commander Deck Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/images/products/magic-wakanda-forever-commander.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 62.5,
+     "envio": 16.95,
+     "total": 79.45,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/commander/magic-wakanda-forever-commander",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-baraja-magic-marvel-super-heroes-wakanda-forever-commander-deck-magic-the/"
   },
   {
    "id": "Magic|Bundle|star trek gift and special beam me up|?",
@@ -5576,6 +7014,28 @@
    "u": "/nl/producto/magic-baraja-vehicle-rush-challenger-deck-gunstig/"
   },
   {
+   "id": "Magic|Caja de sobres|marvel super heroes play magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Caja de sobres",
+   "coleccion": "Marvel Super Heroes Play Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Marvel Super Heroes — Play Booster Box Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/magic/marvel-super-heroes-play-booster-box-IIoLqEtgnjOfVW14DN04H50oHdgx5s.png",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 144.95,
+     "envio": 16.95,
+     "total": 161.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/booster-box/magic-marvel-super-heroes-play-booster-box",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-caja-de-sobres-marvel-super-heroes-play-magic-the-gathering/"
+  },
+  {
    "id": "Yu-Gi-Oh!|Caja de sobres|maximum gold el dorado lid box deutsch|DE",
    "juego": "Yu-Gi-Oh!",
    "tipo": "Caja de sobres",
@@ -5618,6 +7078,72 @@
     }
    ],
    "u": "/nl/producto/yu-gi-oh-caja-de-sobres-maximum-gold-el-dorado-lid-box-unlimited-deutsch-de/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Sobre|maze of memories deutsch gunstig online|DE",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Sobre",
+   "coleccion": "Maze of Memories - deutsch günstig online",
+   "idioma": "DE",
+   "nombre": "Maze of Memories Booster - deutsch Yugioh günstig online",
+   "img": "https://www.gate-to-the-games.de/media/image/product/110659/lg/yugioh-karten-maze-of-memories-booster-deutsch.jpg",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 3.49,
+     "envio": 2.89,
+     "total": 6.38,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Maze-of-Memories-Booster-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-sobre-maze-of-memories-deutsch-gunstig-online-de/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Sobre|maze of memories englisch gunstig online|EN",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Sobre",
+   "coleccion": "Maze of Memories - englisch günstig online",
+   "idioma": "EN",
+   "nombre": "Maze of Memories Booster - englisch Yugioh günstig online",
+   "img": "https://www.gate-to-the-games.de/media/image/product/110661/lg/yugioh-karten-maze-of-memories-booster-englisch.png",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 2.79,
+     "envio": 2.89,
+     "total": 5.68,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Maze-of-Memories-Booster-englisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-sobre-maze-of-memories-englisch-gunstig-online-en/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|maze of memories englisch gunstig online|EN",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "Maze of Memories - englisch günstig online",
+   "idioma": "EN",
+   "nombre": "Maze of Memories Display - englisch Yugioh günstig online",
+   "img": "https://www.gate-to-the-games.de/media/image/product/110662/lg/yugioh-karten-maze-of-memories-display-englisch.png",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 59.9,
+     "envio": 14.9,
+     "total": 74.8,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Maze-of-Memories-Display-englisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-maze-of-memories-englisch-gunstig-online-en/"
   },
   {
    "id": "Yu-Gi-Oh!|Lata|mega tin 2016 kaiba obelisk raritat englisch|EN",
@@ -5752,6 +7278,50 @@
    "u": "/nl/producto/yu-gi-oh-lata-mega-tin-box-2022-tin-of-the-pharaoh-s-gods/"
   },
   {
+   "id": "Yu-Gi-Oh!|Lata|mega tin box 2023 25th anniversary tin dueling heroes deutsch|DE",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Lata",
+   "coleccion": "Mega Tin Box 2023: 25th Anniversary Tin: Dueling Heroes - deutsch",
+   "idioma": "DE",
+   "nombre": "Mega Tin Box 2023: 25th Anniversary Tin: Dueling Heroes - deutsch Yugioh",
+   "img": "https://www.gate-to-the-games.de/media/image/product/115677/lg/yugioh-mega-tin-box-2023-25th-anniversary-tin-dueling-heroes-deutsch.png",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 14.9,
+     "envio": 5.89,
+     "total": 20.79,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Mega-Tin-Box-2023-25th-Anniversary-Tin-Dueling-Heroes-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-lata-mega-tin-box-2023-25th-anniversary-tin-dueling-heroes-deutsch-de/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Lata|mega tin box 2023 25th anniversary tin dueling heroes englisch|EN",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Lata",
+   "coleccion": "Mega Tin Box 2023: 25th Anniversary Tin: Dueling Heroes - englisch",
+   "idioma": "EN",
+   "nombre": "Mega Tin Box 2023: 25th Anniversary Tin: Dueling Heroes - englisch Yugioh",
+   "img": "https://www.gate-to-the-games.de/media/image/product/115678/lg/yugioh-mega-tin-box-2023-25th-anniversary-tin-dueling-heroes-englisch.png",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 15.9,
+     "envio": 5.89,
+     "total": 21.79,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Mega-Tin-Box-2023-25th-Anniversary-Tin-Dueling-Heroes-englisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-lata-mega-tin-box-2023-25th-anniversary-tin-dueling-heroes-englisch-en/"
+  },
+  {
    "id": "Yu-Gi-Oh!|Lata|mega tin 2021 tin of ancient battles deutsch|DE",
    "juego": "Yu-Gi-Oh!",
    "tipo": "Lata",
@@ -5774,6 +7344,402 @@
    "u": "/nl/producto/yu-gi-oh-lata-mega-tin-2021-tin-of-ancient-battles-deutsch-de/"
   },
   {
+   "id": "Yu-Gi-Oh!|Caja de sobres|metal raiders 25th anniversary deutsch|DE",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "Metal Raiders 25th Anniversary - deutsch",
+   "idioma": "DE",
+   "nombre": "Metal Raiders 25th Anniversary Display - deutsch Yugioh",
+   "img": "https://www.gate-to-the-games.de/media/image/product/110667/lg/yugioh-karten-metal-raiders-25th-anniversary-display-deutsch.jpg",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 179.9,
+     "envio": 14.9,
+     "total": 194.8,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Metal-Raiders-25th-Anniversary-Display-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-metal-raiders-25th-anniversary-deutsch-de/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|metal raiders 25th anniversary englisch|EN",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "Metal Raiders 25th Anniversary - englisch",
+   "idioma": "EN",
+   "nombre": "Metal Raiders 25th Anniversary Display - englisch Yugioh",
+   "img": "https://www.gate-to-the-games.de/media/image/product/110668/lg/yugioh-karten-metal-raiders-25th-anniversary-display-englisch.png",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 149.9,
+     "envio": 14.9,
+     "total": 164.8,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Metal-Raiders-25th-Anniversary-Display-englisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-metal-raiders-25th-anniversary-englisch-en/"
+  },
+  {
+   "id": "Magic|Caja de sobres|nauctis el reino sumergido juego magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Caja de sobres",
+   "coleccion": "Nauctis El Reino Sumergido Juego ( ) Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Nauctis El Reino Sumergido — Caja de Sobres de Juego (30 Sobres) Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/magic-the-gathering/magic-nauctis-booster-box-es.jpg",
+   "sobres": 30,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 129.95,
+     "envio": 16.95,
+     "total": 146.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/booster-box/magic-nauctis-caja-de-sobres-de-juego-es",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-caja-de-sobres-nauctis-el-reino-sumergido-juego-magic-the-gathering/"
+  },
+  {
+   "id": "Magic|Bundle|nauctis the sunken realm magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Bundle",
+   "coleccion": "Nauctis The Sunken Realm Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Nauctis The Sunken Realm — Bundle Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/magic-the-gathering/magic-nauctis-bundle.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 49.95,
+     "envio": 16.95,
+     "total": 66.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/bundles/magic-nauctis-bundle-en",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-bundle-nauctis-the-sunken-realm-magic-the-gathering/"
+  },
+  {
+   "id": "Magic|Caja de sobres|nauctis the sunken realm juego magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Caja de sobres",
+   "coleccion": "Nauctis The Sunken Realm Juego ( ) Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Nauctis The Sunken Realm — Caja de Sobres de Juego (30 Sobres) Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/magic-the-gathering/magic-nauctis-booster-box-en.jpg",
+   "sobres": 30,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 129.95,
+     "envio": 16.95,
+     "total": 146.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/booster-box/magic-nauctis-caja-de-sobres-de-juego-en",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-caja-de-sobres-nauctis-the-sunken-realm-juego-magic-the-gathering/"
+  },
+  {
+   "id": "Magic|Bundle|nauctis the sunken realm secret lair magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Bundle",
+   "coleccion": "Nauctis The Sunken Realm Secret Lair Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Nauctis The Sunken Realm — Secret Lair Bundle Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/magic-the-gathering/magic-nauctis-secret-lair-bundle.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 109.95,
+     "envio": 16.95,
+     "total": 126.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/especiales/magic-nauctis-secret-lair-bundle-en",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-bundle-nauctis-the-sunken-realm-secret-lair-magic-the-gathering/"
+  },
+  {
+   "id": "Magic|Baraja|nauctis commander blood in the water magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Baraja",
+   "coleccion": "Nauctis Commander Blood in the Water Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Nauctis — Mazo Commander Blood in the Water Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/magic-the-gathering/magic-nauctis-mazo-blood-in-the-water.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 49.95,
+     "envio": 16.95,
+     "total": 66.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/commander/magic-nauctis-mazo-commander-blood-in-the-water-en",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-baraja-nauctis-commander-blood-in-the-water-magic-the-gathering/"
+  },
+  {
+   "id": "Magic|Baraja|nauctis commander edicion premium blood in the water magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Baraja",
+   "coleccion": "Nauctis Commander Edición Prémium Blood in the Water Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Nauctis — Mazo Commander Edición Prémium Blood in the Water Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/magic-the-gathering/magic-nauctis-mazo-premium-blood-in-the-water.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 89.95,
+     "envio": 16.95,
+     "total": 106.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/commander/magic-nauctis-mazo-commander-premium-blood-in-the-water-en",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-baraja-nauctis-commander-edicion-premium-blood-in-the-water-magic-the-gath/"
+  },
+  {
+   "id": "Magic|Baraja|nauctis commander edicion premium merfolk regiment magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Baraja",
+   "coleccion": "Nauctis Commander Edición Prémium Merfolk Regiment Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Nauctis — Mazo Commander Edición Prémium Merfolk Regiment Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/magic-the-gathering/magic-nauctis-mazo-premium-merfolk-regiment.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 89.95,
+     "envio": 16.95,
+     "total": 106.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/commander/magic-nauctis-mazo-commander-premium-merfolk-regiment-en",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-baraja-nauctis-commander-edicion-premium-merfolk-regiment-magic-the-gather/"
+  },
+  {
+   "id": "Magic|Baraja|nauctis commander edicion premium seal the deal magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Baraja",
+   "coleccion": "Nauctis Commander Edición Prémium Seal the Deal Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Nauctis — Mazo Commander Edición Prémium Seal the Deal Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/magic-the-gathering/magic-nauctis-mazo-premium-seal-the-deal.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 89.95,
+     "envio": 16.95,
+     "total": 106.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/commander/magic-nauctis-mazo-commander-premium-seal-the-deal-en",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-baraja-nauctis-commander-edicion-premium-seal-the-deal-magic-the-gathering/"
+  },
+  {
+   "id": "Magic|Baraja|nauctis commander edicion premium terrors of the abyss magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Baraja",
+   "coleccion": "Nauctis Commander Edición Prémium Terrors of the Abyss Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Nauctis — Mazo Commander Edición Prémium Terrors of the Abyss Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/magic-the-gathering/magic-nauctis-mazo-premium-terrors-of-the-abyss.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 89.95,
+     "envio": 16.95,
+     "total": 106.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/commander/magic-nauctis-mazo-commander-premium-terrors-of-the-abyss-en",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-baraja-nauctis-commander-edicion-premium-terrors-of-the-abyss-magic-the-ga/"
+  },
+  {
+   "id": "Magic|Baraja|nauctis commander merfolk regiment magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Baraja",
+   "coleccion": "Nauctis Commander Merfolk Regiment Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Nauctis — Mazo Commander Merfolk Regiment Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/magic-the-gathering/magic-nauctis-mazo-merfolk-regiment.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 49.95,
+     "envio": 16.95,
+     "total": 66.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/commander/magic-nauctis-mazo-commander-merfolk-regiment-en",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-baraja-nauctis-commander-merfolk-regiment-magic-the-gathering/"
+  },
+  {
+   "id": "Magic|Baraja|nauctis commander negocios focalizados magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Baraja",
+   "coleccion": "Nauctis Commander Negocios Focalizados Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Nauctis — Mazo Commander Negocios Focalizados Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/magic-the-gathering/magic-nauctis-mazo-seal-the-deal.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 49.95,
+     "envio": 16.95,
+     "total": 66.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/commander/magic-nauctis-mazo-commander-seal-the-deal-es",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-baraja-nauctis-commander-negocios-focalizados-magic-the-gathering/"
+  },
+  {
+   "id": "Magic|Baraja|nauctis commander regimiento tritonido magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Baraja",
+   "coleccion": "Nauctis Commander Regimiento Tritónido Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Nauctis — Mazo Commander Regimiento Tritónido Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/magic-the-gathering/magic-nauctis-mazo-merfolk-regiment.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 49.95,
+     "envio": 16.95,
+     "total": 66.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/commander/magic-nauctis-mazo-commander-merfolk-regiment-es",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-baraja-nauctis-commander-regimiento-tritonido-magic-the-gathering/"
+  },
+  {
+   "id": "Magic|Baraja|nauctis commander sangre hirviente magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Baraja",
+   "coleccion": "Nauctis Commander Sangre Hirviente Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Nauctis — Mazo Commander Sangre Hirviente Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/magic-the-gathering/magic-nauctis-mazo-blood-in-the-water.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 49.95,
+     "envio": 16.95,
+     "total": 66.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/commander/magic-nauctis-mazo-commander-blood-in-the-water-es",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-baraja-nauctis-commander-sangre-hirviente-magic-the-gathering/"
+  },
+  {
+   "id": "Magic|Baraja|nauctis commander seal the deal magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Baraja",
+   "coleccion": "Nauctis Commander Seal the Deal Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Nauctis — Mazo Commander Seal the Deal Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/magic-the-gathering/magic-nauctis-mazo-seal-the-deal.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 49.95,
+     "envio": 16.95,
+     "total": 66.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/commander/magic-nauctis-mazo-commander-seal-the-deal-en",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-baraja-nauctis-commander-seal-the-deal-magic-the-gathering/"
+  },
+  {
+   "id": "Magic|Baraja|nauctis commander terrores abismo magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Baraja",
+   "coleccion": "Nauctis Commander Terrores Abismo Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Nauctis — Mazo Commander Terrores del Abismo Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/magic-the-gathering/magic-nauctis-mazo-terrors-of-the-abyss.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 49.95,
+     "envio": 16.95,
+     "total": 66.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/commander/magic-nauctis-mazo-commander-terrors-of-the-abyss-es",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-baraja-nauctis-commander-terrores-abismo-magic-the-gathering/"
+  },
+  {
+   "id": "Magic|Baraja|nauctis commander terrors of the abyss magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Baraja",
+   "coleccion": "Nauctis Commander Terrors of the Abyss Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Nauctis — Mazo Commander Terrors of the Abyss Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/magic-the-gathering/magic-nauctis-mazo-terrors-of-the-abyss.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 49.95,
+     "envio": 16.95,
+     "total": 66.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/commander/magic-nauctis-mazo-commander-terrors-of-the-abyss-en",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-baraja-nauctis-commander-terrors-of-the-abyss-magic-the-gathering/"
+  },
+  {
    "id": "One Piece|Caja de sobres|eb03|?",
    "juego": "One Piece",
    "tipo": "Caja de sobres",
@@ -5794,28 +7760,6 @@
     }
    ],
    "u": "/nl/producto/one-piece-caja-de-sobres-eb03/"
-  },
-  {
-   "id": "One Piece|Caja de sobres|op14|?",
-   "juego": "One Piece",
-   "tipo": "Caja de sobres",
-   "coleccion": "OP14 The Azure Sea's Seven EB04",
-   "idioma": "",
-   "nombre": "One Piece Caja 24 Sobres OP14 The Azure Sea's Seven EB04",
-   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/OP-14_Mejor_Carta_Pokemillon.png?v=1771337446",
-   "sobres": 24,
-   "ofertas": [
-    {
-     "tienda": "pokemillon",
-     "precio": 229.99,
-     "envio": 11.95,
-     "total": 241.94,
-     "url": "https://www.pokemillon.com/products/caja-op-14-the-azure-sea-seven?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/nl/producto/one-piece-caja-de-sobres-op14/"
   },
   {
    "id": "One Piece|Caja de sobres|op15|?",
@@ -6126,6 +8070,138 @@
    "u": "/nl/producto/yu-gi-oh-caja-de-sobres-phantom-rage-box-deutsch-gunstig-kaufen-de/"
   },
   {
+   "id": "Yu-Gi-Oh!|Sobre|pharaoh s servant deutsch 25th gunstig|DE",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Sobre",
+   "coleccion": "Pharaoh's Servant - Deutsch 25th günstig",
+   "idioma": "DE",
+   "nombre": "Pharaoh's Servant Booster - Deutsch 25th Yugioh günstig",
+   "img": "https://www.gate-to-the-games.de/media/image/product/115594/lg/yugioh-karten-pharaohs-servant-booster-deutsch-25th-quarter-century.png",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 6.49,
+     "envio": 2.89,
+     "total": 9.38,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Pharaohs-Servant-Booster-Deutsch-25th-Quarter-Century",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-sobre-pharaoh-s-servant-deutsch-25th-gunstig-de/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|pharaohs servant 25th anniversary deutsch|DE",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "Pharaoh’s Servant 25th Anniversary - deutsch",
+   "idioma": "DE",
+   "nombre": "Pharaoh’s Servant 25th Anniversary Display - deutsch Yugioh",
+   "img": "https://www.gate-to-the-games.de/media/image/product/110669/lg/yugioh-karten-pharaohs-servant-25th-anniversary-display-deutsch.jpg",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 139.9,
+     "envio": 14.9,
+     "total": 154.8,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Pharaohs-Servant-25th-Anniversary-Display-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-pharaohs-servant-25th-anniversary-deutsch-de/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|pharaohs servant 25th anniversary englisch|EN",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "Pharaoh’s Servant 25th Anniversary - englisch",
+   "idioma": "EN",
+   "nombre": "Pharaoh’s Servant 25th Anniversary Display - englisch Yugioh",
+   "img": "https://www.gate-to-the-games.de/media/image/product/110670/lg/yugioh-karten-pharaohs-servant-25th-anniversary-display-englisch.png",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 129.9,
+     "envio": 14.9,
+     "total": 144.8,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Pharaohs-Servant-25th-Anniversary-Display-englisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-pharaohs-servant-25th-anniversary-englisch-en/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Sobre|photon hypernova englisch gunstig online|EN",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Sobre",
+   "coleccion": "Photon Hypernova - englisch günstig online",
+   "idioma": "EN",
+   "nombre": "Photon Hypernova Booster - englisch Yugioh günstig online",
+   "img": "https://www.gate-to-the-games.de/media/image/product/109510/lg/yugioh-karten-photon-hypernova-booster-englisch.png",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 3.9,
+     "envio": 2.89,
+     "total": 6.79,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Photon-Hypernova-Booster-englisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-sobre-photon-hypernova-englisch-gunstig-online-en/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|photon hypernova deutsch gunstig online|DE",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "Photon Hypernova - deutsch günstig online",
+   "idioma": "DE",
+   "nombre": "Photon Hypernova Display - deutsch Yugioh günstig online",
+   "img": "https://www.gate-to-the-games.de/media/image/product/109506/lg/yugioh-karten-photon-hypernova-display-deutsch.jpg",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 79.9,
+     "envio": 14.9,
+     "total": 94.8,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Photon-Hypernova-Display-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-photon-hypernova-deutsch-gunstig-online-de/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|photon hypernova englisch gunstig online|EN",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "Photon Hypernova - englisch günstig online",
+   "idioma": "EN",
+   "nombre": "Photon Hypernova Display - englisch Yugioh günstig online",
+   "img": "https://www.gate-to-the-games.de/media/image/product/109509/lg/yugioh-karten-photon-hypernova-display-englisch.jpg",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 79.9,
+     "envio": 14.9,
+     "total": 94.8,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Photon-Hypernova-Display-englisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-photon-hypernova-englisch-gunstig-online-en/"
+  },
+  {
    "id": "Yu-Gi-Oh!|Sobre|power of the elements englisch gunstig|EN",
    "juego": "Yu-Gi-Oh!",
    "tipo": "Sobre",
@@ -6280,6 +8356,138 @@
    "u": "/nl/producto/yu-gi-oh-sobre-rising-rampage-deutsch-gunstig-online-de/"
   },
   {
+   "id": "Yu-Gi-Oh!|Caja de sobres|rising rampage englisch gunstig online|EN",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "Rising Rampage - englisch günstig online",
+   "idioma": "EN",
+   "nombre": "Rising Rampage Display - englisch Yugioh günstig online",
+   "img": "https://www.gate-to-the-games.de/media/image/product/111741/lg/yugioh-karten-rising-rampage-display-englisch.png",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 94.99,
+     "envio": 14.9,
+     "total": 109.89,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Rising-Rampage-Display-englisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-rising-rampage-englisch-gunstig-online-en/"
+  },
+  {
+   "id": "One Piece|Baraja|st07|?",
+   "juego": "One Piece",
+   "tipo": "Baraja",
+   "coleccion": "STARTER DECK - Big Mom Pirates ST-07 (japanisch) günstig",
+   "idioma": "",
+   "nombre": "STARTER DECK - Big Mom Pirates ST-07 (japanisch) One Piece günstig",
+   "img": "https://www.gate-to-the-games.de/media/image/product/115582/lg/one-piece-card-game-starter-deck-big-mom-pirates-st-07-japanisch.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 23.9,
+     "envio": 5.89,
+     "total": 29.79,
+     "url": "https://www.gate-to-the-games.de/One-Piece-Card-Game-STARTER-DECK-Big-Mom-Pirates-ST-07-japanisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/one-piece-baraja-st07/"
+  },
+  {
+   "id": "One Piece|Baraja|st08|?",
+   "juego": "One Piece",
+   "tipo": "Baraja",
+   "coleccion": "STARTER DECK - Monkey D. Luffy ST-08 (japanisch) günstig",
+   "idioma": "",
+   "nombre": "STARTER DECK - Monkey D. Luffy ST-08 (japanisch) One Piece günstig",
+   "img": "https://www.gate-to-the-games.de/media/image/product/115583/lg/one-piece-card-game-starter-deck-monkey-d-luffy-st-08-japanisch.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 19.9,
+     "envio": 5.89,
+     "total": 25.79,
+     "url": "https://www.gate-to-the-games.de/One-Piece-Card-Game-STARTER-DECK-Monkey-D-Luffy-ST-08-japanisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/one-piece-baraja-st08/"
+  },
+  {
+   "id": "One Piece|Baraja|st08|EN",
+   "juego": "One Piece",
+   "tipo": "Baraja",
+   "coleccion": "STARTER DECK - Monkey.D.Luffy ST-08 (englisch) günstig",
+   "idioma": "EN",
+   "nombre": "STARTER DECK - Monkey.D.Luffy ST-08 (englisch) One Piece günstig",
+   "img": "https://www.gate-to-the-games.de/media/image/product/117602/lg/one-piece-card-game-starter-deck-monkey-d-luffy-st-08-englisch.png",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 14.9,
+     "envio": 5.89,
+     "total": 20.79,
+     "url": "https://www.gate-to-the-games.de/One-Piece-Card-Game-STARTER-DECK-Monkey-D-Luffy-ST-08-englisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/one-piece-baraja-st08-en/"
+  },
+  {
+   "id": "One Piece|Baraja|st06|?",
+   "juego": "One Piece",
+   "tipo": "Baraja",
+   "coleccion": "STARTER DECK - Navy ST-06 (japanisch) günstig",
+   "idioma": "",
+   "nombre": "STARTER DECK - Navy ST-06 (japanisch) One Piece günstig",
+   "img": "https://www.gate-to-the-games.de/media/image/product/110436/lg/one-piece-card-game-starter-deck-navy-st-06-japanisch.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 15.9,
+     "envio": 5.89,
+     "total": 21.79,
+     "url": "https://www.gate-to-the-games.de/One-Piece-Card-Game-STARTER-DECK-Navy-ST-06-japanisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/one-piece-baraja-st06/"
+  },
+  {
+   "id": "One Piece|Baraja|st09|EN",
+   "juego": "One Piece",
+   "tipo": "Baraja",
+   "coleccion": "STARTER DECK - Yamato ST-09 (englisch) günstig",
+   "idioma": "EN",
+   "nombre": "STARTER DECK - Yamato ST-09 (englisch) One Piece günstig",
+   "img": "https://www.gate-to-the-games.de/media/image/product/117603/lg/one-piece-card-game-starter-deck-yamato-st-09-englisch.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 15.9,
+     "envio": 5.89,
+     "total": 21.79,
+     "url": "https://www.gate-to-the-games.de/One-Piece-Card-Game-STARTER-DECK-Yamato-ST-09-englisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/one-piece-baraja-st09-en/"
+  },
+  {
    "id": "Yu-Gi-Oh!|Sobre|secret slayers deutsch gunstig online|DE",
    "juego": "Yu-Gi-Oh!",
    "tipo": "Sobre",
@@ -6322,6 +8530,28 @@
     }
    ],
    "u": "/nl/producto/yu-gi-oh-caja-de-sobres-secret-slayers-box-deutsch-gunstig-kaufen-de/"
+  },
+  {
+   "id": "Magic|Bundle|secretos strixhaven magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Bundle",
+   "coleccion": "Secretos Strixhaven Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Secretos de Strixhaven — Bundle Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/images/products/store/strixhaven-bundle.webp",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 55.95,
+     "envio": 16.95,
+     "total": 72.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/bundles/magic-strixhaven-bundle",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-bundle-secretos-strixhaven-magic-the-gathering/"
   },
   {
    "id": "Yu-Gi-Oh!|Caja de sobres|secrets of eternity gunstig|?",
@@ -6456,6 +8686,94 @@
    "u": "/nl/producto/yu-gi-oh-caja-de-sobres-speed-duel-gx-midterm-paradox-mini-box-englisch-en/"
   },
   {
+   "id": "Yu-Gi-Oh!|Caja de sobres|spell ruler 25th anniversary deutsch|DE",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "Spell Ruler 25th Anniversary - deutsch",
+   "idioma": "DE",
+   "nombre": "Spell Ruler 25th Anniversary Display - deutsch Yugioh",
+   "img": "https://www.gate-to-the-games.de/media/image/product/110671/lg/yugioh-karten-spell-ruler-25th-anniversary-display-deutsch.jpg",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 129.9,
+     "envio": 14.9,
+     "total": 144.8,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Spell-Ruler-25th-Anniversary-Display-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-spell-ruler-25th-anniversary-deutsch-de/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|spell ruler 25th anniversary englisch|EN",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "Spell Ruler 25th Anniversary - englisch",
+   "idioma": "EN",
+   "nombre": "Spell Ruler 25th Anniversary Display - englisch Yugioh",
+   "img": "https://www.gate-to-the-games.de/media/image/product/110672/lg/yugioh-karten-spell-ruler-25th-anniversary-display-englisch.png",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 139.9,
+     "envio": 14.9,
+     "total": 154.8,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Spell-Ruler-25th-Anniversary-Display-englisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-spell-ruler-25th-anniversary-englisch-en/"
+  },
+  {
+   "id": "Magic|Bundle|star trek edicion regalo magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Bundle",
+   "coleccion": "Star Trek Edición Regalo Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Star Trek — Bundle Edición Regalo Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/magic/star-trek-114091-7k8RMcTl7MnR29t12JOJnVvIEo2A0U.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 84.95,
+     "envio": 16.95,
+     "total": 101.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/bundles/magic-star-trek-bundle-gift-edition-en",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-bundle-star-trek-edicion-regalo-magic-the-gathering/"
+  },
+  {
+   "id": "Magic|Bundle|star trek magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Bundle",
+   "coleccion": "Star Trek Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Star Trek — Bundle Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/magic/star-trek-114092-r30mCLm73CLeCySjwnAjKD4oWZ80ty.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 60.95,
+     "envio": 16.95,
+     "total": 77.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/bundles/magic-star-trek-bundle-en",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-bundle-star-trek-magic-the-gathering/"
+  },
+  {
    "id": "Digimon|Baraja|starter deck giga green st 4 gunstig online|EN",
    "juego": "Digimon",
    "tipo": "Baraja",
@@ -6566,6 +8884,50 @@
    "u": "/nl/producto/yu-gi-oh-baraja-starter-deck-kaiba-reloaded-englische-ausgabe-en/"
   },
   {
+   "id": "Dragon Ball|Baraja|starter deck ultimate awakened power sd21 englisch gunstig|EN",
+   "juego": "Dragon Ball",
+   "tipo": "Baraja",
+   "coleccion": "Starter Deck Ultimate Awakened Power SD21 (englisch) günstig",
+   "idioma": "EN",
+   "nombre": "Starter Deck Ultimate Awakened Power SD21 (englisch) Dragon Ball Super günstig",
+   "img": "https://www.gate-to-the-games.de/media/image/product/110615/lg/dragon-ball-super-starter-deck-ultimate-awakened-power-sd21-englisch.png",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 13.9,
+     "envio": 5.89,
+     "total": 19.79,
+     "url": "https://www.gate-to-the-games.de/Dragon-Ball-Super-Starter-Deck-Ultimate-Awakened-Power-SD21-englisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/dragon-ball-baraja-starter-deck-ultimate-awakened-power-sd21-englisch-gunstig-en/"
+  },
+  {
+   "id": "Dragon Ball|Caja de sobres|st02|EN",
+   "juego": "Dragon Ball",
+   "tipo": "Caja de sobres",
+   "coleccion": "Story ST-02 DBSCG Fusion World",
+   "idioma": "EN",
+   "nombre": "Story Booster Display Inglés ST-02 — DBSCG Fusion World Dragon Ball",
+   "img": null,
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 79.95,
+     "envio": 16.95,
+     "total": 96.9,
+     "url": "https://www.tcgacademy.es/dragon-ball/booster-box/dragon-ball-story-booster-display-ingles-st-02-en",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/dragon-ball-caja-de-sobres-st02-en/"
+  },
+  {
    "id": "Yu-Gi-Oh!|Baraja|structure deck albaz strike deutsch gunstig|DE",
    "juego": "Yu-Gi-Oh!",
    "tipo": "Baraja",
@@ -6608,6 +8970,28 @@
     }
    ],
    "u": "/nl/producto/yu-gi-oh-baraja-structure-deck-albaz-strike-englisch-gunstig-en/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Baraja|structure deck beware of traptrix deutsch gunstig|DE",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Baraja",
+   "coleccion": "Structure Deck Beware of Traptrix - deutsch günstig",
+   "idioma": "DE",
+   "nombre": "Structure Deck Beware of Traptrix - deutsch Yugioh günstig",
+   "img": "https://www.gate-to-the-games.de/media/image/product/110613/lg/yugioh-karten-structure-deck-beware-of-traptrix-deutsch.png",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 24.9,
+     "envio": 5.89,
+     "total": 30.79,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Structure-Deck-Beware-of-Traptrix-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-baraja-structure-deck-beware-of-traptrix-deutsch-gunstig-de/"
   },
   {
    "id": "Yu-Gi-Oh!|Baraja|structure deck cyber dragon revolution deutsch gunstig|DE",
@@ -6962,6 +9346,28 @@
    "u": "/nl/producto/yu-gi-oh-baraja-structure-deck-spirit-charmers-gunstig-kaufen-bei-gttg/"
   },
   {
+   "id": "Yu-Gi-Oh!|Baraja|structure deck the crimson king deutsch gunstig|DE",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Baraja",
+   "coleccion": "Structure Deck The Crimson King - deutsch günstig",
+   "idioma": "DE",
+   "nombre": "Structure Deck The Crimson King - deutsch Yugioh günstig",
+   "img": "https://www.gate-to-the-games.de/media/image/product/116650/lg/yugioh-karten-structure-deck-the-crimson-king-deutsch.jpg",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 9.9,
+     "envio": 5.89,
+     "total": 15.79,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Structure-Deck-The-Crimson-King-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-baraja-structure-deck-the-crimson-king-deutsch-gunstig-de/"
+  },
+  {
    "id": "Yu-Gi-Oh!|Baraja|structure deck wave of light deutsch gunstig|DE",
    "juego": "Yu-Gi-Oh!",
    "tipo": "Baraja",
@@ -7314,6 +9720,50 @@
    "u": "/nl/producto/yu-gi-oh-lata-tin-of-lost-memories-mega-tin-box-2020-deutsch-gunstig-online-de/"
   },
   {
+   "id": "Magic|Bundle|tortugas ninja special pizza magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Bundle",
+   "coleccion": "Tortugas Ninja Special Pizza Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Tortugas Ninja — Special Bundle Pizza Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/images/products/store/tmnt-special-bundle-pizza.webp",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 69.95,
+     "envio": 16.95,
+     "total": 86.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/bundles/magic-tmnt-special-bundle-pizza",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-bundle-tortugas-ninja-special-pizza-magic-the-gathering/"
+  },
+  {
+   "id": "Magic|Baraja|tortugas ninja turtle power commander deck magic the gathering|?",
+   "juego": "Magic",
+   "tipo": "Baraja",
+   "coleccion": "Tortugas Ninja Turtle Power! Commander Deck Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Tortugas Ninja — Turtle Power! Commander Deck Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/images/products/store/tmnt-turtle-power-cmd.webp",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 44.95,
+     "envio": 16.95,
+     "total": 61.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/commander/magic-tmnt-turtle-power-commander-deck",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/magic-baraja-tortugas-ninja-turtle-power-commander-deck-magic-the-gathering/"
+  },
+  {
    "id": "Magic|Baraja|trial deck puella magi madoka magica side story weiss schwarz magic the gathering|?",
    "juego": "Magic",
    "tipo": "Baraja",
@@ -7422,6 +9872,116 @@
     }
    ],
    "u": "/nl/producto/dragon-ball-sobre-unison-warrior-series-set-2-vermilion-bloodline-b11-gunstig/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Sobre|wild survivors 5 stuck deutsch karten|DE",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Sobre",
+   "coleccion": "Wild Survivors (5 Stück) - deutsch Karten",
+   "idioma": "DE",
+   "nombre": "Wild Survivors Booster (5 Stück) - deutsch Yugioh Karten",
+   "img": "https://www.gate-to-the-games.de/media/image/product/111829/lg/yugioh-karten-wild-survivors-booster-5-stueck-deutsch.png",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 13.49,
+     "envio": 2.89,
+     "total": 16.38,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Wild-Survivors-Booster-5-Stueck-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-sobre-wild-survivors-5-stuck-deutsch-karten-de/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Sobre|wild survivors deutsch karten gunstig|DE",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Sobre",
+   "coleccion": "Wild Survivors - deutsch Karten günstig",
+   "idioma": "DE",
+   "nombre": "Wild Survivors Booster - deutsch Yugioh Karten günstig",
+   "img": "https://www.gate-to-the-games.de/media/image/product/111828/lg/yugioh-karten-wild-survivors-booster-deutsch.png",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 2.79,
+     "envio": 2.89,
+     "total": 5.68,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Wild-Survivors-Booster-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-sobre-wild-survivors-deutsch-karten-gunstig-de/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Sobre|wild survivors englisch karten gunstig|EN",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Sobre",
+   "coleccion": "Wild Survivors - englisch Karten günstig",
+   "idioma": "EN",
+   "nombre": "Wild Survivors Booster - englisch Yugioh Karten günstig",
+   "img": "https://www.gate-to-the-games.de/media/image/product/111830/lg/yugioh-karten-wild-survivors-booster-englisch.jpg",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 2.79,
+     "envio": 2.89,
+     "total": 5.68,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Wild-Survivors-Booster-englisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-sobre-wild-survivors-englisch-karten-gunstig-en/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Sobre|wild survivors tuckbox englisch gunstig online|EN",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Sobre",
+   "coleccion": "Wild Survivors Tuckbox - englisch günstig online",
+   "idioma": "EN",
+   "nombre": "Wild Survivors Booster Tuckbox - englisch Yugioh günstig online",
+   "img": "https://www.gate-to-the-games.de/media/image/product/116655/lg/yugioh-karten-wild-survivors-booster-tuckbox-englisch.png",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 8.39,
+     "envio": 2.89,
+     "total": 11.28,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Wild-Survivors-Booster-Tuckbox-englisch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-sobre-wild-survivors-tuckbox-englisch-gunstig-online-en/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|wild survivors deutsch karten gunstig|DE",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "Wild Survivors - deutsch Karten günstig",
+   "idioma": "DE",
+   "nombre": "Wild Survivors Display - deutsch Yugioh Karten günstig",
+   "img": "https://www.gate-to-the-games.de/media/image/product/111827/lg/yugioh-karten-wild-survivors-display-deutsch.png",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "gatetogames",
+     "precio": 54.9,
+     "envio": 14.9,
+     "total": 69.8,
+     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Wild-Survivors-Display-deutsch",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-wild-survivors-deutsch-karten-gunstig-de/"
   },
   {
    "id": "Yu-Gi-Oh!|Caja de sobres|gx sticker blau serie 3 deutsch gunstig kaufen 50 stickertuten|DE",
@@ -7600,28 +10160,6 @@
    "u": "/nl/producto/yu-gi-oh-caja-de-sobres-burst-protocol/"
   },
   {
-   "id": "Yu-Gi-Oh!|Caja de sobres|duelist s advance|?",
-   "juego": "Yu-Gi-Oh!",
-   "tipo": "Caja de sobres",
-   "coleccion": "! Duelist's Advance",
-   "idioma": "",
-   "nombre": "Yu-Gi-Oh! | Booster Box 24 Sobres Duelist's Advance",
-   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2025-10-06142456.png?v=1782470150",
-   "sobres": 24,
-   "ofertas": [
-    {
-     "tienda": "pokemillon",
-     "precio": 59.9,
-     "envio": 11.95,
-     "total": 71.85,
-     "url": "https://www.pokemillon.com/products/yu-gi-oh-booster-box-24-sobres-duelists-advance?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/nl/producto/yu-gi-oh-caja-de-sobres-duelist-s-advance/"
-  },
-  {
    "id": "Yu-Gi-Oh!|Caja de sobres|phantom revenge|?",
    "juego": "Yu-Gi-Oh!",
    "tipo": "Caja de sobres",
@@ -7642,6 +10180,28 @@
     }
    ],
    "u": "/nl/producto/yu-gi-oh-caja-de-sobres-phantom-revenge/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Sobre|magnificent maestros box 3|?",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Sobre",
+   "coleccion": "! Magnificent Maestros Box (3",
+   "idioma": "",
+   "nombre": "Yu-Gi-Oh! — Magnificent Maestros Box (3 Sobres)",
+   "img": "https://www.tcgacademy.es/f/products/yugioh/yu-gi-oh-magnificent-maestros-box-caja.jpg",
+   "sobres": 3,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 29.95,
+     "envio": 16.95,
+     "total": 46.9,
+     "url": "https://www.tcgacademy.es/yugioh/booster-box/yu-gi-oh-magnificent-maestros-box",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/nl/producto/yu-gi-oh-sobre-magnificent-maestros-box-3/"
   },
   {
    "id": "Yu-Gi-Oh!|Caja de sobres|magnificent maestros dragon blanco ojos azules|?",
