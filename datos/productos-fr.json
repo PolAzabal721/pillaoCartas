@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T23:12:49+00:00",
+ "actualizado": "2026-12-29T07:43:34+00:00",
  "pais": "fr",
  "tiendas": {
   "ebay": {
@@ -25,72 +25,6 @@
  },
  "productos": [
   {
-   "id": "Pokémon|Bundle|151|?",
-   "juego": "Pokémon",
-   "tipo": "Bundle",
-   "coleccion": "151",
-   "idioma": "",
-   "nombre": "Booster Bundle Pokémon 151",
-   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Pokemon_TCG_Scarlet_Violet_E2_80_94151_Booster_Bundle_a2a029b5-e21a-416b-a771-3f191a8110bd.png?v=1753229080",
-   "sobres": null,
-   "ofertas": [
-    {
-     "tienda": "pokemillon",
-     "precio": 239.9,
-     "envio": 11.95,
-     "total": 251.85,
-     "url": "https://www.pokemillon.com/products/bundle-151?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/pokemon-bundle-151/"
-  },
-  {
-   "id": "Pokémon|Colección|mega zygarde ex|EN",
-   "juego": "Pokémon",
-   "tipo": "Colección",
-   "coleccion": "Mega Zygarde EX",
-   "idioma": "EN",
-   "nombre": "Coleccion Premium Mega Zygarde EX Pokemon TCG (EN)",
-   "img": "https://images.todoconsolas.com/specific_photos/1600/274479-specific_photo1.jpg?20260803122747",
-   "sobres": null,
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 60.99,
-     "envio": 5.0,
-     "total": 65.99,
-     "url": "https://www.ebay.fr/itm/298291466362?_skw=Pok%C3%A9mon+Mega+Zygarde+EX+collection&hash=item45738e907a%3Ag%3A4RQAAeSwfLxp-eDs&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Coffret Pokémon Mega Zygarde ex Premium Collection – Anglais"
-    }
-   ],
-   "u": "/fr/producto/pokemon-coleccion-mega-zygarde-ex-en/"
-  },
-  {
-   "id": "Pokémon|Sobre|5|?",
-   "juego": "Pokémon",
-   "tipo": "Sobre",
-   "coleccion": "5",
-   "idioma": "",
-   "nombre": "Pack 5 Sobres Pokémon TCG",
-   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Sobres_Ingles__Pokemillon.png?v=1797612436",
-   "sobres": 5,
-   "ofertas": [
-    {
-     "tienda": "pokemillon",
-     "precio": 29.9,
-     "envio": 11.95,
-     "total": 41.85,
-     "url": "https://www.pokemillon.com/products/pack-de-5-sobres-pokemon-tcg?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/pokemon-sobre-5/"
-  },
-  {
    "id": "Pokémon|Sobre|equilibrio perfecto|?",
    "juego": "Pokémon",
    "tipo": "Sobre",
@@ -112,108 +46,6 @@
    ],
    "nombre_pais": "Acheter Pokémon TCG Méga-Évolution Équilibre parfait Sur",
    "u": "/fr/producto/pokemon-sobre-equilibrio-perfecto/"
-  },
-  {
-   "id": "Pokémon|Sobre|base set unlimited 1999 blastoise|?",
-   "juego": "Pokémon",
-   "tipo": "Sobre",
-   "coleccion": "Base Set Unlimited 1999 \"Blastoise\"",
-   "idioma": "",
-   "nombre": "Sobre Pokémon Base Set Unlimited 1999 \"Blastoise\"",
-   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-05-25212217.png?v=1795924909",
-   "sobres": 1,
-   "ofertas": [
-    {
-     "tienda": "pokemillon",
-     "precio": 1239.0,
-     "envio": 11.95,
-     "total": 1250.95,
-     "url": "https://www.pokemillon.com/products/pokemon-sobre-base-set-unlimited-1999?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/pokemon-sobre-base-set-unlimited-1999-blastoise/"
-  },
-  {
-   "id": "Pokémon|Sobre|abyss eye|JP",
-   "juego": "Pokémon",
-   "tipo": "Sobre",
-   "coleccion": "Abyss Eye",
-   "idioma": "JP",
-   "nombre": "Sobre de cartas Pokémon Abyss Eye Pack Booster (Japonés)",
-   "img": "https://media.game.es/COVERV2/3D_L/262/262206.png",
-   "sobres": 1,
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 4.91,
-     "envio": 2.0,
-     "total": 6.91,
-     "url": "https://www.ebay.fr/itm/188538834318?_skw=Pok%C3%A9mon+Abyss+Eye+booster+++++box&hash=item2be5ca4d8e%3Ag%3AMWYAAeSwt5BqNu-1&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Booster Pokémon Scéllé/Sealed - Bloc ME - M5 Abyss Eye - JAP"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 5.44,
-     "envio": 2.0,
-     "total": 7.44,
-     "url": "https://www.ebay.fr/itm/237276409730?_skw=Pok%C3%A9mon+Abyss+Eye+booster+++++box&hash=item373ec6af82%3Ag%3AEYwAAeSwAZBrL4BY&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Booster Pokémon Japonais Abyss Eye M5 MEGA Scellé Neuf Méga-Darkrai 5 Cartes JP"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 4.99,
-     "envio": 2.99,
-     "total": 7.98,
-     "url": "https://www.ebay.fr/itm/298598182618?_skw=Pok%C3%A9mon+Abyss+Eye+booster+++++box&hash=item4585d6aeda%3Ag%3ARiwAAeSwxB9qhEkD&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Booster Pokémon MEGA Abyss Eye (M5) – Japonais"
-    }
-   ],
-   "u": "/fr/producto/pokemon-sobre-abyss-eye-jp/"
-  },
-  {
-   "id": "Pokémon|Sobre|ninja spinner|JP",
-   "juego": "Pokémon",
-   "tipo": "Sobre",
-   "coleccion": "Ninja Spinner",
-   "idioma": "JP",
-   "nombre": "Sobre de cartas TCG Pokémon Ninja Spinner Pack (Japonés)",
-   "img": "https://media.game.es/COVERV2/3D_L/259/259874.png",
-   "sobres": 1,
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 4.38,
-     "envio": 2.0,
-     "total": 6.38,
-     "url": "https://www.ebay.fr/itm/188538828961?_skw=Pok%C3%A9mon+Ninja+Spinner+booster+++++box&hash=item2be5ca38a1%3Ag%3AR1EAAeSw1-hqNu8d&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Booster Pokémon Scéllé/Sealed - Bloc ME - M4 Ninja Spinner - JAP"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 4.99,
-     "envio": 5.0,
-     "total": 9.99,
-     "url": "https://www.ebay.fr/itm/298229463910?_skw=Pok%C3%A9mon+Ninja+Spinner+booster+++++box&hash=item456fdc7b66%3Ag%3AwRIAAeSwajBp35yB&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Booster Pokémon Japonais Ninja Spinner M4 – 5 cartes"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 8.18,
-     "envio": 4.5,
-     "total": 12.68,
-     "url": "https://www.ebay.fr/itm/257912133874?_skw=Pok%C3%A9mon+Ninja+Spinner+booster+++++box&hash=item3c0cc2d8f2%3Ag%3A6DEAAeSwQ51rK4pY&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Booster Pokémon - m4 : Ninja Spinner - Version japonaise"
-    }
-   ],
-   "u": "/fr/producto/pokemon-sobre-ninja-spinner-jp/"
   },
   {
    "id": "Pokémon|Baraja|battle arena deck mega blastoise englisch|EN",
@@ -238,26 +70,26 @@
    "u": "/fr/producto/pokemon-baraja-battle-arena-deck-mega-blastoise-englisch-en/"
   },
   {
-   "id": "Pokémon|Bundle|2025|EN",
+   "id": "Pokémon|Bundle|151|?",
    "juego": "Pokémon",
    "tipo": "Bundle",
-   "coleccion": "2025",
-   "idioma": "EN",
-   "nombre": "Bundle 2025 Pokémon (EN)",
-   "img": "https://i.ebayimg.com/images/g/leYAAeSwotJrMcOG/s-l500.jpg",
+   "coleccion": "151",
+   "idioma": "",
+   "nombre": "Booster Bundle Pokémon 151",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Pokemon_TCG_Scarlet_Violet_E2_80_94151_Booster_Bundle_a2a029b5-e21a-416b-a771-3f191a8110bd.png?v=1753229080",
    "sobres": null,
    "ofertas": [
     {
-     "tienda": "ebay",
-     "precio": 94.3,
-     "envio": 3.58,
-     "total": 97.88,
-     "url": "https://www.ebay.fr/itm/198773314200?_skw=Pok%C3%A9mon+2025+bundle&hash=item2e47d01298%3Ag%3AbswAAeSwgSpq6-w-&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "tienda": "pokemillon",
+     "precio": 239.9,
+     "envio": 11.95,
+     "total": 251.85,
+     "url": "https://www.pokemillon.com/products/bundle-151?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
      "stock": true,
-     "titulo": "Pokémon JCC Prismatic Evolutions Booster Bundle 6 boosters Anglais 2025"
+     "titulo": null
     }
    ],
-   "u": "/fr/producto/pokemon-bundle-2025-en/"
+   "u": "/fr/producto/pokemon-bundle-151/"
   },
   {
    "id": "Pokémon|Caja de sobres|mcdonald s happy meal 2026 m26|?",
@@ -326,6 +158,28 @@
    "u": "/fr/producto/pokemon-caja-de-sobres-umbreon-espeon-30th-anniversary/"
   },
   {
+   "id": "Pokémon|Colección|mega zygarde ex|EN",
+   "juego": "Pokémon",
+   "tipo": "Colección",
+   "coleccion": "Mega Zygarde EX",
+   "idioma": "EN",
+   "nombre": "Coleccion Premium Mega Zygarde EX Pokemon TCG (EN)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/274479-specific_photo1.jpg?20260803122747",
+   "sobres": null,
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 60.99,
+     "envio": 5.0,
+     "total": 65.99,
+     "url": "https://www.ebay.fr/itm/298291466362?_skw=Pok%C3%A9mon+Mega+Zygarde+EX+collection&hash=item45738e907a%3Ag%3A4RQAAeSwfLxp-eDs&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "Coffret Pokémon Mega Zygarde ex Premium Collection – Anglais"
+    }
+   ],
+   "u": "/fr/producto/pokemon-coleccion-mega-zygarde-ex-en/"
+  },
+  {
    "id": "Pokémon|Elite Trainer Box|evoluciones paldea elite paldea evolved center|?",
    "juego": "Pokémon",
    "tipo": "Elite Trainer Box",
@@ -390,50 +244,6 @@
     }
    ],
    "u": "/fr/producto/pokemon-bundle-first-partner-accessory-von-ultra-pro/"
-  },
-  {
-   "id": "Pokémon|Colección|karmesin purpur 151 poster kollektion deutsch|DE",
-   "juego": "Pokémon",
-   "tipo": "Colección",
-   "coleccion": "Karmesin & Purpur 151 Poster Kollektion (deutsch",
-   "idioma": "DE",
-   "nombre": "Karmesin & Purpur 151 Poster Kollektion (deutsch) Pokemon",
-   "img": "https://www.gate-to-the-games.de/media/image/product/117716/lg/pokemon-karmesin-purpur-151-poster-kollektion-deutsch.png",
-   "sobres": null,
-   "ofertas": [
-    {
-     "tienda": "gatetogames",
-     "precio": 249.95,
-     "envio": 14.9,
-     "total": 264.85,
-     "url": "https://www.gate-to-the-games.de/Pokemon-Karmesin-Purpur-151-Poster-Kollektion-deutsch",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/pokemon-coleccion-karmesin-purpur-151-poster-kollektion-deutsch-de/"
-  },
-  {
-   "id": "Pokémon|Elite Trainer Box|karmesin purpur 151 top trainer box relaxo deutsch|DE",
-   "juego": "Pokémon",
-   "tipo": "Elite Trainer Box",
-   "coleccion": "Karmesin & Purpur 151 Top Trainer Box Relaxo (deutsch",
-   "idioma": "DE",
-   "nombre": "Karmesin & Purpur 151 Top Trainer Box Relaxo (deutsch) Pokemon",
-   "img": "https://www.gate-to-the-games.de/media/image/product/117717/lg/pokemon-karmesin-purpur-151-top-trainer-box-relaxo-deutsch.jpg",
-   "sobres": 9,
-   "ofertas": [
-    {
-     "tienda": "gatetogames",
-     "precio": 699.9,
-     "envio": 14.9,
-     "total": 714.8,
-     "url": "https://www.gate-to-the-games.de/Pokemon-Karmesin-Purpur-151-Top-Trainer-Box-Relaxo-deutsch",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/pokemon-elite-trainer-box-karmesin-purpur-151-top-trainer-box-relaxo-deutsch-de/"
   },
   {
    "id": "Pokémon|Caja de sobres|karmesin purpur deutsch|DE",
@@ -544,72 +354,6 @@
     }
    ],
    "u": "/fr/producto/pokemon-elite-trainer-box-karmesin-purpur-obsidian-flammen-top-trainer-box-gluma/"
-  },
-  {
-   "id": "Pokémon|Sobre|karmesin purpur paradoxrift deutsch|DE",
-   "juego": "Pokémon",
-   "tipo": "Sobre",
-   "coleccion": "Karmesin & Purpur Paradoxrift deutsch",
-   "idioma": "DE",
-   "nombre": "Karmesin & Purpur Paradoxrift Booster deutsch Pokemon",
-   "img": "https://www.gate-to-the-games.de/media/image/product/119237/lg/pokemon-karten-karmesin-purpur-paradoxrift-booster-deutsch.jpg",
-   "sobres": 1,
-   "ofertas": [
-    {
-     "tienda": "gatetogames",
-     "precio": 8.95,
-     "envio": 2.89,
-     "total": 11.84,
-     "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Karmesin-Purpur-Paradoxrift-Booster-deutsch",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/pokemon-sobre-karmesin-purpur-paradoxrift-deutsch-de/"
-  },
-  {
-   "id": "Pokémon|Caja de sobres|karmesin purpur paradoxrift|?",
-   "juego": "Pokémon",
-   "tipo": "Caja de sobres",
-   "coleccion": "Karmesin & Purpur Paradoxrift",
-   "idioma": "",
-   "nombre": "Karmesin & Purpur Paradoxrift Display (36 Booster) Pokemon",
-   "img": "https://www.gate-to-the-games.de/media/image/product/119236/lg/pokemon-karten-karmesin-purpur-paradoxrift-display-36-booster.jpg",
-   "sobres": 36,
-   "ofertas": [
-    {
-     "tienda": "gatetogames",
-     "precio": 299.9,
-     "envio": 14.9,
-     "total": 314.8,
-     "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Karmesin-Purpur-Paradoxrift-Display-36-Booster",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/pokemon-caja-de-sobres-karmesin-purpur-paradoxrift/"
-  },
-  {
-   "id": "Pokémon|Elite Trainer Box|karmesin purpur paradoxrift top trainer box eisenkrieger|?",
-   "juego": "Pokémon",
-   "tipo": "Elite Trainer Box",
-   "coleccion": "Karmesin & Purpur Paradoxrift Top Trainer Box Eisenkrieger",
-   "idioma": "",
-   "nombre": "Karmesin & Purpur Paradoxrift Top Trainer Box Eisenkrieger Pokemon",
-   "img": "https://www.gate-to-the-games.de/media/image/product/119234/lg/pokemon-karten-karmesin-purpur-paradoxrift-top-trainer-box-eisenkrieger.jpg",
-   "sobres": 9,
-   "ofertas": [
-    {
-     "tienda": "gatetogames",
-     "precio": 129.9,
-     "envio": 14.9,
-     "total": 144.8,
-     "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Karmesin-Purpur-Paradoxrift-Top-Trainer-Box-Eisenkrieger",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/pokemon-elite-trainer-box-karmesin-purpur-paradoxrift-top-trainer-box-eisenkrieg/"
   },
   {
    "id": "Pokémon|Sobre|karmesin purpur sv1de deutsch gunstig|DE",
@@ -766,28 +510,6 @@
    "u": "/fr/producto/pokemon-baraja-league-battle-deck-inteleon-vmax-englisch-en/"
   },
   {
-   "id": "Pokémon|Baraja|liga kampf deck miraidon ex deutsch gunstig|DE",
-   "juego": "Pokémon",
-   "tipo": "Baraja",
-   "coleccion": "Liga Kampf Deck - Miraidon ex (deutsch) günstig",
-   "idioma": "DE",
-   "nombre": "Liga Kampf Deck - Miraidon ex (deutsch) Pokemon günstig",
-   "img": "https://www.gate-to-the-games.de/media/image/product/120600/lg/pokemon-liga-kampf-deck-miraidon-ex-deutsch.jpg",
-   "sobres": null,
-   "ofertas": [
-    {
-     "tienda": "gatetogames",
-     "precio": 31.9,
-     "envio": 5.89,
-     "total": 37.79,
-     "url": "https://www.gate-to-the-games.de/Pokemon-Liga-Kampf-Deck-Miraidon-ex-deutsch",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/pokemon-baraja-liga-kampf-deck-miraidon-ex-deutsch-gunstig-de/"
-  },
-  {
    "id": "Pokémon|Baraja|liga kampf deck ur palkia vstar deutsch|DE",
    "juego": "Pokémon",
    "tipo": "Baraja",
@@ -830,6 +552,28 @@
     }
    ],
    "u": "/fr/producto/pokemon-lata-miraidon-ex-sommer-tin-box-2023-deutsch-gunstig-de/"
+  },
+  {
+   "id": "Pokémon|Sobre|5|?",
+   "juego": "Pokémon",
+   "tipo": "Sobre",
+   "coleccion": "5",
+   "idioma": "",
+   "nombre": "Pack 5 Sobres Pokémon TCG",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Sobres_Ingles__Pokemillon.png?v=1797612436",
+   "sobres": 5,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 29.9,
+     "envio": 11.95,
+     "total": 41.85,
+     "url": "https://www.pokemillon.com/products/pack-de-5-sobres-pokemon-tcg?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/fr/producto/pokemon-sobre-5/"
   },
   {
    "id": "Pokémon|Lata|5 pokeball|EN",
@@ -1072,321 +816,6 @@
     }
    ],
    "u": "/fr/producto/pokemon-caja-de-sobres-sturm-am-firmament-gunstig/"
-  },
-  {
-   "id": "Pokémon|Caja de sobres|abyss eye|JP",
-   "juego": "Pokémon",
-   "tipo": "Caja de sobres",
-   "coleccion": "Abyss Eye",
-   "idioma": "JP",
-   "nombre": "Pokemon TCG Abyss Eye 30 Sobres (Importacion Japonesa) - Nuevo precintado",
-   "img": "https://img3.slatic.net/g/fb/kf/E55d5a82827b547c39b74e37b3d0b53c0p.png",
-   "sobres": 30,
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 79.99,
-     "envio": 2.78,
-     "total": 82.77,
-     "url": "https://www.ebay.fr/itm/287630750574?_skw=Pok%C3%A9mon+Abyss+Eye+booster++box&hash=item42f820f36e%3Ag%3APNsAAeSwC%7EZqZ0ZU&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Display Pokémon Abyss Eye M5 – Booster Box JP – Scellé – NEUF – Prix Bas"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 84.9,
-     "envio": 0.0,
-     "total": 84.9,
-     "url": "https://www.ebay.fr/itm/117414246558?_skw=Pok%C3%A9mon+Abyss+Eye+booster++box&hash=item1b566f389e%3Ag%3AyGoAAeSwnJNqqbNl&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "2026 Pokemon JAPANESE Abyss Eye M5 Booster Box Display SEALED IN STOCK"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 85.3,
-     "envio": 0.0,
-     "total": 85.3,
-     "url": "https://www.ebay.fr/itm/198506315764?_skw=Pok%C3%A9mon+Abyss+Eye+booster++box&hash=item2e37e5fff4%3Ag%3A%7ErAAAeSw50hqT3zk&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Jeu de cartes Pokemon Abyss Eye Booster Box TCG japonais pas de packs rétréci..."
-    }
-   ],
-   "u": "/fr/producto/pokemon-caja-de-sobres-abyss-eye-jp/"
-  },
-  {
-   "id": "Pokémon|Caja de sobres|battle partners|JP",
-   "juego": "Pokémon",
-   "tipo": "Caja de sobres",
-   "coleccion": "Battle Partners",
-   "idioma": "JP",
-   "nombre": "Pokemon TCG Battle Partners Booster Box 30 Sobres (Importacion Japonesa) - Nuevo precintado",
-   "img": "https://img3.slatic.net/g/fb/kf/E91678ee02a6d40348c7a30c0ca30bcacX.jpg",
-   "sobres": 30,
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 79.9,
-     "envio": 2.99,
-     "total": 82.89,
-     "url": "https://www.ebay.fr/itm/377688882260?_skw=Pok%C3%A9mon+Battle+Partners+booster++box&hash=item57f002fc54%3Ag%3ADdMAAeSwzGVp3fB5&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Pokémon Battle Partners Display | Japanese | Booster Box SV9 | OVP Sealed"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 84.99,
-     "envio": 0.0,
-     "total": 84.99,
-     "url": "https://www.ebay.fr/itm/406190207371?_skw=Pok%C3%A9mon+Battle+Partners+booster++box&hash=item5e92d2b18b%3Ag%3A7CoAAeSw2QtouzRH&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Display Pokémon sv9 : Battle Partners - Japonais JP (NEUF/SCELLE)"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 86.0,
-     "envio": 0.0,
-     "total": 86.0,
-     "url": "https://www.ebay.fr/itm/820516844369?_skw=Pok%C3%A9mon+Battle+Partners+booster++box&hash=itembf0a9d7351%3Ag%3ADDAAAeSwg0VrK96z&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Display Pokémon Battle Partners SV9 Japonais Scellé 30 Boosters - Booster Box JP"
-    }
-   ],
-   "u": "/fr/producto/pokemon-caja-de-sobres-battle-partners-jp/"
-  },
-  {
-   "id": "Pokémon|Caja de sobres|cyber judge|JP",
-   "juego": "Pokémon",
-   "tipo": "Caja de sobres",
-   "coleccion": "Cyber Judge",
-   "idioma": "JP",
-   "nombre": "Pokemon TCG Cyber Judge Booster Box 30 Sobres (Importacion Japonesa)  - Nuevo precintado",
-   "img": "https://img3.slatic.net/g/fb/kf/E9998a58f51004ec59d362fe95b6dda93N.jpg",
-   "sobres": 30,
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 78.7,
-     "envio": 3.58,
-     "total": 82.28,
-     "url": "https://www.ebay.fr/itm/407211573218?_skw=Pok%C3%A9mon+Cyber+Judge+booster++box&hash=item5ecfb37fe2%3Ag%3ATF4AAeSwGq9qpU1w&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Display Pokémon JCC sv5M Booster Box Boîte Boosters Scellés Japonais Cyber Judge"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 87.78,
-     "envio": 0.0,
-     "total": 87.78,
-     "url": "https://www.ebay.fr/itm/128234061334?_skw=Pok%C3%A9mon+Cyber+Judge+booster++box&hash=item1ddb587e16%3Ag%3Aa5AAAOSwb3VlpoP9&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Pokémon Carte Cyber Judge Booster Box - SV5M - Japanese"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 113.9,
-     "envio": 15.0,
-     "total": 128.9,
-     "url": "https://www.ebay.fr/itm/366906268145?_skw=Pok%C3%A9mon+Cyber+Judge+booster++box&hash=item556d5159f1%3Ag%3Atg8AAeSwbURrL-9M&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Pokémon Cyber Judge SV5M Booster Box 30 Sachets Jap"
-    }
-   ],
-   "u": "/fr/producto/pokemon-caja-de-sobres-cyber-judge-jp/"
-  },
-  {
-   "id": "Pokémon|Caja de sobres|triplet beat|JP",
-   "juego": "Pokémon",
-   "tipo": "Caja de sobres",
-   "coleccion": "Triplet Beat",
-   "idioma": "JP",
-   "nombre": "Pokemon TCG Escarlata y Purpura Triplet Beat 30 Sobres (Importacion Japonesa) - Nuevo precintado",
-   "img": "https://img3.slatic.net/g/fb/kf/Ea602976b98204fbaac113d4989c88a30q.jpg",
-   "sobres": 30,
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 198.9,
-     "envio": 15.0,
-     "total": 213.9,
-     "url": "https://www.ebay.fr/itm/366906267721?_skw=Pok%C3%A9mon+Triplet+Beat+booster++box&hash=item556d515849%3Ag%3AmsoAAeSwdfFrL-fB&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Prévente Pokémon Triplet Beat sv1a Booster Box Jap – Etre Commandé Au Japon"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 231.72,
-     "envio": 0.0,
-     "total": 231.72,
-     "url": "https://www.ebay.fr/itm/237136310050?_skw=Pok%C3%A9mon+Triplet+Beat+booster++box&hash=item37366cef22%3Ag%3Ad5cAAeSwYq5q2Oz0&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Carte Pokemon Triplet Beat booster box scarlate violet triple scellé japonais"
-    }
-   ],
-   "u": "/fr/producto/pokemon-caja-de-sobres-triplet-beat-jp/"
-  },
-  {
-   "id": "Pokémon|Caja de sobres|incandescent arcana|JP",
-   "juego": "Pokémon",
-   "tipo": "Caja de sobres",
-   "coleccion": "Incandescent Arcana",
-   "idioma": "JP",
-   "nombre": "Pokemon TCG Incandescent Arcana Booster Box 20 Sobres (Importacion Japonesa) - Nuevo precintado",
-   "img": "https://img3.slatic.net/g/fb/kf/Ef07544b5a8704f06a01d9ca3452a2520x.jpg",
-   "sobres": 20,
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 113.99,
-     "envio": 5.0,
-     "total": 118.99,
-     "url": "https://www.ebay.fr/itm/298229463258?_skw=Pok%C3%A9mon+Incandescent+Arcana+booster++box&hash=item456fdc78da%3Ag%3AWO8AAeSwcTlp35yo&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Display Pokémon s11a Incandescent Arcana - JAPONAIS"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 113.9,
-     "envio": 15.0,
-     "total": 128.9,
-     "url": "https://www.ebay.fr/itm/366906267998?_skw=Pok%C3%A9mon+Incandescent+Arcana+booster++box&hash=item556d51595e%3Ag%3A8RIAAeSwqONrL-80&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Pokémon Incandescent Arcana S11A Booster Box 20 Sachets Jap"
-    }
-   ],
-   "u": "/fr/producto/pokemon-caja-de-sobres-incandescent-arcana-jp/"
-  },
-  {
-   "id": "Pokémon|Caja de sobres|night wanderer|JP",
-   "juego": "Pokémon",
-   "tipo": "Caja de sobres",
-   "coleccion": "Night Wanderer",
-   "idioma": "JP",
-   "nombre": "Pokemon TCG Night Wanderer Booster Box 30 Sobres (Importacion Japonesa) - Nuevo precintado",
-   "img": "https://img3.slatic.net/g/fb/kf/E664d9c756bc645979e769c07ddfd072aZ.jpg",
-   "sobres": 30,
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 82.86,
-     "envio": 4.0,
-     "total": 86.86,
-     "url": "https://www.ebay.fr/itm/188728634716?_skw=Pok%C3%A9mon+Night+Wanderer+booster++box&hash=item2bf11a6d5c%3Ag%3Ak3IAAeSwgvZqbla7&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "🇯🇵Display Pokémon JAP - Night Wanderer - Neuve Scellée"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 99.0,
-     "envio": 0.0,
-     "total": 99.0,
-     "url": "https://www.ebay.fr/itm/820516847252?_skw=Pok%C3%A9mon+Night+Wanderer+booster++box&hash=itembf0a9d7e94%3Ag%3A9dMAAeSwmJhrK96Z&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Display Pokémon Night Wanderer SV6a Japonais Scellé 30 Boosters - Booster Box JP"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 106.99,
-     "envio": 5.0,
-     "total": 111.99,
-     "url": "https://www.ebay.fr/itm/298606323287?_skw=Pok%C3%A9mon+Night+Wanderer+booster++box&hash=item458652e657%3Ag%3A-3YAAeSwldpqBZ%7EW&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Display Pokemon SV6A Night Wanderer - 30 Boosters Japonais"
-    }
-   ],
-   "u": "/fr/producto/pokemon-caja-de-sobres-night-wanderer-jp/"
-  },
-  {
-   "id": "Pokémon|Elite Trainer Box|pitch black|EN",
-   "juego": "Pokémon",
-   "tipo": "Elite Trainer Box",
-   "coleccion": "Pitch Black",
-   "idioma": "EN",
-   "nombre": "Pokemon TCG Pitch Black Elite Trainer Box (Importacion UK) - Nuevo precintado",
-   "img": "https://img3.slatic.net/g/fb/kf/Efde676c700c54da8a5f4c14625e7ac47R.webp",
-   "sobres": 9,
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 104.7,
-     "envio": 7.0,
-     "total": 111.7,
-     "url": "https://www.ebay.fr/itm/407442217107?_skw=Pok%C3%A9mon+Pitch+Black+elite+trainer&hash=item5edd72d893%3Ag%3AY6IAAeSwx89q73ti&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Pokémon ETB Elite Trainer Box ME05 Pitch Black English Version Sealed"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 104.7,
-     "envio": 10.0,
-     "total": 114.7,
-     "url": "https://www.ebay.fr/itm/206755860111?_skw=Pok%C3%A9mon+Pitch+Black+elite+trainer&hash=item30239c0e8f%3Ag%3AtzoAAeSwvlJrGEhS&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Pokémon Center Elite Trainer Box ETB Mega Evolution Pitch Black Zarude Anglais"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 135.0,
-     "envio": 0.0,
-     "total": 135.0,
-     "url": "https://www.ebay.fr/itm/820493549185?_skw=Pok%C3%A9mon+Pitch+Black+elite+trainer&hash=itembf0939fe81%3Ag%3A7-gAAeSw7plrJBbs&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Pokémon Center Elite Trainer Box Mega Evolution Pitch Black Anglais"
-    }
-   ],
-   "u": "/fr/producto/pokemon-elite-trainer-box-pitch-black-en/"
-  },
-  {
-   "id": "Pokémon|Caja de sobres|game mega munikis zero|JP",
-   "juego": "Pokémon",
-   "tipo": "Caja de sobres",
-   "coleccion": "Game Mega Munikis Zero",
-   "idioma": "JP",
-   "nombre": "Pokemon TCG Pokemon Game Mega Expansion Pack Munikis Zero 30 Sobres (Importacion Japonesa) - Nuevo precintado",
-   "img": "https://img3.slatic.net/g/fb/kf/Ee64baf60dc51495eb62318dbd5605fd41.jpg",
-   "sobres": 30,
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 126.2,
-     "envio": 15.6,
-     "total": 141.8,
-     "url": "https://www.ebay.fr/itm/336893367740?_skw=Pok%C3%A9mon+Game+Mega+Munikis+Zero+booster++box&hash=item4e7068d5bc%3Ag%3AiCAAAeSwZQpqBqH3&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Pokemon Card Game MEGA Munikis Zero Booster Box 30pcs M3 Japan TCG"
-    }
-   ],
-   "u": "/fr/producto/pokemon-caja-de-sobres-game-mega-munikis-zero-jp/"
-  },
-  {
-   "id": "Pokémon|Caja de sobres|stellar miracle|JP",
-   "juego": "Pokémon",
-   "tipo": "Caja de sobres",
-   "coleccion": "Stellar Miracle",
-   "idioma": "JP",
-   "nombre": "Pokemon TCG Stellar Miracle Booster Box 30 Sobres (Importacion Japonesa) - Nuevo precintado",
-   "img": "https://img3.slatic.net/g/fb/kf/Ec1e709f0f73b47558a999776143ff318z.jpg",
-   "sobres": 30,
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 100.0,
-     "envio": 12.0,
-     "total": 112.0,
-     "url": "https://www.ebay.fr/itm/278234177609?_skw=Pok%C3%A9mon+Stellar+Miracle+booster++box&hash=item40c80ca049%3Ag%3AGMIAAeSwWUhqbJ-F&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Display Pokémon Stellar Miracle SV7 Booster Box Japonais JP Scellé Neuf"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 122.99,
-     "envio": 5.0,
-     "total": 127.99,
-     "url": "https://www.ebay.fr/itm/298606323502?_skw=Pok%C3%A9mon+Stellar+Miracle+booster++box&hash=item458652e72e%3Ag%3Ai78AAeSwKRRqBFid&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Display Pokémon SV7 – Stellar Miracle – Japonais"
-    }
-   ],
-   "u": "/fr/producto/pokemon-caja-de-sobres-stellar-miracle-jp/"
   },
   {
    "id": "Pokémon|Baraja|combate liga mega lucario ex|?",
@@ -2090,6 +1519,28 @@
    "u": "/fr/producto/pokemon-sobre-30th-anniversary/"
   },
   {
+   "id": "Pokémon|Sobre|base set unlimited 1999 blastoise|?",
+   "juego": "Pokémon",
+   "tipo": "Sobre",
+   "coleccion": "Base Set Unlimited 1999 \"Blastoise\"",
+   "idioma": "",
+   "nombre": "Sobre Pokémon Base Set Unlimited 1999 \"Blastoise\"",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-05-25212217.png?v=1795924909",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 1239.0,
+     "envio": 11.95,
+     "total": 1250.95,
+     "url": "https://www.pokemillon.com/products/pokemon-sobre-base-set-unlimited-1999?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/fr/producto/pokemon-sobre-base-set-unlimited-1999-blastoise/"
+  },
+  {
    "id": "Pokémon|Sobre|base set unlimited 1999 charizard|?",
    "juego": "Pokémon",
    "tipo": "Sobre",
@@ -2400,6 +1851,86 @@
    "u": "/fr/producto/pokemon-sobre-stellar-miracle-jp/"
   },
   {
+   "id": "Pokémon|Sobre|abyss eye|JP",
+   "juego": "Pokémon",
+   "tipo": "Sobre",
+   "coleccion": "Abyss Eye",
+   "idioma": "JP",
+   "nombre": "Sobre de cartas Pokémon Abyss Eye Pack Booster (Japonés)",
+   "img": "https://media.game.es/COVERV2/3D_L/262/262206.png",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 4.91,
+     "envio": 2.0,
+     "total": 6.91,
+     "url": "https://www.ebay.fr/itm/188538834318?_skw=Pok%C3%A9mon+Abyss+Eye+booster+++++box&hash=item2be5ca4d8e%3Ag%3AMWYAAeSwt5BqNu-1&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "Booster Pokémon Scéllé/Sealed - Bloc ME - M5 Abyss Eye - JAP"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 5.44,
+     "envio": 2.0,
+     "total": 7.44,
+     "url": "https://www.ebay.fr/itm/237276409730?_skw=Pok%C3%A9mon+Abyss+Eye+booster+++++box&hash=item373ec6af82%3Ag%3AEYwAAeSwAZBrL4BY&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "Booster Pokémon Japonais Abyss Eye M5 MEGA Scellé Neuf Méga-Darkrai 5 Cartes JP"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 4.99,
+     "envio": 2.99,
+     "total": 7.98,
+     "url": "https://www.ebay.fr/itm/298598182618?_skw=Pok%C3%A9mon+Abyss+Eye+booster+++++box&hash=item4585d6aeda%3Ag%3ARiwAAeSwxB9qhEkD&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "Booster Pokémon MEGA Abyss Eye (M5) – Japonais"
+    }
+   ],
+   "u": "/fr/producto/pokemon-sobre-abyss-eye-jp/"
+  },
+  {
+   "id": "Pokémon|Sobre|ninja spinner|JP",
+   "juego": "Pokémon",
+   "tipo": "Sobre",
+   "coleccion": "Ninja Spinner",
+   "idioma": "JP",
+   "nombre": "Sobre de cartas TCG Pokémon Ninja Spinner Pack (Japonés)",
+   "img": "https://media.game.es/COVERV2/3D_L/259/259874.png",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 4.38,
+     "envio": 2.0,
+     "total": 6.38,
+     "url": "https://www.ebay.fr/itm/188538828961?_skw=Pok%C3%A9mon+Ninja+Spinner+booster+++++box&hash=item2be5ca38a1%3Ag%3AR1EAAeSw1-hqNu8d&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "Booster Pokémon Scéllé/Sealed - Bloc ME - M4 Ninja Spinner - JAP"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 4.99,
+     "envio": 5.0,
+     "total": 9.99,
+     "url": "https://www.ebay.fr/itm/298229463910?_skw=Pok%C3%A9mon+Ninja+Spinner+booster+++++box&hash=item456fdc7b66%3Ag%3AwRIAAeSwajBp35yB&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "Booster Pokémon Japonais Ninja Spinner M4 – 5 cartes"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 8.18,
+     "envio": 4.5,
+     "total": 12.68,
+     "url": "https://www.ebay.fr/itm/257912133874?_skw=Pok%C3%A9mon+Ninja+Spinner+booster+++++box&hash=item3c0cc2d8f2%3Ag%3A6DEAAeSwQ51rK4pY&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "Booster Pokémon - m4 : Ninja Spinner - Version japonaise"
+    }
+   ],
+   "u": "/fr/producto/pokemon-sobre-ninja-spinner-jp/"
+  },
+  {
    "id": "Pokémon|Baraja|v battle deck corviknight v englisch gunstig|EN",
    "juego": "Pokémon",
    "tipo": "Baraja",
@@ -2488,28 +2019,6 @@
    "u": "/fr/producto/pokemon-baraja-v-battle-deck-victini-v-englisch-gunstig-online-en/"
   },
   {
-   "id": "Pokémon|Colección|zenit der konige icognito v lugia v spezial kollektion deutsch|DE",
-   "juego": "Pokémon",
-   "tipo": "Colección",
-   "coleccion": "Zenit der Könige Icognito-V & Lugia-V Spezial-Kollektion deutsch",
-   "idioma": "DE",
-   "nombre": "Zenit der Könige Icognito-V & Lugia-V Spezial-Kollektion deutsch Pokemon",
-   "img": "https://www.gate-to-the-games.de/media/image/product/120834/lg/pokemon-zenit-der-koenige-icognito-v-lugia-v-spezial-kollektion-deutsch.jpg",
-   "sobres": null,
-   "ofertas": [
-    {
-     "tienda": "gatetogames",
-     "precio": 199.9,
-     "envio": 14.9,
-     "total": 214.8,
-     "url": "https://www.gate-to-the-games.de/Pokemon-Zenit-der-Koenige-Icognito-V-Lugia-V-Spezial-Kollektion-deutsch",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/pokemon-coleccion-zenit-der-konige-icognito-v-lugia-v-spezial-kollektion-deutsch/"
-  },
-  {
    "id": "Pokémon|Sobre|zenit der konige deutsch gunstig online|DE",
    "juego": "Pokémon",
    "tipo": "Sobre",
@@ -2594,422 +2103,6 @@
    "u": "/fr/producto/magic-bundle-marvel-super-heroes-en/"
   },
   {
-   "id": "Yu-Gi-Oh!|Caja de sobres|glorious victors|EN",
-   "juego": "Yu-Gi-Oh!",
-   "tipo": "Caja de sobres",
-   "coleccion": "Glorious Victors !",
-   "idioma": "EN",
-   "nombre": "Booster Box Display (24 Sobres) Inglés Glorious Victors — Yu-Gi-Oh!",
-   "img": "https://www.tcgacademy.es/f/products/img-UKKRx3g1X2GGkgaQ94nra8W1fEiN1Z.jpg",
-   "sobres": 24,
-   "ofertas": [
-    {
-     "tienda": "tcgacademy",
-     "precio": 75.0,
-     "envio": 16.95,
-     "total": 91.95,
-     "url": "https://www.tcgacademy.es/yugioh/booster-box/yugioh-glorious-victors-booster-box-display-24-sobres-en",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 89.95,
-     "envio": 5.0,
-     "total": 94.95,
-     "url": "https://www.ebay.fr/itm/860222073198?_skw=Yu-Gi-Oh%21+Glorious+Victors+%21+booster++box&hash=itemc8493b296e%3Ag%3A9vkAAeSwbuFrGuz4&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Yu-Gi-Oh! TCG Glorious Victors Display 24 Boosters Anglais 1st Edition Scellé"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 100.35,
-     "envio": 0.0,
-     "total": 100.35,
-     "url": "https://www.ebay.fr/itm/900184172648?_skw=Yu-Gi-Oh%21+Glorious+Victors+%21+booster++box&hash=itemd197286868%3Ag%3ALX8AAeSwYhhrJ8%7ES&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Konami Yu-Gi-Oh! Display de boosters Glorious Victors 24 English"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 105.64,
-     "envio": 0.0,
-     "total": 105.64,
-     "url": "https://www.ebay.fr/itm/880172212944?_skw=Yu-Gi-Oh%21+Glorious+Victors+%21+booster++box&hash=itemccee5a22d0%3Ag%3AZN4AAeSway1rK1FO&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Yu-Gi-Oh! Glorious Victors Display (24) (English Version)"
-    }
-   ],
-   "u": "/fr/producto/yu-gi-oh-caja-de-sobres-glorious-victors-en/"
-  },
-  {
-   "id": "Magic|Caja de sobres|the hobbit magic the gathering|ES",
-   "juego": "Magic",
-   "tipo": "Caja de sobres",
-   "coleccion": "The Hobbit Magic: The Gathering",
-   "idioma": "ES",
-   "nombre": "Booster Box Español — The Hobbit — Magic: The Gathering",
-   "img": "https://www.tcgacademy.es/f/products/magic-the-gathering-the-hobbit-caja-de-sobres-30-esp.webp",
-   "sobres": 36,
-   "ofertas": [
-    {
-     "tienda": "tcgacademy",
-     "precio": 179.95,
-     "envio": 16.95,
-     "total": 196.9,
-     "url": "https://www.tcgacademy.es/magic-the-gathering/booster-box/booster-box-castellano",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/magic-caja-de-sobres-the-hobbit-magic-the-gathering-es/"
-  },
-  {
-   "id": "One Piece|Caja de sobres|op18|JP",
-   "juego": "One Piece",
-   "tipo": "Caja de sobres",
-   "coleccion": "Dominance of God OP18",
-   "idioma": "JP",
-   "nombre": "Caja One Piece Dominance of God OP18 - Japones",
-   "img": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/caja-sobres-one-piece-op18-dominance-of-god-op-18-cartas-coleccionables-tcg-cardzone-japones.png?v=1796116413",
-   "sobres": 36,
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 70.95,
-     "envio": 4.9,
-     "total": 75.85,
-     "url": "https://www.ebay.fr/itm/900192287094?_skw=One+Piece+Dominance+of+God+OP18+booster++box&hash=itemd197a43976%3Ag%3A5x0AAeSwJJ9rK-1E&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "One Piece Booster Box – The Dominance of God – OP18 – Japanese"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 80.8,
-     "envio": 5.0,
-     "total": 85.8,
-     "url": "https://www.ebay.fr/itm/377664962469?_skw=One+Piece+Dominance+of+God+OP18+booster++box&hash=item57ee95ffa5%3Ag%3Ah6EAAeSwWBprAa38&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "One Piece OP18 The Dominance of God Booster Box Sealed Japanese Japanese"
-    }
-   ],
-   "u": "/fr/producto/one-piece-caja-de-sobres-op18-jp/"
-  },
-  {
-   "id": "One Piece|Caja de sobres|eb05|JP",
-   "juego": "One Piece",
-   "tipo": "Caja de sobres",
-   "coleccion": "Heroines Vol.2 EB05",
-   "idioma": "JP",
-   "nombre": "Caja One Piece Heroines Vol.2 EB05 - Japones",
-   "img": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/IMAGENESPRODUCTOS_1920x1920px_-2026-11-26T121815.598.png?v=1795692017",
-   "sobres": 36,
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 86.8,
-     "envio": 4.0,
-     "total": 90.8,
-     "url": "https://www.ebay.fr/itm/377610546413?_skw=One+Piece+Heroines+Vol.2+EB05+booster++box&hash=item57eb57aced%3Ag%3AsG8AAeSwsjVq5eTQ&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Heroines Edition Vol.2 EB05 Extra Booster Box ONE PIECE Card Japanese"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 109.9,
-     "envio": 3.58,
-     "total": 113.48,
-     "url": "https://www.ebay.fr/itm/267835344063?_skw=One+Piece+Heroines+Vol.2+EB05+booster++box&hash=item3e5c3b04bf%3Ag%3AszwAAeSwplRq7Zxo&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "(SEALED) Heroines Edition Vol.2 EB05 Extra Booster Box ONE PIECE Card JP"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 190.8,
-     "envio": 2.4,
-     "total": 193.2,
-     "url": "https://www.ebay.fr/itm/800948295460?_skw=One+Piece+Heroines+Vol.2+EB05+booster++box&hash=itemba7c3d1724%3Ag%3AQ5QAAeSwUG5rLLNC&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "One Piece Card Game EB05 Heroines Edition Vol. 2 Japanese Booster Box Sealed"
-    }
-   ],
-   "u": "/fr/producto/one-piece-caja-de-sobres-eb05-jp/"
-  },
-  {
-   "id": "One Piece|Caja de sobres|prb02|JP",
-   "juego": "One Piece",
-   "tipo": "Caja de sobres",
-   "coleccion": "The Best 2 PRB02",
-   "idioma": "JP",
-   "nombre": "Caja One Piece The Best 2 PRB02 - Japones",
-   "img": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/siguemeeninstagram_1920x1920px_-2025-08-06T132250.661.png?v=1754479433",
-   "sobres": 36,
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 103.9,
-     "envio": 9.75,
-     "total": 113.65,
-     "url": "https://www.ebay.fr/itm/366872959933?_skw=One+Piece+The+Best+2+PRB02+booster++box&hash=item556b551bbd%3Ag%3AWuQAAeSw57BrL82L&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Display PRB02 ONE PIECE CARD THE BEST vol.2 Booster Box Japonais Scellé"
-    }
-   ],
-   "u": "/fr/producto/one-piece-caja-de-sobres-prb02-jp/"
-  },
-  {
-   "id": "One Piece|Caja de sobres|op16|JP",
-   "juego": "One Piece",
-   "tipo": "Caja de sobres",
-   "coleccion": "The Time of Battle OP16",
-   "idioma": "JP",
-   "nombre": "Caja One Piece The Time of Battle OP16 - Japones",
-   "img": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/IMAGENESPRODUCTOS_1920x1920px_-2026-07-21T162658.030.png?v=1784644132",
-   "sobres": 36,
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 81.9,
-     "envio": 9.75,
-     "total": 91.65,
-     "url": "https://www.ebay.fr/itm/366872960119?_skw=One+Piece+The+Time+of+Battle+OP16+booster++box&hash=item556b551c77%3Ag%3AXwsAAeSwsxhrL81n&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Display OP16 THE TIME OF BATTLE Booster Box Japonais One Piece Scellé"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 90.0,
-     "envio": 9.0,
-     "total": 99.0,
-     "url": "https://www.ebay.fr/itm/398288874489?_skw=One+Piece+The+Time+of+Battle+OP16+booster++box&hash=item5cbbddebf9%3Ag%3AfTcAAeSwjSBqgGpX&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "One Piece Display 24 boosters OP16 The Time Of Battle Japonais Neuf Scellé"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 104.9,
-     "envio": 0.0,
-     "total": 104.9,
-     "url": "https://www.ebay.fr/itm/307316087554?_skw=One+Piece+The+Time+of+Battle+OP16+booster++box&hash=item478d775b02%3Ag%3An1oAAeSwS49rEUvq&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Display One Piece OP16 : The Time of Battle - Japonais"
-    }
-   ],
-   "u": "/fr/producto/one-piece-caja-de-sobres-op16-jp/"
-  },
-  {
-   "id": "One Piece|Caja de sobres|op17|JP",
-   "juego": "One Piece",
-   "tipo": "Caja de sobres",
-   "coleccion": "The World's Strongest Warriors OP17",
-   "idioma": "JP",
-   "nombre": "Caja One Piece The World's Strongest Warriors OP17 - Japones",
-   "img": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/Caja-One-Piece-The-World_s-Strongest-Warriors-OP17-Japones-cardzone.png?v=1788515347",
-   "sobres": 36,
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 96.32,
-     "envio": 0.0,
-     "total": 96.32,
-     "url": "https://www.ebay.fr/itm/146828910039?_skw=One+Piece+The+World%27s+Strongest+Warriors+OP17+booster++box&hash=item222faf5dd7%3Ag%3AiXUAAeSwe9ZqiBIj&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "ONE PIECE The World's Strongest Warriors OP-17 OP17 Booster Box Japanese Sealed"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 93.9,
-     "envio": 9.75,
-     "total": 103.65,
-     "url": "https://www.ebay.fr/itm/366872959731?_skw=One+Piece+The+World%27s+Strongest+Warriors+OP17+booster++box&hash=item556b551af3%3Ag%3AV%7EUAAeSw0nBrL81-&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Display OP17 The World’s Strongest Warriors Booster Box Japonais One Piece"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 101.9,
-     "envio": 15.0,
-     "total": 116.9,
-     "url": "https://www.ebay.fr/itm/366906268218?_skw=One+Piece+The+World%27s+Strongest+Warriors+OP17+booster++box&hash=item556d515a3a%3Ag%3APXsAAeSwuf1rL-gQ&amdata=enc%3AAQAMAAABIDjpraP0y%2FlFjxwOn%2FEnhiIlikcCcDkj7g0n8RECyyH3tGRE1gbOzY8gDfkRkxoxB7cX3WR88TLjIBs1iWNEmhbEEgowoTSAxdG89DGQ9wFhsmNoc4msLLzomaa6VfW%2FG%2BEu2EYaz2TtkqZQIh%2FqjWcDWBPm%2B7rUDLSIi1%2BkXfUx2m3gDlQe%2BUe0YULzCck3zmSH1h18l0pm2MD3dwELhud58cxSldVEP2X%2BOc%2FBhBpHNg9yQMlkvdnJ2gP29mtT7h3DCH5aVgnYbnBV4JIkgD%2BBODjAAMXi7OENnyNJfo1a3p5khbTIDs93C8hMHR%2BjhrhuvWl6LomRywDxabGC2Wn5p61d3fuDXSF9kzJiIChMqER7fdPVfT2BYcd%2BHgM7kg%3D%3D&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Prévente one piece OP17 The World ’S Strongest Warriors Booster Box Jap –"
-    }
-   ],
-   "u": "/fr/producto/one-piece-caja-de-sobres-op17-jp/"
-  },
-  {
-   "id": "Magic|Caja de sobres|juego tortugas ninja magic the gathering|?",
-   "juego": "Magic",
-   "tipo": "Caja de sobres",
-   "coleccion": "Juego Tortugas Ninja Magic: The Gathering",
-   "idioma": "",
-   "nombre": "Caja de Sobres de Juego — Tortugas Ninja Magic: The Gathering",
-   "img": "https://www.tcgacademy.es/images/products/store/tmnt-play-booster-box-en.webp",
-   "sobres": 36,
-   "ofertas": [
-    {
-     "tienda": "tcgacademy",
-     "precio": 89.95,
-     "envio": 16.95,
-     "total": 106.9,
-     "url": "https://www.tcgacademy.es/magic-the-gathering/booster-box/magic-tmnt-play-booster-box-en",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/magic-caja-de-sobres-juego-tortugas-ninja-magic-the-gathering/"
-  },
-  {
-   "id": "Digimon|Caja de sobres|bt 19 cross evolution|?",
-   "juego": "Digimon",
-   "tipo": "Caja de sobres",
-   "coleccion": "BT-19 Cross Evolution",
-   "idioma": "",
-   "nombre": "Digimon | Caja 24 Sobres BT-19 Cross Evolution",
-   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/digimon-caja-24-sobres-bt-19-cross-evolution.png?v=1788134633",
-   "sobres": 24,
-   "ofertas": [
-    {
-     "tienda": "pokemillon",
-     "precio": 99.9,
-     "envio": 11.95,
-     "total": 111.85,
-     "url": "https://www.pokemillon.com/products/digimon-caja-24-sobres-bt-19-cross-evolutio?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/digimon-caja-de-sobres-bt-19-cross-evolution/"
-  },
-  {
-   "id": "Digimon|Caja de sobres|ex 12 digital world shambala|?",
-   "juego": "Digimon",
-   "tipo": "Caja de sobres",
-   "coleccion": "EX-12 Digital World Shambala",
-   "idioma": "",
-   "nombre": "Digimon | Caja 24 Sobres EX-12 Digital World Shambala",
-   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Captura_de_pantalla_2026-11-11_003657.png?v=1796247125",
-   "sobres": 24,
-   "ofertas": [
-    {
-     "tienda": "pokemillon",
-     "precio": 99.9,
-     "envio": 11.95,
-     "total": 111.85,
-     "url": "https://www.pokemillon.com/products/digimon-caja-24-sobres-ex-12-digital-world-shambala?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/digimon-caja-de-sobres-ex-12-digital-world-shambala/"
-  },
-  {
-   "id": "Magic|Caja de sobres|marvel super heroes|EN",
-   "juego": "Magic",
-   "tipo": "Caja de sobres",
-   "coleccion": "Marvel Super Heroes",
-   "idioma": "EN",
-   "nombre": "Magic The Gathering - Marvel Super Heroes - Caja 30 sobres (Inglés)",
-   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE4MjU0fGltYWdlL2pwZWd8YURBeUwyaGtPUzh5T1RZeU1EYzRORFk1TXpJM09BfDQ0OWY1OWE0NGJhMmVlOWZjOGNlYmU5YzFkMTMxNmRhYTQ5NGNjMTQyM2UwOTkzZWM0Nzg5YzFhYzc2ZjJhMWI",
-   "sobres": 30,
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 251.86,
-     "envio": 0.0,
-     "total": 251.86,
-     "url": "https://www.ebay.fr/itm/900150314843?_skw=Magic+the+Gathering+Marvel+Super+Heroes+booster++box&hash=itemd19523c75b%3Ag%3AXv4AAeSw6WRrFU3D&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Magic The Gathering Marvel Super Heroes Play Booster Display 30 EN"
-    }
-   ],
-   "u": "/fr/producto/magic-caja-de-sobres-marvel-super-heroes-en/"
-  },
-  {
-   "id": "Magic|Baraja|fallout|EN",
-   "juego": "Magic",
-   "tipo": "Baraja",
-   "coleccion": "Fallout",
-   "idioma": "EN",
-   "nombre": "Mazo de Commander Fallout Magic the Gathering TCG (EN)",
-   "img": "https://images.todoconsolas.com/specific_photos/1600/282279-specific_photo1.jpg?20261030141143",
-   "sobres": null,
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 90.0,
-     "envio": 5.0,
-     "total": 95.0,
-     "url": "https://www.ebay.fr/itm/860255220503?_skw=Magic+the+Gathering+Fallout+deck&hash=itemc84b34f317%3Ag%3AMucAAeSwDl9rKjdh&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "#001 - Deck Commander Fallout Hail, Caesar [ENG] Magic The Gathering"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 90.0,
-     "envio": 5.0,
-     "total": 95.0,
-     "url": "https://www.ebay.fr/itm/860255222304?_skw=Magic+the+Gathering+Fallout+deck&hash=itemc84b34fa20%3Ag%3AMNQAAeSwtg5rKjgn&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "#001 - Deck Commander Fallout Science ! [ENG] Magic The Gathering"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 90.0,
-     "envio": 5.0,
-     "total": 95.0,
-     "url": "https://www.ebay.fr/itm/860255225897?_skw=Magic+the+Gathering+Fallout+deck&hash=itemc84b350829%3Ag%3AFooAAeSwDNBrKjjI&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "#001 - Deck Commander Fallout Scrappy Survivors [ENG] Magic The Gathering"
-    }
-   ],
-   "u": "/fr/producto/magic-baraja-fallout-en/"
-  },
-  {
-   "id": "One Piece|Caja de sobres|op13|?",
-   "juego": "One Piece",
-   "tipo": "Caja de sobres",
-   "coleccion": "OP13 Carrying On His Will OP-13",
-   "idioma": "",
-   "nombre": "One Piece Caja 24 Sobres OP13 Carrying On His Will OP-13",
-   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/OP-13_Mejor_Carta_Pokemillon.png?v=1798390772",
-   "sobres": 24,
-   "ofertas": [
-    {
-     "tienda": "pokemillon",
-     "precio": 399.9,
-     "envio": 11.95,
-     "total": 411.85,
-     "url": "https://www.pokemillon.com/products/one-piece-caja-24-op-13?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/one-piece-caja-de-sobres-op13/"
-  },
-  {
-   "id": "One Piece|Caja de sobres|op14|?",
-   "juego": "One Piece",
-   "tipo": "Caja de sobres",
-   "coleccion": "OP14 The Azure Sea's Seven EB04",
-   "idioma": "",
-   "nombre": "One Piece Caja 24 Sobres OP14 The Azure Sea's Seven EB04",
-   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/OP-14_Mejor_Carta_Pokemillon.png?v=1771337446",
-   "sobres": 24,
-   "ofertas": [
-    {
-     "tienda": "pokemillon",
-     "precio": 229.99,
-     "envio": 11.95,
-     "total": 241.94,
-     "url": "https://www.pokemillon.com/products/caja-op-14-the-azure-sea-seven?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/one-piece-caja-de-sobres-op14/"
-  },
-  {
    "id": "One Piece|Sobre|eb05|?",
    "juego": "One Piece",
    "tipo": "Sobre",
@@ -3030,28 +2123,6 @@
     }
    ],
    "u": "/fr/producto/one-piece-sobre-eb05/"
-  },
-  {
-   "id": "One Piece|Sobre|op13|?",
-   "juego": "One Piece",
-   "tipo": "Sobre",
-   "coleccion": "OP13 Carrying On His Will",
-   "idioma": "",
-   "nombre": "One Piece Sobre OP13 Carrying On His Will",
-   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/51jRJAPOQqL._AC_UF894_1000_QL80.jpg?v=1797892096",
-   "sobres": 1,
-   "ofertas": [
-    {
-     "tienda": "pokemillon",
-     "precio": 16.99,
-     "envio": 11.95,
-     "total": 28.94,
-     "url": "https://www.pokemillon.com/products/one-piece-sobre-op13?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/one-piece-sobre-op13/"
   },
   {
    "id": "One Piece|Sobre|op15|?",
@@ -3142,28 +2213,6 @@
    "u": "/fr/producto/one-piece-sobre-op18/"
   },
   {
-   "id": "Magic|Caja de sobres|play reality fracture magic the gathering|EN",
-   "juego": "Magic",
-   "tipo": "Caja de sobres",
-   "coleccion": "Play Reality Fracture Magic: The Gathering",
-   "idioma": "EN",
-   "nombre": "Play Booster Box — Inglés — Reality Fracture — Magic: The Gathering",
-   "img": "https://www.tcgacademy.es/f/products/play-booster-box-ingles-reality-fracture.jpg",
-   "sobres": 36,
-   "ofertas": [
-    {
-     "tienda": "tcgacademy",
-     "precio": 134.95,
-     "envio": 16.95,
-     "total": 151.9,
-     "url": "https://www.tcgacademy.es/magic-the-gathering/booster-box/play-booster-box-reality-fracture-ingles",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/magic-caja-de-sobres-play-reality-fracture-magic-the-gathering-en/"
-  },
-  {
    "id": "One Piece|Baraja|st04|?",
    "juego": "One Piece",
    "tipo": "Baraja",
@@ -3206,116 +2255,6 @@
     }
    ],
    "u": "/fr/producto/one-piece-baraja-st03/"
-  },
-  {
-   "id": "Yu-Gi-Oh!|Caja de sobres|beyond the brave|?",
-   "juego": "Yu-Gi-Oh!",
-   "tipo": "Caja de sobres",
-   "coleccion": "! Beyond the Brave",
-   "idioma": "",
-   "nombre": "Yu-Gi-Oh! | Booster Box 24 Sobres Beyond the Brave",
-   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-10-03010356.png?v=1791330491",
-   "sobres": 24,
-   "ofertas": [
-    {
-     "tienda": "pokemillon",
-     "precio": 56.9,
-     "envio": 11.95,
-     "total": 68.85,
-     "url": "https://www.pokemillon.com/products/yu-gi-oh-booster-box-24-sobres-beyond-the-brave?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/yu-gi-oh-caja-de-sobres-beyond-the-brave/"
-  },
-  {
-   "id": "Yu-Gi-Oh!|Baraja|2 player starter set deutsch gunstig online|DE",
-   "juego": "Yu-Gi-Oh!",
-   "tipo": "Baraja",
-   "coleccion": "2-Player Starter Set (deutsch) günstig online",
-   "idioma": "DE",
-   "nombre": "2-Player Starter Set (deutsch) Yugioh günstig online",
-   "img": "https://www.gate-to-the-games.de/media/image/product/117932/lg/yugioh-karten-2-player-starter-set-deutsch.png",
-   "sobres": null,
-   "ofertas": [
-    {
-     "tienda": "gatetogames",
-     "precio": 17.9,
-     "envio": 5.89,
-     "total": 23.79,
-     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-2-Player-Starter-Set-deutsch",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/yu-gi-oh-baraja-2-player-starter-set-deutsch-gunstig-online-de/"
-  },
-  {
-   "id": "Yu-Gi-Oh!|Baraja|2 player starter set englisch gunstig online|EN",
-   "juego": "Yu-Gi-Oh!",
-   "tipo": "Baraja",
-   "coleccion": "2-Player Starter Set (englisch) günstig online",
-   "idioma": "EN",
-   "nombre": "2-Player Starter Set (englisch) Yugioh günstig online",
-   "img": "https://www.gate-to-the-games.de/media/image/product/117933/lg/yugioh-karten-2-player-starter-set-englisch.png",
-   "sobres": null,
-   "ofertas": [
-    {
-     "tienda": "gatetogames",
-     "precio": 16.9,
-     "envio": 5.89,
-     "total": 22.79,
-     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-2-Player-Starter-Set-englisch",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/yu-gi-oh-baraja-2-player-starter-set-englisch-gunstig-online-en/"
-  },
-  {
-   "id": "Yu-Gi-Oh!|Sobre|age of overlord 5 stuck deutsch gunstig|DE",
-   "juego": "Yu-Gi-Oh!",
-   "tipo": "Sobre",
-   "coleccion": "Age of Overlord (5 Stück) - deutsch günstig",
-   "idioma": "DE",
-   "nombre": "Age of Overlord Booster (5 Stück) - deutsch Yugioh günstig",
-   "img": "https://www.gate-to-the-games.de/media/image/product/117927/lg/yugioh-karten-age-of-overlord-booster-5-stueck-deutsch.png",
-   "sobres": 1,
-   "ofertas": [
-    {
-     "tienda": "gatetogames",
-     "precio": 57.95,
-     "envio": 2.89,
-     "total": 60.84,
-     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Age-of-Overlord-Booster-5-Stueck-deutsch",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/yu-gi-oh-sobre-age-of-overlord-5-stuck-deutsch-gunstig-de/"
-  },
-  {
-   "id": "Yu-Gi-Oh!|Sobre|age of overlord deutsch gunstig online|DE",
-   "juego": "Yu-Gi-Oh!",
-   "tipo": "Sobre",
-   "coleccion": "Age of Overlord - deutsch günstig online",
-   "idioma": "DE",
-   "nombre": "Age of Overlord Booster - deutsch Yugioh günstig online",
-   "img": "https://www.gate-to-the-games.de/media/image/product/117926/lg/yugioh-karten-age-of-overlord-booster-deutsch.png",
-   "sobres": 1,
-   "ofertas": [
-    {
-     "tienda": "gatetogames",
-     "precio": 13.9,
-     "envio": 2.89,
-     "total": 16.79,
-     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Age-of-Overlord-Booster-deutsch",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/yu-gi-oh-sobre-age-of-overlord-deutsch-gunstig-online-de/"
   },
   {
    "id": "Yu-Gi-Oh!|Sobre|amazing defenders englisch gunstig online|EN",
@@ -3404,28 +2343,6 @@
     }
    ],
    "u": "/fr/producto/yu-gi-oh-sobre-ancient-guardians-deutsch-gunstig-online-de/"
-  },
-  {
-   "id": "Yu-Gi-Oh!|Sobre|ancient guardians englisch gunstig online|EN",
-   "juego": "Yu-Gi-Oh!",
-   "tipo": "Sobre",
-   "coleccion": "Ancient Guardians englisch günstig online",
-   "idioma": "EN",
-   "nombre": "Ancient Guardians Booster Yugioh englisch günstig online",
-   "img": "https://www.gate-to-the-games.de/media/image/product/119711/lg/yu-gi-oh-karten-yugioh-booster-ancient-guardians-booster-englischhtml.png",
-   "sobres": 1,
-   "ofertas": [
-    {
-     "tienda": "gatetogames",
-     "precio": 2.19,
-     "envio": 2.89,
-     "total": 5.08,
-     "url": "https://www.gate-to-the-games.de/Yu-Gi-Oh-Karten/Yugioh-Booster/Ancient-Guardians-Booster-englischhtml",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/yu-gi-oh-sobre-ancient-guardians-englisch-gunstig-online-en/"
   },
   {
    "id": "Yu-Gi-Oh!|Caja de sobres|ancient guardians englisch gunstig online|EN",
@@ -3780,44 +2697,53 @@
    "u": "/fr/producto/yu-gi-oh-caja-de-sobres-blazing-vortex-box-deutsch-gunstig-kaufen-de/"
   },
   {
-   "id": "One Piece|Blíster|romance dawn op-01|EN",
-   "juego": "One Piece",
-   "tipo": "Blíster",
-   "coleccion": "Romance Dawn OP-01",
+   "id": "Yu-Gi-Oh!|Caja de sobres|glorious victors|EN",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "Glorious Victors !",
    "idioma": "EN",
-   "nombre": "Blíster Romance Dawn OP-01 One Piece (EN)",
-   "img": "https://i.ebayimg.com/images/g/9wIAAeSwwchrMuml/s-l500.jpg",
-   "sobres": null,
+   "nombre": "Booster Box Display (24 Sobres) Inglés Glorious Victors — Yu-Gi-Oh!",
+   "img": "https://www.tcgacademy.es/f/products/img-UKKRx3g1X2GGkgaQ94nra8W1fEiN1Z.jpg",
+   "sobres": 24,
    "ofertas": [
     {
-     "tienda": "ebay",
-     "precio": 110.0,
-     "envio": 2.78,
-     "total": 112.78,
-     "url": "https://www.ebay.fr/itm/407352753548?_skw=One+Piece+Romance+Dawn+OP-01+blister&hash=item5ed81dbd8c%3Ag%3AWvUAAeSwtZNq8u9O&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "tienda": "tcgacademy",
+     "precio": 75.0,
+     "envio": 16.95,
+     "total": 91.95,
+     "url": "https://www.tcgacademy.es/yugioh/booster-box/yugioh-glorious-victors-booster-box-display-24-sobres-en",
      "stock": true,
-     "titulo": "One Piece OP-01 Romance Dawn Sleeved Booster / Blister Pack (ANGLAIS) - SCELLÉ"
+     "titulo": null
     },
     {
      "tienda": "ebay",
-     "precio": 135.89,
-     "envio": 3.99,
-     "total": 139.88,
-     "url": "https://www.ebay.fr/itm/820060937091?_skw=One+Piece+Romance+Dawn+OP-01+blister&hash=itembeef70db83%3Ag%3AftQAAeSwicVqknLj&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "precio": 89.95,
+     "envio": 5.0,
+     "total": 94.95,
+     "url": "https://www.ebay.fr/itm/860222073198?_skw=Yu-Gi-Oh%21+Glorious+Victors+%21+booster++box&hash=itemc8493b296e%3Ag%3A9vkAAeSwbuFrGuz4&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
      "stock": true,
-     "titulo": "One Piece OP-01 Romance Dawn Sleeved Booster / Blister Pack (ANGLAIS) - SCELLÉ"
+     "titulo": "Yu-Gi-Oh! TCG Glorious Victors Display 24 Boosters Anglais 1st Edition Scellé"
     },
     {
      "tienda": "ebay",
-     "precio": 156.7,
-     "envio": 2.78,
-     "total": 159.48,
-     "url": "https://www.ebay.fr/itm/407456503490?_skw=One+Piece+Romance+Dawn+OP-01+blister&hash=item5ede4cd6c2%3Ag%3AKY4AAeSwCbZqEd18&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "precio": 100.35,
+     "envio": 0.0,
+     "total": 100.35,
+     "url": "https://www.ebay.fr/itm/900184172648?_skw=Yu-Gi-Oh%21+Glorious+Victors+%21+booster++box&hash=itemd197286868%3Ag%3ALX8AAeSwYhhrJ8%7ES&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
      "stock": true,
-     "titulo": "One Piece OP 01 Sleeved Blister Romance Dawn English Booster"
+     "titulo": "Konami Yu-Gi-Oh! Display de boosters Glorious Victors 24 English"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 105.64,
+     "envio": 0.0,
+     "total": 105.64,
+     "url": "https://www.ebay.fr/itm/880172212944?_skw=Yu-Gi-Oh%21+Glorious+Victors+%21+booster++box&hash=itemccee5a22d0%3Ag%3AZN4AAeSway1rK1FO&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "Yu-Gi-Oh! Glorious Victors Display (24) (English Version)"
     }
    ],
-   "u": "/fr/producto/one-piece-blister-romance-dawn-op-01-en/"
+   "u": "/fr/producto/yu-gi-oh-caja-de-sobres-glorious-victors-en/"
   },
   {
    "id": "Dragon Ball|Caja de sobres|fb 13 dbscg fusion world|EN",
@@ -3840,6 +2766,28 @@
     }
    ],
    "u": "/fr/producto/dragon-ball-caja-de-sobres-fb-13-dbscg-fusion-world-en/"
+  },
+  {
+   "id": "Magic|Caja de sobres|the hobbit magic the gathering|ES",
+   "juego": "Magic",
+   "tipo": "Caja de sobres",
+   "coleccion": "The Hobbit Magic: The Gathering",
+   "idioma": "ES",
+   "nombre": "Booster Box Español — The Hobbit — Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/magic-the-gathering-the-hobbit-caja-de-sobres-30-esp.webp",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 179.95,
+     "envio": 16.95,
+     "total": 196.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/booster-box/booster-box-castellano",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/fr/producto/magic-caja-de-sobres-the-hobbit-magic-the-gathering-es/"
   },
   {
    "id": "Yu-Gi-Oh!|Sobre|breakers of shadow gunstig|?",
@@ -3979,46 +2927,6 @@
    "u": "/fr/producto/magic-bundle-secrets-of-strixhaven-fat/"
   },
   {
-   "id": "Magic|Bundle|the hobbit magic: the gathering|EN",
-   "juego": "Magic",
-   "tipo": "Bundle",
-   "coleccion": "The Hobbit Magic: The Gathering",
-   "idioma": "EN",
-   "nombre": "Bundle The Hobbit Magic: The Gathering Magic (EN)",
-   "img": "https://www.tcgacademy.es/f/products/magic-the-gathering-the-hobbit-bundle-ingles.webp",
-   "sobres": null,
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 77.66,
-     "envio": 5.9,
-     "total": 83.56,
-     "url": "https://www.ebay.fr/itm/860271367572?_skw=Magic+the+Gathering+The+Hobbit+Magic%3A+The+Gathering+bundle&hash=itemc84c2b5594%3Ag%3AEVAAAeSwQA5rMjpr&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Magic the Gathering : MTG - Le Hobbit Bundle - EN"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 74.9,
-     "envio": 15.0,
-     "total": 89.9,
-     "url": "https://www.ebay.fr/itm/366906910015?_skw=Magic+the+Gathering+The+Hobbit+Magic%3A+The+Gathering+bundle&hash=item556d5b253f%3Ag%3A1roAAeSwQBhqUhiJ&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Magic The Gathering MTG The Hobbit Bundle Anglais ENG Scellé"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 99.5,
-     "envio": 3.58,
-     "total": 103.08,
-     "url": "https://www.ebay.fr/itm/138005614316?_skw=Magic+the+Gathering+The+Hobbit+Magic%3A+The+Gathering+bundle&hash=item2021c68eec%3Ag%3An3wAAeSwE-5rHtEn&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Magic: The Gathering The Hobbit Bundle gift, Collector Booster, 13+ Eng"
-    }
-   ],
-   "u": "/fr/producto/magic-bundle-the-hobbit-magic-the-gathering-en/"
-  },
-  {
    "id": "Magic|Bundle|the hobbit magic the gathering|?",
    "juego": "Magic",
    "tipo": "Bundle",
@@ -4151,6 +3059,179 @@
    "u": "/fr/producto/one-piece-caja-de-sobres-op15-jp/"
   },
   {
+   "id": "One Piece|Caja de sobres|op18|JP",
+   "juego": "One Piece",
+   "tipo": "Caja de sobres",
+   "coleccion": "Dominance of God OP18",
+   "idioma": "JP",
+   "nombre": "Caja One Piece Dominance of God OP18 - Japones",
+   "img": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/caja-sobres-one-piece-op18-dominance-of-god-op-18-cartas-coleccionables-tcg-cardzone-japones.png?v=1796116413",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 70.95,
+     "envio": 4.9,
+     "total": 75.85,
+     "url": "https://www.ebay.fr/itm/900192287094?_skw=One+Piece+Dominance+of+God+OP18+booster++box&hash=itemd197a43976%3Ag%3A5x0AAeSwJJ9rK-1E&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "One Piece Booster Box – The Dominance of God – OP18 – Japanese"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 80.8,
+     "envio": 5.0,
+     "total": 85.8,
+     "url": "https://www.ebay.fr/itm/377664962469?_skw=One+Piece+Dominance+of+God+OP18+booster++box&hash=item57ee95ffa5%3Ag%3Ah6EAAeSwWBprAa38&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "One Piece OP18 The Dominance of God Booster Box Sealed Japanese Japanese"
+    }
+   ],
+   "u": "/fr/producto/one-piece-caja-de-sobres-op18-jp/"
+  },
+  {
+   "id": "One Piece|Caja de sobres|eb05|JP",
+   "juego": "One Piece",
+   "tipo": "Caja de sobres",
+   "coleccion": "Heroines Vol.2 EB05",
+   "idioma": "JP",
+   "nombre": "Caja One Piece Heroines Vol.2 EB05 - Japones",
+   "img": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/IMAGENESPRODUCTOS_1920x1920px_-2026-11-26T121815.598.png?v=1795692017",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 86.8,
+     "envio": 4.0,
+     "total": 90.8,
+     "url": "https://www.ebay.fr/itm/377610546413?_skw=One+Piece+Heroines+Vol.2+EB05+booster++box&hash=item57eb57aced%3Ag%3AsG8AAeSwsjVq5eTQ&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "Heroines Edition Vol.2 EB05 Extra Booster Box ONE PIECE Card Japanese"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 109.9,
+     "envio": 3.58,
+     "total": 113.48,
+     "url": "https://www.ebay.fr/itm/267835344063?_skw=One+Piece+Heroines+Vol.2+EB05+booster++box&hash=item3e5c3b04bf%3Ag%3AszwAAeSwplRq7Zxo&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "(SEALED) Heroines Edition Vol.2 EB05 Extra Booster Box ONE PIECE Card JP"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 190.8,
+     "envio": 2.4,
+     "total": 193.2,
+     "url": "https://www.ebay.fr/itm/800948295460?_skw=One+Piece+Heroines+Vol.2+EB05+booster++box&hash=itemba7c3d1724%3Ag%3AQ5QAAeSwUG5rLLNC&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "One Piece Card Game EB05 Heroines Edition Vol. 2 Japanese Booster Box Sealed"
+    }
+   ],
+   "u": "/fr/producto/one-piece-caja-de-sobres-eb05-jp/"
+  },
+  {
+   "id": "One Piece|Caja de sobres|prb02|JP",
+   "juego": "One Piece",
+   "tipo": "Caja de sobres",
+   "coleccion": "The Best 2 PRB02",
+   "idioma": "JP",
+   "nombre": "Caja One Piece The Best 2 PRB02 - Japones",
+   "img": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/siguemeeninstagram_1920x1920px_-2025-08-06T132250.661.png?v=1754479433",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 103.9,
+     "envio": 9.75,
+     "total": 113.65,
+     "url": "https://www.ebay.fr/itm/366872959933?_skw=One+Piece+The+Best+2+PRB02+booster++box&hash=item556b551bbd%3Ag%3AWuQAAeSw57BrL82L&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "Display PRB02 ONE PIECE CARD THE BEST vol.2 Booster Box Japonais Scellé"
+    }
+   ],
+   "u": "/fr/producto/one-piece-caja-de-sobres-prb02-jp/"
+  },
+  {
+   "id": "One Piece|Caja de sobres|op16|JP",
+   "juego": "One Piece",
+   "tipo": "Caja de sobres",
+   "coleccion": "The Time of Battle OP16",
+   "idioma": "JP",
+   "nombre": "Caja One Piece The Time of Battle OP16 - Japones",
+   "img": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/IMAGENESPRODUCTOS_1920x1920px_-2026-07-21T162658.030.png?v=1784644132",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 81.9,
+     "envio": 9.75,
+     "total": 91.65,
+     "url": "https://www.ebay.fr/itm/366872960119?_skw=One+Piece+The+Time+of+Battle+OP16+booster++box&hash=item556b551c77%3Ag%3AXwsAAeSwsxhrL81n&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "Display OP16 THE TIME OF BATTLE Booster Box Japonais One Piece Scellé"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 90.0,
+     "envio": 9.0,
+     "total": 99.0,
+     "url": "https://www.ebay.fr/itm/398288874489?_skw=One+Piece+The+Time+of+Battle+OP16+booster++box&hash=item5cbbddebf9%3Ag%3AfTcAAeSwjSBqgGpX&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "One Piece Display 24 boosters OP16 The Time Of Battle Japonais Neuf Scellé"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 104.9,
+     "envio": 0.0,
+     "total": 104.9,
+     "url": "https://www.ebay.fr/itm/307316087554?_skw=One+Piece+The+Time+of+Battle+OP16+booster++box&hash=item478d775b02%3Ag%3An1oAAeSwS49rEUvq&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "Display One Piece OP16 : The Time of Battle - Japonais"
+    }
+   ],
+   "u": "/fr/producto/one-piece-caja-de-sobres-op16-jp/"
+  },
+  {
+   "id": "One Piece|Caja de sobres|op17|JP",
+   "juego": "One Piece",
+   "tipo": "Caja de sobres",
+   "coleccion": "The World's Strongest Warriors OP17",
+   "idioma": "JP",
+   "nombre": "Caja One Piece The World's Strongest Warriors OP17 - Japones",
+   "img": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/Caja-One-Piece-The-World_s-Strongest-Warriors-OP17-Japones-cardzone.png?v=1788515347",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 96.32,
+     "envio": 0.0,
+     "total": 96.32,
+     "url": "https://www.ebay.fr/itm/146828910039?_skw=One+Piece+The+World%27s+Strongest+Warriors+OP17+booster++box&hash=item222faf5dd7%3Ag%3AiXUAAeSwe9ZqiBIj&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "ONE PIECE The World's Strongest Warriors OP-17 OP17 Booster Box Japanese Sealed"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 93.9,
+     "envio": 9.75,
+     "total": 103.65,
+     "url": "https://www.ebay.fr/itm/366872959731?_skw=One+Piece+The+World%27s+Strongest+Warriors+OP17+booster++box&hash=item556b551af3%3Ag%3AV%7EUAAeSw0nBrL81-&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "Display OP17 The World’s Strongest Warriors Booster Box Japonais One Piece"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 101.9,
+     "envio": 15.0,
+     "total": 116.9,
+     "url": "https://www.ebay.fr/itm/366906268218?_skw=One+Piece+The+World%27s+Strongest+Warriors+OP17+booster++box&hash=item556d515a3a%3Ag%3APXsAAeSwuf1rL-gQ&amdata=enc%3AAQAMAAABIDjpraP0y%2FlFjxwOn%2FEnhiIlikcCcDkj7g0n8RECyyH3tGRE1gbOzY8gDfkRkxoxB7cX3WR88TLjIBs1iWNEmhbEEgowoTSAxdG89DGQ9wFhsmNoc4msLLzomaa6VfW%2FG%2BEu2EYaz2TtkqZQIh%2FqjWcDWBPm%2B7rUDLSIi1%2BkXfUx2m3gDlQe%2BUe0YULzCck3zmSH1h18l0pm2MD3dwELhud58cxSldVEP2X%2BOc%2FBhBpHNg9yQMlkvdnJ2gP29mtT7h3DCH5aVgnYbnBV4JIkgD%2BBODjAAMXi7OENnyNJfo1a3p5khbTIDs93C8hMHR%2BjhrhuvWl6LomRywDxabGC2Wn5p61d3fuDXSF9kzJiIChMqER7fdPVfT2BYcd%2BHgM7kg%3D%3D&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "Prévente one piece OP17 The World ’S Strongest Warriors Booster Box Jap –"
+    }
+   ],
+   "u": "/fr/producto/one-piece-caja-de-sobres-op17-jp/"
+  },
+  {
    "id": "Magic|Caja de sobres|juego marvel super heroes magic the gathering|ES",
    "juego": "Magic",
    "tipo": "Caja de sobres",
@@ -4195,198 +3276,26 @@
    "u": "/fr/producto/magic-caja-de-sobres-juego-marvel-super-heroes-magic-the-gathering-en/"
   },
   {
-   "id": "Yu-Gi-Oh!|Caja de sobres|! alliance insight|EN",
-   "juego": "Yu-Gi-Oh!",
-   "tipo": "Caja de sobres",
-   "coleccion": "! Alliance Insight",
-   "idioma": "EN",
-   "nombre": "Caja de sobres ! Alliance Insight Yu-Gi-Oh! (EN)",
-   "img": "https://i.ebayimg.com/images/g/gZ4AAeSwuzZqX6g-/s-l500.jpg",
-   "sobres": 36,
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 114.7,
-     "envio": 0.0,
-     "total": 114.7,
-     "url": "https://www.ebay.fr/itm/900150363433?_skw=Yu-Gi-Oh%21+%21+Alliance+Insight+booster++box&hash=itemd195248529%3Ai%3A900150363433&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Yu-Gi-Oh! TCG Alliance Insight Booster Box da 24 Buste (ENG) Konami"
-    }
-   ],
-   "u": "/fr/producto/yu-gi-oh-caja-de-sobres-alliance-insight-en/"
-  },
-  {
-   "id": "One Piece|Caja de sobres|eb05 heroines edition vol 2|EN",
-   "juego": "One Piece",
-   "tipo": "Caja de sobres",
-   "coleccion": "EB05 Heroines Edition Vol 2",
-   "idioma": "EN",
-   "nombre": "Caja de sobres EB05 Heroines Edition Vol 2 One Piece (EN)",
-   "img": "https://i.ebayimg.com/images/g/2I4AAeSwkKtrDajv/s-l500.jpg",
-   "sobres": 36,
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 291.9,
-     "envio": 3.58,
-     "total": 295.48,
-     "url": "https://www.ebay.fr/itm/407320300573?_skw=One+Piece+EB05+Heroines+Edition+Vol+2+booster++box&hash=item5ed62e8c1d%3Ag%3AC24AAeSwCHlq4NhY&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "One Piece EB05 Heroines Edition Vol.2 English Booster Box EB05"
-    }
-   ],
-   "u": "/fr/producto/one-piece-caja-de-sobres-eb05-heroines-edition-vol-2-en/"
-  },
-  {
-   "id": "Digimon|Caja de sobres|hackers slumber|EN",
-   "juego": "Digimon",
-   "tipo": "Caja de sobres",
-   "coleccion": "Hackers Slumber",
-   "idioma": "EN",
-   "nombre": "Caja de sobres Hackers Slumber Digimon (EN)",
-   "img": "https://i.ebayimg.com/images/g/w7MAAeSwwwJoxJ~B/s-l500.jpg",
-   "sobres": 36,
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 115.0,
-     "envio": 65.0,
-     "total": 180.0,
-     "url": "https://www.ebay.fr/itm/227510687908?_skw=Digimon+Hackers+Slumber+booster++box&hash=item34f8b198a4%3Ag%3A6sAAAeSw2VFpMq7l&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Jeu de cartes Digimon - Booster Box BT-23 Hackers Slumber (24 packs) ENG neuf..."
-    }
-   ],
-   "u": "/fr/producto/digimon-caja-de-sobres-hackers-slumber-en/"
-  },
-  {
-   "id": "Lorcana|Caja de sobres|hyperia city|JP",
-   "juego": "Lorcana",
-   "tipo": "Caja de sobres",
-   "coleccion": "Hyperia City",
-   "idioma": "JP",
-   "nombre": "Caja de sobres Hyperia City Lorcana (JP)",
-   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-10-25185653.png?v=1793233157",
-   "sobres": 36,
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 57.66,
-     "envio": 7.37,
-     "total": 65.03,
-     "url": "https://www.ebay.fr/itm/287687267139?_skw=Lorcana+Hyperia+City+booster++box&hash=item42fb7f5343%3Ag%3AFeQAAeSwDY9q4gHh&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Disney Lorcana Hyperia City Booster Box Japonais 16 packs scellés Takara Tomy"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 138.2,
-     "envio": 5.16,
-     "total": 143.36,
-     "url": "https://www.ebay.fr/itm/820500904259?_skw=Lorcana+Hyperia+City+booster++box&hash=itembf09aa3943%3Ag%3AdPoAAeSwBGprJnoD&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Disney Lorcana Hyperia City Booster Box 3 Boxes Set Japanese Factory Sealed TCG"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 151.78,
-     "envio": 0.0,
-     "total": 151.78,
-     "url": "https://www.ebay.fr/itm/960339029986?_skw=Lorcana+Hyperia+City+booster++box&hash=itemdf98aaafe2%3Ag%3AngwAAeSwHetrKiIS&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "Disney LORCANA TCG Hyperia City Booster Box x3 Japanese"
-    }
-   ],
-   "u": "/fr/producto/lorcana-caja-de-sobres-hyperia-city-jp/"
-  },
-  {
-   "id": "One Piece|Caja de sobres|op15 adventure on kami’s island|EN",
-   "juego": "One Piece",
-   "tipo": "Caja de sobres",
-   "coleccion": "OP15 Adventure on KAMI’s Island",
-   "idioma": "EN",
-   "nombre": "Caja de sobres OP15 Adventure on KAMI’s Island One Piece (EN)",
-   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/OP-15__Mejor_Carta_Pokemillon.png?v=1773156371",
-   "sobres": 36,
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 199.0,
-     "envio": 4.99,
-     "total": 203.99,
-     "url": "https://www.ebay.fr/itm/860165726679?_skw=One+Piece+OP15+Adventure+on+KAMI%E2%80%99s+Island+booster++box&hash=itemc845df61d7%3Ag%3A6FoAAeSwHptrAf53&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "One Piece Card Game Adventure on Kami´s Island OP15-EB04 Display EN"
-    }
-   ],
-   "u": "/fr/producto/one-piece-caja-de-sobres-op15-adventure-on-kami-s-island-en/"
-  },
-  {
-   "id": "One Piece|Caja de sobres|op16 the time of the battle|EN",
-   "juego": "One Piece",
-   "tipo": "Caja de sobres",
-   "coleccion": "OP16 The Time of the Battle",
-   "idioma": "EN",
-   "nombre": "Caja de sobres OP16 The Time of the Battle One Piece (EN)",
-   "img": "https://i.ebayimg.com/images/g/o3AAAeSw7aZqFMg8/s-l500.jpg",
-   "sobres": 36,
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 229.99,
-     "envio": 4.99,
-     "total": 234.98,
-     "url": "https://www.ebay.fr/itm/366867733132?_skw=One+Piece+OP16+The+Time+of+the+Battle+booster++box&hash=item556b055a8c%3Ag%3An7QAAeSwtPFrF8mn&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "[ENG] One Piece TCG OP16 The Time of Battle Booster Display"
-    }
-   ],
-   "u": "/fr/producto/one-piece-caja-de-sobres-op16-the-time-of-the-battle-en/"
-  },
-  {
-   "id": "One Piece|Caja de sobres|op17 the world's strongest warriors|EN",
-   "juego": "One Piece",
-   "tipo": "Caja de sobres",
-   "coleccion": "OP17 The World's Strongest Warriors",
-   "idioma": "EN",
-   "nombre": "Caja de sobres OP17 The World's Strongest Warriors One Piece (EN)",
-   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/rn-image_picker_lib_temp_bfeb4abb-ae08-43be-ac20-7c39c658b750.jpg?v=1787158517",
-   "sobres": 36,
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 311.66,
-     "envio": 4.99,
-     "total": 316.65,
-     "url": "https://www.ebay.fr/itm/366867690088?_skw=One+Piece+OP17+The+World%27s+Strongest+Warriors+booster++box&hash=item556b04b268%3Ag%3AhscAAeSwiU9rF8aF&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "[ENG] One Piece TCG OP17 The World's Strongest Warriors Booster Display"
-    }
-   ],
-   "u": "/fr/producto/one-piece-caja-de-sobres-op17-the-world-s-strongest-warriors-en/"
-  },
-  {
-   "id": "Magic|Caja de sobres|the hobbit magic: the gathering|EN",
+   "id": "Magic|Caja de sobres|juego tortugas ninja magic the gathering|?",
    "juego": "Magic",
    "tipo": "Caja de sobres",
-   "coleccion": "The Hobbit Magic: The Gathering",
-   "idioma": "EN",
-   "nombre": "Caja de sobres The Hobbit Magic: The Gathering Magic (EN)",
-   "img": "https://www.tcgacademy.es/f/products/magic-the-gathering-the-hobbit-caja-de-sobres-30-esp.webp",
+   "coleccion": "Juego Tortugas Ninja Magic: The Gathering",
+   "idioma": "",
+   "nombre": "Caja de Sobres de Juego — Tortugas Ninja Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/images/products/store/tmnt-play-booster-box-en.webp",
    "sobres": 36,
    "ofertas": [
     {
-     "tienda": "ebay",
-     "precio": 669.9,
-     "envio": 0.0,
-     "total": 669.9,
-     "url": "https://www.ebay.fr/itm/820431585111?_skw=Magic+the+Gathering+The+Hobbit+Magic%3A+The+Gathering+booster++box&hash=itembf05887f57%3Ag%3A9mEAAeSwL15rEbV8&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "tienda": "tcgacademy",
+     "precio": 89.95,
+     "envio": 16.95,
+     "total": 106.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/booster-box/magic-tmnt-play-booster-box-en",
      "stock": true,
-     "titulo": "Magic: The Gathering The Hobbit Collector Booster Box English Sealed MTG - 24H"
+     "titulo": null
     }
    ],
-   "u": "/fr/producto/magic-caja-de-sobres-the-hobbit-magic-the-gathering-en/"
+   "u": "/fr/producto/magic-caja-de-sobres-juego-tortugas-ninja-magic-the-gathering/"
   },
   {
    "id": "Dragon Ball|Colección|gift collection gc 01|EN",
@@ -4411,28 +3320,6 @@
    "u": "/fr/producto/dragon-ball-coleccion-gift-collection-gc-01-en/"
   },
   {
-   "id": "Magic|Caja de sobres|marvel spider man play|EN",
-   "juego": "Magic",
-   "tipo": "Caja de sobres",
-   "coleccion": "Marvel Spider-Man Play",
-   "idioma": "EN",
-   "nombre": "Cartas TCG Magic the Gathering Marvel Spider-Man Play Booster Box 30 Sobres (Importacion UK) - Nuevo precintado",
-   "img": "https://img3.slatic.net/g/fb/kf/E30ab49a6998a452d8afbaf20dc1997e9E.jpg",
-   "sobres": 30,
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 402.61,
-     "envio": 25.87,
-     "total": 428.48,
-     "url": "https://www.ebay.fr/itm/376590462529?_skw=Magic+the+Gathering+Marvel+Spider-Man+Play+booster++box&hash=item57ae8a6e41%3Ag%3AoJcAAeSwRCxo3G0T&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
-     "stock": true,
-     "titulo": "MTG Marvel's Spider-Man Play Booster Box prévente Magic the Gathering anglais"
-    }
-   ],
-   "u": "/fr/producto/magic-caja-de-sobres-marvel-spider-man-play-en/"
-  },
-  {
    "id": "Magic|Baraja|case tortugas ninja turtle power commander deck x4 magic the gathering|?",
    "juego": "Magic",
    "tipo": "Baraja",
@@ -4453,28 +3340,6 @@
     }
    ],
    "u": "/fr/producto/magic-baraja-case-tortugas-ninja-turtle-power-commander-deck-x4-magic-the-gather/"
-  },
-  {
-   "id": "Yu-Gi-Oh!|Sobre|chaos impact englisch gunstig online|EN",
-   "juego": "Yu-Gi-Oh!",
-   "tipo": "Sobre",
-   "coleccion": "Chaos Impact englisch günstig online",
-   "idioma": "EN",
-   "nombre": "Chaos Impact Booster Pack Yugioh englisch günstig online",
-   "img": "https://www.gate-to-the-games.de/media/image/product/119712/lg/yu-gi-oh-karten-yugioh-booster-chaos-impact-booster-pack-englischhtml.png",
-   "sobres": 1,
-   "ofertas": [
-    {
-     "tienda": "gatetogames",
-     "precio": 3.9,
-     "envio": 2.89,
-     "total": 6.79,
-     "url": "https://www.gate-to-the-games.de/Yu-Gi-Oh-Karten/Yugioh-Booster/Chaos-Impact-Booster-Pack-englischhtml",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/yu-gi-oh-sobre-chaos-impact-englisch-gunstig-online-en/"
   },
   {
    "id": "Yu-Gi-Oh!|Caja de sobres|chaos impact englisch gunstig online|EN",
@@ -4983,6 +3848,28 @@
    "u": "/fr/producto/digimon-sobre-royal-knights-pre-release/"
   },
   {
+   "id": "Digimon|Caja de sobres|bt 19 cross evolution|?",
+   "juego": "Digimon",
+   "tipo": "Caja de sobres",
+   "coleccion": "BT-19 Cross Evolution",
+   "idioma": "",
+   "nombre": "Digimon | Caja 24 Sobres BT-19 Cross Evolution",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/digimon-caja-24-sobres-bt-19-cross-evolution.png?v=1788134633",
+   "sobres": 24,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 99.9,
+     "envio": 11.95,
+     "total": 111.85,
+     "url": "https://www.pokemillon.com/products/digimon-caja-24-sobres-bt-19-cross-evolutio?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/fr/producto/digimon-caja-de-sobres-bt-19-cross-evolution/"
+  },
+  {
    "id": "Digimon|Caja de sobres|ex 11 dawn of liberator|?",
    "juego": "Digimon",
    "tipo": "Caja de sobres",
@@ -5003,6 +3890,28 @@
     }
    ],
    "u": "/fr/producto/digimon-caja-de-sobres-ex-11-dawn-of-liberator/"
+  },
+  {
+   "id": "Digimon|Caja de sobres|ex 12 digital world shambala|?",
+   "juego": "Digimon",
+   "tipo": "Caja de sobres",
+   "coleccion": "EX-12 Digital World Shambala",
+   "idioma": "",
+   "nombre": "Digimon | Caja 24 Sobres EX-12 Digital World Shambala",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Captura_de_pantalla_2026-11-11_003657.png?v=1796247125",
+   "sobres": 24,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 99.9,
+     "envio": 11.95,
+     "total": 111.85,
+     "url": "https://www.pokemillon.com/products/digimon-caja-24-sobres-ex-12-digital-world-shambala?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/fr/producto/digimon-caja-de-sobres-ex-12-digital-world-shambala/"
   },
   {
    "id": "Yu-Gi-Oh!|Sobre|dimension force deutsch gunstig online|DE",
@@ -5093,50 +4002,6 @@
    "u": "/fr/producto/lorcana-caja-de-sobres-especial-tio-gilito/"
   },
   {
-   "id": "Lorcana|Baraja|aufstieg der flutgestalten starter deck amethyst und stahl deutsch gunstig|DE",
-   "juego": "Lorcana",
-   "tipo": "Baraja",
-   "coleccion": "Aufstieg der Flutgestalten - Starter Deck Amethyst und Stahl (Deutsch) günstig",
-   "idioma": "DE",
-   "nombre": "Disney Lorcana: Aufstieg der Flutgestalten - Starter Deck Amethyst und Stahl (Deutsch) günstig",
-   "img": "https://www.gate-to-the-games.de/media/image/product/119772/lg/ravensburger-disney-lorcana-aufstieg-der-flutgestalten-starter-deck-amethyst-und-stahl-deutsch.jpg",
-   "sobres": null,
-   "ofertas": [
-    {
-     "tienda": "gatetogames",
-     "precio": 19.99,
-     "envio": 5.89,
-     "total": 25.88,
-     "url": "https://www.gate-to-the-games.de/Ravensburger-Disney-Lorcana-Aufstieg-der-Flutgestalten-Starter-Deck-Amethyst-und-Stahl-Deutsch",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/lorcana-baraja-aufstieg-der-flutgestalten-starter-deck-amethyst-und-stahl-deutsc/"
-  },
-  {
-   "id": "Lorcana|Baraja|aufstieg der flutgestalten starter deck bernstein und saphir deutsch gunstig|DE",
-   "juego": "Lorcana",
-   "tipo": "Baraja",
-   "coleccion": "Aufstieg der Flutgestalten - Starter Deck Bernstein und Saphir (Deutsch) günstig",
-   "idioma": "DE",
-   "nombre": "Disney Lorcana: Aufstieg der Flutgestalten - Starter Deck Bernstein und Saphir (Deutsch) günstig",
-   "img": "https://www.gate-to-the-games.de/media/image/product/119773/lg/ravensburger-disney-lorcana-aufstieg-der-flutgestalten-starter-deck-bernstein-und-saphir-deutsch.jpg",
-   "sobres": null,
-   "ofertas": [
-    {
-     "tienda": "gatetogames",
-     "precio": 19.99,
-     "envio": 5.89,
-     "total": 25.88,
-     "url": "https://www.gate-to-the-games.de/Ravensburger-Disney-Lorcana-Aufstieg-der-Flutgestalten-Starter-Deck-Bernstein-und-Saphir-Deutsch",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/lorcana-baraja-aufstieg-der-flutgestalten-starter-deck-bernstein-und-saphir-deut/"
-  },
-  {
    "id": "Lorcana|Baraja|das erste kapitel starter deck bernstein und amethyst englisch gunstig|EN",
    "juego": "Lorcana",
    "tipo": "Baraja",
@@ -5179,50 +4044,6 @@
     }
    ],
    "u": "/fr/producto/lorcana-baraja-das-erste-kapitel-starter-deck-saphir-und-stahl-englisch-gunstig/"
-  },
-  {
-   "id": "Lorcana|Baraja|rise of the floodborn starter deck amber and sapphire englisch gunstig|EN",
-   "juego": "Lorcana",
-   "tipo": "Baraja",
-   "coleccion": "Rise of the Floodborn - Starter Deck Amber and Sapphire (Englisch) günstig",
-   "idioma": "EN",
-   "nombre": "Disney Lorcana: Rise of the Floodborn - Starter Deck Amber and Sapphire (Englisch) günstig",
-   "img": "https://www.gate-to-the-games.de/media/image/product/119767/lg/ravensburger-disney-lorcana-rise-of-the-floodborn-starter-deck-amber-and-sapphire-englisch.jpg",
-   "sobres": null,
-   "ofertas": [
-    {
-     "tienda": "gatetogames",
-     "precio": 10.9,
-     "envio": 5.89,
-     "total": 16.79,
-     "url": "https://www.gate-to-the-games.de/Ravensburger-Disney-Lorcana-Rise-of-the-Floodborn-Starter-Deck-Amber-and-Sapphire-Englisch",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/lorcana-baraja-rise-of-the-floodborn-starter-deck-amber-and-sapphire-englisch-gu/"
-  },
-  {
-   "id": "Lorcana|Baraja|rise of the floodborn starter deck amethyst and steel englisch gunstig|EN",
-   "juego": "Lorcana",
-   "tipo": "Baraja",
-   "coleccion": "Rise of the Floodborn - Starter Deck Amethyst and Steel (Englisch) günstig",
-   "idioma": "EN",
-   "nombre": "Disney Lorcana: Rise of the Floodborn - Starter Deck Amethyst and Steel (Englisch) günstig",
-   "img": "https://www.gate-to-the-games.de/media/image/product/119768/lg/ravensburger-disney-lorcana-rise-of-the-floodborn-starter-deck-amethyst-and-steel-englisch.jpg",
-   "sobres": null,
-   "ofertas": [
-    {
-     "tienda": "gatetogames",
-     "precio": 9.99,
-     "envio": 5.89,
-     "total": 15.88,
-     "url": "https://www.gate-to-the-games.de/Ravensburger-Disney-Lorcana-Rise-of-the-Floodborn-Starter-Deck-Amethyst-and-Steel-Englisch",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/lorcana-baraja-rise-of-the-floodborn-starter-deck-amethyst-and-steel-englisch-gu/"
   },
   {
    "id": "Lorcana|Caja de sobres|the first chapter 1tfc 2025|JP",
@@ -5404,28 +4225,6 @@
    "u": "/fr/producto/dragon-ball-caja-de-sobres-b-28-prismatic-clash/"
   },
   {
-   "id": "Yu-Gi-Oh!|Caja de sobres|dragons of legend 2 box englisch kaufen|EN",
-   "juego": "Yu-Gi-Oh!",
-   "tipo": "Caja de sobres",
-   "coleccion": "Dragons of Legend 2 Box englisch kaufen",
-   "idioma": "EN",
-   "nombre": "Dragons of Legend 2 Booster Display Box englisch kaufen Yugioh",
-   "img": "https://www.gate-to-the-games.de/media/image/product/119282/lg/yu-gi-oh-karten-yugioh-displays-dragons-of-legend-2-display-box-englischhtml.png",
-   "sobres": 36,
-   "ofertas": [
-    {
-     "tienda": "gatetogames",
-     "precio": 349.99,
-     "envio": 14.9,
-     "total": 364.89,
-     "url": "https://www.gate-to-the-games.de/Yu-Gi-Oh-Karten/Yugioh-Displays/Dragons-of-Legend-2-Display-Box-englischhtml",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/yu-gi-oh-caja-de-sobres-dragons-of-legend-2-box-englisch-kaufen-en/"
-  },
-  {
    "id": "Yu-Gi-Oh!|Sobre|duel overload auf deutsch gunstig bestellen bei gttg|DE",
    "juego": "Yu-Gi-Oh!",
    "tipo": "Sobre",
@@ -5514,28 +4313,6 @@
    "u": "/fr/producto/yu-gi-oh-sobre-duelist-nexus-englisch-gunstig-online-en/"
   },
   {
-   "id": "Yu-Gi-Oh!|Sobre|duelist nexus tuckbox deutsch gunstig online|DE",
-   "juego": "Yu-Gi-Oh!",
-   "tipo": "Sobre",
-   "coleccion": "Duelist Nexus Tuckbox - deutsch günstig online",
-   "idioma": "DE",
-   "nombre": "Duelist Nexus Booster Tuckbox - deutsch Yugioh günstig online",
-   "img": "https://www.gate-to-the-games.de/media/image/product/117773/lg/yugioh-karten-duelist-nexus-booster-tuckbox-deutsch.jpg",
-   "sobres": 1,
-   "ofertas": [
-    {
-     "tienda": "gatetogames",
-     "precio": 8.49,
-     "envio": 2.89,
-     "total": 11.38,
-     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Duelist-Nexus-Booster-Tuckbox-deutsch",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/yu-gi-oh-sobre-duelist-nexus-tuckbox-deutsch-gunstig-online-de/"
-  },
-  {
    "id": "Yu-Gi-Oh!|Caja de sobres|duelist nexus englisch gunstig online|EN",
    "juego": "Yu-Gi-Oh!",
    "tipo": "Caja de sobres",
@@ -5600,50 +4377,6 @@
     }
    ],
    "u": "/fr/producto/yu-gi-oh-caja-de-sobres-duelist-rivals-of-the-pharaoh-box/"
-  },
-  {
-   "id": "Yu-Gi-Oh!|Colección|effektverschleierin v 1 ra01 de003 v 1 25th anniversary rarity collection|?",
-   "juego": "Yu-Gi-Oh!",
-   "tipo": "Colección",
-   "coleccion": "Effektverschleierin V.1 RA01-DE003 V.1 25th Anniversary Rarity Collection !",
-   "idioma": "",
-   "nombre": "Effektverschleierin V.1 RA01-DE003 V.1 25th Anniversary Rarity Collection Yu-Gi-Oh!",
-   "img": "https://www.gate-to-the-games.de/media/image/product/121828/lg/effektverschleierin-v1-ra01-de003-v1-25th-anniversary-rarity-collection-yugioh-karte_1.jpg",
-   "sobres": null,
-   "ofertas": [
-    {
-     "tienda": "gatetogames",
-     "precio": 3.09,
-     "envio": 14.9,
-     "total": 17.99,
-     "url": "https://www.gate-to-the-games.de/Effektverschleierin-V1-RA01-DE003-V1-25th-Anniversary-Rarity-Collection-Yugioh-Karte_1",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/yu-gi-oh-coleccion-effektverschleierin-v-1-ra01-de003-v-1-25th-anniversary-rarit/"
-  },
-  {
-   "id": "Yu-Gi-Oh!|Colección|effektverschleierin v 2 ra01 de003 v 2 25th anniversary rarity collection|?",
-   "juego": "Yu-Gi-Oh!",
-   "tipo": "Colección",
-   "coleccion": "Effektverschleierin V.2 RA01-DE003 V.2 25th Anniversary Rarity Collection !",
-   "idioma": "",
-   "nombre": "Effektverschleierin V.2 RA01-DE003 V.2 25th Anniversary Rarity Collection Yu-Gi-Oh!",
-   "img": "https://www.gate-to-the-games.de/media/image/product/121829/lg/effektverschleierin-v2-ra01-de003-v2-25th-anniversary-rarity-collection-yugioh-karte_1.jpg",
-   "sobres": null,
-   "ofertas": [
-    {
-     "tienda": "gatetogames",
-     "precio": 2.49,
-     "envio": 14.9,
-     "total": 17.39,
-     "url": "https://www.gate-to-the-games.de/Effektverschleierin-V2-RA01-DE003-V2-25th-Anniversary-Rarity-Collection-Yugioh-Karte_1",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/yu-gi-oh-coleccion-effektverschleierin-v-2-ra01-de003-v-2-25th-anniversary-rarit/"
   },
   {
    "id": "Yu-Gi-Oh!|Caja de sobres|eternity code box deutsch gunstig kaufen|DE",
@@ -6350,28 +5083,6 @@
    "u": "/fr/producto/yu-gi-oh-sobre-legendary-duelists-magical-hero-deutsch-de/"
   },
   {
-   "id": "Yu-Gi-Oh!|Sobre|legendary duelists magical hero englisch|EN",
-   "juego": "Yu-Gi-Oh!",
-   "tipo": "Sobre",
-   "coleccion": "Legendary Duelists Magical Hero englisch",
-   "idioma": "EN",
-   "nombre": "Legendary Duelists Magical Hero Booster Yugioh englisch",
-   "img": "https://www.gate-to-the-games.de/media/image/product/117964/lg/yu-gi-oh-karten-yugioh-booster-legendary-duelists-magical-hero-booster-englischhtml.jpg",
-   "sobres": 1,
-   "ofertas": [
-    {
-     "tienda": "gatetogames",
-     "precio": 3.9,
-     "envio": 2.89,
-     "total": 6.79,
-     "url": "https://www.gate-to-the-games.de/Yu-Gi-Oh-Karten/Yugioh-Booster/Legendary-Duelists-Magical-Hero-Booster-englischhtml",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/yu-gi-oh-sobre-legendary-duelists-magical-hero-englisch-en/"
-  },
-  {
    "id": "Yu-Gi-Oh!|Caja de sobres|legendary duelists magical hero deutsch|DE",
    "juego": "Yu-Gi-Oh!",
    "tipo": "Caja de sobres",
@@ -6392,28 +5103,6 @@
     }
    ],
    "u": "/fr/producto/yu-gi-oh-caja-de-sobres-legendary-duelists-magical-hero-deutsch-de/"
-  },
-  {
-   "id": "Yu-Gi-Oh!|Sobre|legendary duelists rage of ra deutsch gunstig|DE",
-   "juego": "Yu-Gi-Oh!",
-   "tipo": "Sobre",
-   "coleccion": "Legendary Duelists Rage of Ra deutsch günstig",
-   "idioma": "DE",
-   "nombre": "Legendary Duelists Rage of Ra Booster Yugioh deutsch günstig",
-   "img": "https://www.gate-to-the-games.de/media/image/product/119710/lg/yu-gi-oh-karten-yugioh-booster-legendary-duelists-rage-of-ra-boosterahtml.jpg",
-   "sobres": 1,
-   "ofertas": [
-    {
-     "tienda": "gatetogames",
-     "precio": 3.99,
-     "envio": 2.89,
-     "total": 6.88,
-     "url": "https://www.gate-to-the-games.de/Yu-Gi-Oh-Karten/Yugioh-Booster/Legendary-Duelists-Rage-of-Ra-Boosterahtml",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/yu-gi-oh-sobre-legendary-duelists-rage-of-ra-deutsch-gunstig-de/"
   },
   {
    "id": "Yu-Gi-Oh!|Caja de sobres|legendary duelists white dragon abyss box|?",
@@ -6680,28 +5369,6 @@
    "u": "/fr/producto/yu-gi-oh-sobre-legendary-duelists-synchro-storm-englisch-en/"
   },
   {
-   "id": "Yu-Gi-Oh!|Caja de sobres|legendary duelists synchro storm gunstig|?",
-   "juego": "Yu-Gi-Oh!",
-   "tipo": "Caja de sobres",
-   "coleccion": "Legendary Duelists: Synchro Storm günstig",
-   "idioma": "",
-   "nombre": "Legendary Duelists: Synchro Storm Display Yugioh günstig",
-   "img": "https://www.gate-to-the-games.de/media/image/product/100087/lg/yugioh-karten-legendary-duelists-synchro-storm-display-box.jpg",
-   "sobres": 36,
-   "ofertas": [
-    {
-     "tienda": "gatetogames",
-     "precio": 39.9,
-     "envio": 14.9,
-     "total": 54.8,
-     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Legendary-Duelists-Synchro-Storm-Display-Box",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/yu-gi-oh-caja-de-sobres-legendary-duelists-synchro-storm-gunstig/"
-  },
-  {
    "id": "Yu-Gi-Oh!|Sobre|legendary duelists synchro strom 5 stuck deutsch|DE",
    "juego": "Yu-Gi-Oh!",
    "tipo": "Sobre",
@@ -6854,6 +5521,28 @@
     }
    ],
    "u": "/fr/producto/magic-baraja-magic-marvel-super-heroes-wakanda-forever-commander-deck-magic-the/"
+  },
+  {
+   "id": "Magic|Caja de sobres|marvel super heroes|EN",
+   "juego": "Magic",
+   "tipo": "Caja de sobres",
+   "coleccion": "Marvel Super Heroes",
+   "idioma": "EN",
+   "nombre": "Magic The Gathering - Marvel Super Heroes - Caja 30 sobres (Inglés)",
+   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE4MjU0fGltYWdlL2pwZWd8YURBeUwyaGtPUzh5T1RZeU1EYzRORFk1TXpJM09BfDQ0OWY1OWE0NGJhMmVlOWZjOGNlYmU5YzFkMTMxNmRhYTQ5NGNjMTQyM2UwOTkzZWM0Nzg5YzFhYzc2ZjJhMWI",
+   "sobres": 30,
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 251.86,
+     "envio": 0.0,
+     "total": 251.86,
+     "url": "https://www.ebay.fr/itm/900150314843?_skw=Magic+the+Gathering+Marvel+Super+Heroes+booster++box&hash=itemd19523c75b%3Ag%3AXv4AAeSw6WRrFU3D&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "Magic The Gathering Marvel Super Heroes Play Booster Display 30 EN"
+    }
+   ],
+   "u": "/fr/producto/magic-caja-de-sobres-marvel-super-heroes-en/"
   },
   {
    "id": "Magic|Bundle|star trek gift and special beam me up|?",
@@ -7142,70 +5831,44 @@
    "u": "/fr/producto/yu-gi-oh-caja-de-sobres-maze-of-memories-englisch-gunstig-online-en/"
   },
   {
-   "id": "Yu-Gi-Oh!|Sobre|maze of millennia special deutsch gunstig|DE",
-   "juego": "Yu-Gi-Oh!",
-   "tipo": "Sobre",
-   "coleccion": "Maze of Millennia Special - deutsch günstig",
-   "idioma": "DE",
-   "nombre": "Maze of Millennia Special Booster - deutsch Yugioh günstig",
-   "img": "https://www.gate-to-the-games.de/media/image/product/120813/lg/yugioh-karten-maze-of-millennia-special-booster-deutsch.png",
-   "sobres": 1,
-   "ofertas": [
-    {
-     "tienda": "gatetogames",
-     "precio": 3.99,
-     "envio": 2.89,
-     "total": 6.88,
-     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Maze-of-Millennia-Special-Booster-deutsch",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/yu-gi-oh-sobre-maze-of-millennia-special-deutsch-gunstig-de/"
-  },
-  {
-   "id": "Yu-Gi-Oh!|Sobre|maze of millennia special englisch|EN",
-   "juego": "Yu-Gi-Oh!",
-   "tipo": "Sobre",
-   "coleccion": "Maze of Millennia Special - englisch",
+   "id": "Magic|Baraja|fallout|EN",
+   "juego": "Magic",
+   "tipo": "Baraja",
+   "coleccion": "Fallout",
    "idioma": "EN",
-   "nombre": "Maze of Millennia Special Booster - englisch Yugioh",
-   "img": "https://www.gate-to-the-games.de/media/image/product/120816/lg/yugioh-karten-maze-of-millennia-special-booster-englisch.png",
-   "sobres": 1,
+   "nombre": "Mazo de Commander Fallout Magic the Gathering TCG (EN)",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/282279-specific_photo1.jpg?20261030141143",
+   "sobres": null,
    "ofertas": [
     {
-     "tienda": "gatetogames",
-     "precio": 2.89,
-     "envio": 2.89,
-     "total": 5.78,
-     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Maze-of-Millennia-Special-Booster-englisch",
+     "tienda": "ebay",
+     "precio": 90.0,
+     "envio": 5.0,
+     "total": 95.0,
+     "url": "https://www.ebay.fr/itm/860255220503?_skw=Magic+the+Gathering+Fallout+deck&hash=itemc84b34f317%3Ag%3AMucAAeSwDl9rKjdh&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
      "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/yu-gi-oh-sobre-maze-of-millennia-special-englisch-en/"
-  },
-  {
-   "id": "Yu-Gi-Oh!|Caja de sobres|maze of millennia special englisch|EN",
-   "juego": "Yu-Gi-Oh!",
-   "tipo": "Caja de sobres",
-   "coleccion": "Maze of Millennia Special englisch",
-   "idioma": "EN",
-   "nombre": "Maze of Millennia Special Booster Display englisch Yugioh",
-   "img": "https://www.gate-to-the-games.de/media/image/product/120815/lg/yugioh-karten-maze-of-millennia-special-booster-display-englisch.png",
-   "sobres": 36,
-   "ofertas": [
+     "titulo": "#001 - Deck Commander Fallout Hail, Caesar [ENG] Magic The Gathering"
+    },
     {
-     "tienda": "gatetogames",
-     "precio": 69.9,
-     "envio": 14.9,
-     "total": 84.8,
-     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Maze-of-Millennia-Special-Booster-Display-englisch",
+     "tienda": "ebay",
+     "precio": 90.0,
+     "envio": 5.0,
+     "total": 95.0,
+     "url": "https://www.ebay.fr/itm/860255222304?_skw=Magic+the+Gathering+Fallout+deck&hash=itemc84b34fa20%3Ag%3AMNQAAeSwtg5rKjgn&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
      "stock": true,
-     "titulo": null
+     "titulo": "#001 - Deck Commander Fallout Science ! [ENG] Magic The Gathering"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 90.0,
+     "envio": 5.0,
+     "total": 95.0,
+     "url": "https://www.ebay.fr/itm/860255225897?_skw=Magic+the+Gathering+Fallout+deck&hash=itemc84b350829%3Ag%3AFooAAeSwDNBrKjjI&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "#001 - Deck Commander Fallout Scrappy Survivors [ENG] Magic The Gathering"
     }
    ],
-   "u": "/fr/producto/yu-gi-oh-caja-de-sobres-maze-of-millennia-special-englisch-en/"
+   "u": "/fr/producto/magic-baraja-fallout-en/"
   },
   {
    "id": "Yu-Gi-Oh!|Lata|mega tin 2016 kaiba obelisk raritat englisch|EN",
@@ -7448,28 +6111,6 @@
     }
    ],
    "u": "/fr/producto/yu-gi-oh-caja-de-sobres-metal-raiders-25th-anniversary-englisch-en/"
-  },
-  {
-   "id": "Yu-Gi-Oh!|Colección|marchenschweif mond v 3 ra01 de009 v 3 25th anniversary rarity collection|?",
-   "juego": "Yu-Gi-Oh!",
-   "tipo": "Colección",
-   "coleccion": "Märchenschweif - Mond V.3 RA01-DE009 V.3 25th Anniversary Rarity Collection !",
-   "idioma": "",
-   "nombre": "Märchenschweif - Mond V.3 RA01-DE009 V.3 25th Anniversary Rarity Collection Yu-Gi-Oh!",
-   "img": "https://www.gate-to-the-games.de/media/image/product/121872/lg/maerchenschweif-mond-v3-ra01-de009-v3-25th-anniversary-rarity-collection-yugioh-karte_1.jpg",
-   "sobres": null,
-   "ofertas": [
-    {
-     "tienda": "gatetogames",
-     "precio": 0.99,
-     "envio": 14.9,
-     "total": 15.89,
-     "url": "https://www.gate-to-the-games.de/Maerchenschweif-Mond-V3-RA01-DE009-V3-25th-Anniversary-Rarity-Collection-Yugioh-Karte_1",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/yu-gi-oh-coleccion-marchenschweif-mond-v-3-ra01-de009-v-3-25th-anniversary-rarit/"
   },
   {
    "id": "Magic|Caja de sobres|nauctis el reino sumergido juego magic the gathering|?",
@@ -7846,6 +6487,50 @@
    "u": "/fr/producto/one-piece-caja-de-sobres-eb03/"
   },
   {
+   "id": "One Piece|Caja de sobres|op13|?",
+   "juego": "One Piece",
+   "tipo": "Caja de sobres",
+   "coleccion": "OP13 Carrying On His Will OP-13",
+   "idioma": "",
+   "nombre": "One Piece Caja 24 Sobres OP13 Carrying On His Will OP-13",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/OP-13_Mejor_Carta_Pokemillon.png?v=1798390772",
+   "sobres": 24,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 399.9,
+     "envio": 11.95,
+     "total": 411.85,
+     "url": "https://www.pokemillon.com/products/one-piece-caja-24-op-13?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/fr/producto/one-piece-caja-de-sobres-op13/"
+  },
+  {
+   "id": "One Piece|Caja de sobres|op14|?",
+   "juego": "One Piece",
+   "tipo": "Caja de sobres",
+   "coleccion": "OP14 The Azure Sea's Seven EB04",
+   "idioma": "",
+   "nombre": "One Piece Caja 24 Sobres OP14 The Azure Sea's Seven EB04",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/OP-14_Mejor_Carta_Pokemillon.png?v=1771337446",
+   "sobres": 24,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 229.99,
+     "envio": 11.95,
+     "total": 241.94,
+     "url": "https://www.pokemillon.com/products/caja-op-14-the-azure-sea-seven?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/fr/producto/one-piece-caja-de-sobres-op14/"
+  },
+  {
    "id": "One Piece|Caja de sobres|op15|?",
    "juego": "One Piece",
    "tipo": "Caja de sobres",
@@ -7954,6 +6639,28 @@
     }
    ],
    "u": "/fr/producto/one-piece-coleccion-eb03/"
+  },
+  {
+   "id": "One Piece|Sobre|op13|?",
+   "juego": "One Piece",
+   "tipo": "Sobre",
+   "coleccion": "OP13 Carrying On His Will",
+   "idioma": "",
+   "nombre": "One Piece Sobre OP13 Carrying On His Will",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/51jRJAPOQqL._AC_UF894_1000_QL80.jpg?v=1797892096",
+   "sobres": 1,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 16.99,
+     "envio": 11.95,
+     "total": 28.94,
+     "url": "https://www.pokemillon.com/products/one-piece-sobre-op13?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/fr/producto/one-piece-sobre-op13/"
   },
   {
    "id": "One Piece|Colección|prb02 premium|?",
@@ -8287,6 +6994,28 @@
    "u": "/fr/producto/yu-gi-oh-caja-de-sobres-photon-hypernova-englisch-gunstig-online-en/"
   },
   {
+   "id": "Magic|Caja de sobres|play reality fracture magic the gathering|EN",
+   "juego": "Magic",
+   "tipo": "Caja de sobres",
+   "coleccion": "Play Reality Fracture Magic: The Gathering",
+   "idioma": "EN",
+   "nombre": "Play Booster Box — Inglés — Reality Fracture — Magic: The Gathering",
+   "img": "https://www.tcgacademy.es/f/products/play-booster-box-ingles-reality-fracture.jpg",
+   "sobres": 36,
+   "ofertas": [
+    {
+     "tienda": "tcgacademy",
+     "precio": 134.95,
+     "envio": 16.95,
+     "total": 151.9,
+     "url": "https://www.tcgacademy.es/magic-the-gathering/booster-box/play-booster-box-reality-fracture-ingles",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/fr/producto/magic-caja-de-sobres-play-reality-fracture-magic-the-gathering-en/"
+  },
+  {
    "id": "Yu-Gi-Oh!|Sobre|power of the elements englisch gunstig|EN",
    "juego": "Yu-Gi-Oh!",
    "tipo": "Sobre",
@@ -8441,28 +7170,6 @@
    "u": "/fr/producto/yu-gi-oh-sobre-rising-rampage-deutsch-gunstig-online-de/"
   },
   {
-   "id": "Yu-Gi-Oh!|Sobre|rising rampage englisch gunstig online|EN",
-   "juego": "Yu-Gi-Oh!",
-   "tipo": "Sobre",
-   "coleccion": "Rising Rampage englisch günstig online",
-   "idioma": "EN",
-   "nombre": "Rising Rampage Booster Pack Yugioh englisch günstig online",
-   "img": "https://www.gate-to-the-games.de/media/image/product/119713/lg/yu-gi-oh-karten-yugioh-booster-rising-rampage-booster-pack-englischhtml.png",
-   "sobres": 1,
-   "ofertas": [
-    {
-     "tienda": "gatetogames",
-     "precio": 4.49,
-     "envio": 2.89,
-     "total": 7.38,
-     "url": "https://www.gate-to-the-games.de/Yu-Gi-Oh-Karten/Yugioh-Booster/Rising-Rampage-Booster-Pack-Englischhtml",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/yu-gi-oh-sobre-rising-rampage-englisch-gunstig-online-en/"
-  },
-  {
    "id": "Yu-Gi-Oh!|Caja de sobres|rising rampage englisch gunstig online|EN",
    "juego": "Yu-Gi-Oh!",
    "tipo": "Caja de sobres",
@@ -8593,28 +7300,6 @@
     }
    ],
    "u": "/fr/producto/one-piece-baraja-st09-en/"
-  },
-  {
-   "id": "Yu-Gi-Oh!|Colección|schwarzflugel simoon der toxinwind v 1 ra01 de012 v 1 25th anniversary rarity collection|?",
-   "juego": "Yu-Gi-Oh!",
-   "tipo": "Colección",
-   "coleccion": "Schwarzflügel - Simoon der Toxinwind V.1 RA01-DE012 V.1 25th Anniversary Rarity Collection !",
-   "idioma": "",
-   "nombre": "Schwarzflügel - Simoon der Toxinwind V.1 RA01-DE012 V.1 25th Anniversary Rarity Collection Yu-Gi-Oh!",
-   "img": "https://www.gate-to-the-games.de/media/image/product/121891/lg/schwarzfluegel-simoon-der-toxinwind-v1-ra01-de012-v1-25th-anniversary-rarity-collection-yugioh-karte_1.jpg",
-   "sobres": null,
-   "ofertas": [
-    {
-     "tienda": "gatetogames",
-     "precio": 0.49,
-     "envio": 14.9,
-     "total": 15.39,
-     "url": "https://www.gate-to-the-games.de/Schwarzfluegel-Simoon-der-Toxinwind-V1-RA01-DE012-V1-25th-Anniversary-Rarity-Collection-Yugioh-Karte_1",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/yu-gi-oh-coleccion-schwarzflugel-simoon-der-toxinwind-v-1-ra01-de012-v-1-25th-an/"
   },
   {
    "id": "Yu-Gi-Oh!|Sobre|secret slayers deutsch gunstig online|DE",
@@ -8991,28 +7676,6 @@
    "u": "/fr/producto/dragon-ball-baraja-starter-deck-zenkai-series-sd20/"
   },
   {
-   "id": "Dragon Ball|Baraja|starter deck zenkai series set 05 sd23 englisch|EN",
-   "juego": "Dragon Ball",
-   "tipo": "Baraja",
-   "coleccion": "Starter Deck - Zenkai Series Set 05 SD23 (englisch",
-   "idioma": "EN",
-   "nombre": "Starter Deck - Zenkai Series Set 05 SD23 (englisch) Dragon Ball Super",
-   "img": "https://www.gate-to-the-games.de/media/image/product/117670/lg/dragon-ball-super-starter-deck-zenkai-series-set-05-sd23-englisch.png",
-   "sobres": null,
-   "ofertas": [
-    {
-     "tienda": "gatetogames",
-     "precio": 15.9,
-     "envio": 5.89,
-     "total": 21.79,
-     "url": "https://www.gate-to-the-games.de/Dragon-Ball-Super-Starter-Deck-Zenkai-Series-Set-05-SD23-englisch",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/dragon-ball-baraja-starter-deck-zenkai-series-set-05-sd23-englisch-en/"
-  },
-  {
    "id": "Yu-Gi-Oh!|Baraja|starter deck kaiba reloaded englische ausgabe|EN",
    "juego": "Yu-Gi-Oh!",
    "tipo": "Baraja",
@@ -9385,28 +8048,6 @@
     }
    ],
    "u": "/fr/producto/yu-gi-oh-baraja-structure-deck-powercode-link-deutsch-neu-gunstig-de/"
-  },
-  {
-   "id": "Yu-Gi-Oh!|Baraja|structure deck revamped fire kings deutsch|DE",
-   "juego": "Yu-Gi-Oh!",
-   "tipo": "Baraja",
-   "coleccion": "Structure Deck Revamped: Fire Kings - deutsch",
-   "idioma": "DE",
-   "nombre": "Structure Deck Revamped: Fire Kings - deutsch Yugioh",
-   "img": "https://www.gate-to-the-games.de/media/image/product/120612/lg/yugioh-karten-structure-deck-revamped-fire-kings-deutsch.png",
-   "sobres": null,
-   "ofertas": [
-    {
-     "tienda": "gatetogames",
-     "precio": 7.9,
-     "envio": 5.89,
-     "total": 13.79,
-     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Structure-Deck-Revamped-Fire-Kings-deutsch",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/yu-gi-oh-baraja-structure-deck-revamped-fire-kings-deutsch-de/"
   },
   {
    "id": "Yu-Gi-Oh!|Baraja|structure deck rokket revolt gunstig|?",
@@ -9981,28 +8622,6 @@
    "u": "/fr/producto/yu-gi-oh-caja-de-sobres-trials-of-the-kingdom-box-deutsch-kaufen-de/"
   },
   {
-   "id": "One Piece|Baraja|st10|EN",
-   "juego": "One Piece",
-   "tipo": "Baraja",
-   "coleccion": "ULTIMATE DECK - The Three Captains ST- (englisch",
-   "idioma": "EN",
-   "nombre": "ULTIMATE DECK - The Three Captains ST-10 (englisch) One Piece",
-   "img": "https://www.gate-to-the-games.de/media/image/product/117941/lg/one-piece-card-game-ultimate-deck-the-three-captains-st-10-englisch.png",
-   "sobres": null,
-   "ofertas": [
-    {
-     "tienda": "gatetogames",
-     "precio": 89.9,
-     "envio": 5.89,
-     "total": 95.79,
-     "url": "https://www.gate-to-the-games.de/One-Piece-Card-Game-ULTIMATE-DECK-The-Three-Captains-ST-10-englisch",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/one-piece-baraja-st10-en/"
-  },
-  {
    "id": "Dragon Ball|Baraja|ultimate deck 2022 be20 gunstig|EN",
    "juego": "Dragon Ball",
    "tipo": "Baraja",
@@ -10045,116 +8664,6 @@
     }
    ],
    "u": "/fr/producto/dragon-ball-sobre-unison-warrior-series-set-2-vermilion-bloodline-b11-gunstig/"
-  },
-  {
-   "id": "Yu-Gi-Oh!|Sobre|valiant smasher 5 stuck deutsch gunstig|DE",
-   "juego": "Yu-Gi-Oh!",
-   "tipo": "Sobre",
-   "coleccion": "Valiant Smasher (5 Stück) - deutsch günstig",
-   "idioma": "DE",
-   "nombre": "Valiant Smasher Booster (5 Stück) - deutsch Yugioh günstig",
-   "img": "https://www.gate-to-the-games.de/media/image/product/118822/lg/yugioh-karten-valiant-smasher-booster-5-stueck-deutsch.png",
-   "sobres": 1,
-   "ofertas": [
-    {
-     "tienda": "gatetogames",
-     "precio": 13.99,
-     "envio": 2.89,
-     "total": 16.88,
-     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Valiant-Smasher-Booster-5-Stueck-deutsch",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/yu-gi-oh-sobre-valiant-smasher-5-stuck-deutsch-gunstig-de/"
-  },
-  {
-   "id": "Yu-Gi-Oh!|Sobre|valiant smasher deutsch gunstig online|DE",
-   "juego": "Yu-Gi-Oh!",
-   "tipo": "Sobre",
-   "coleccion": "Valiant Smasher - deutsch günstig online",
-   "idioma": "DE",
-   "nombre": "Valiant Smasher Booster - deutsch Yugioh günstig online",
-   "img": "https://www.gate-to-the-games.de/media/image/product/118821/lg/yugioh-karten-valiant-smasher-booster-deutsch.png",
-   "sobres": 1,
-   "ofertas": [
-    {
-     "tienda": "gatetogames",
-     "precio": 2.89,
-     "envio": 2.89,
-     "total": 5.78,
-     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Valiant-Smasher-Booster-deutsch",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/yu-gi-oh-sobre-valiant-smasher-deutsch-gunstig-online-de/"
-  },
-  {
-   "id": "Yu-Gi-Oh!|Sobre|valiant smasher englisch gunstig online|EN",
-   "juego": "Yu-Gi-Oh!",
-   "tipo": "Sobre",
-   "coleccion": "Valiant Smasher - englisch günstig online",
-   "idioma": "EN",
-   "nombre": "Valiant Smasher Booster - englisch Yugioh günstig online",
-   "img": "https://www.gate-to-the-games.de/media/image/product/118824/lg/yugioh-karten-valiant-smasher-booster-englisch.jpg",
-   "sobres": 1,
-   "ofertas": [
-    {
-     "tienda": "gatetogames",
-     "precio": 2.89,
-     "envio": 2.89,
-     "total": 5.78,
-     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Valiant-Smasher-Booster-englisch",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/yu-gi-oh-sobre-valiant-smasher-englisch-gunstig-online-en/"
-  },
-  {
-   "id": "Yu-Gi-Oh!|Caja de sobres|valiant smasher englisch gunstig online|EN",
-   "juego": "Yu-Gi-Oh!",
-   "tipo": "Caja de sobres",
-   "coleccion": "Valiant Smasher - englisch günstig online",
-   "idioma": "EN",
-   "nombre": "Valiant Smasher Display - englisch Yugioh günstig online",
-   "img": "https://www.gate-to-the-games.de/media/image/product/118823/lg/yugioh-karten-valiant-smasher-display-englisch.jpg",
-   "sobres": 36,
-   "ofertas": [
-    {
-     "tienda": "gatetogames",
-     "precio": 49.9,
-     "envio": 14.9,
-     "total": 64.8,
-     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Valiant-Smasher-Display-englisch",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/yu-gi-oh-caja-de-sobres-valiant-smasher-englisch-gunstig-online-en/"
-  },
-  {
-   "id": "Yu-Gi-Oh!|Caja de sobres|valiant smashers deutsch gunstig online|DE",
-   "juego": "Yu-Gi-Oh!",
-   "tipo": "Caja de sobres",
-   "coleccion": "Valiant Smashers - deutsch günstig online",
-   "idioma": "DE",
-   "nombre": "Valiant Smashers Display - deutsch Yugioh günstig online",
-   "img": "https://www.gate-to-the-games.de/media/image/product/118820/lg/yugioh-karten-valiant-smashers-display-deutsch.png",
-   "sobres": 36,
-   "ofertas": [
-    {
-     "tienda": "gatetogames",
-     "precio": 49.9,
-     "envio": 14.9,
-     "total": 64.8,
-     "url": "https://www.gate-to-the-games.de/Yugioh-Karten-Valiant-Smashers-Display-deutsch",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/fr/producto/yu-gi-oh-caja-de-sobres-valiant-smashers-deutsch-gunstig-online-de/"
   },
   {
    "id": "Yu-Gi-Oh!|Sobre|wild survivors 5 stuck deutsch karten|DE",
@@ -10419,6 +8928,28 @@
     }
    ],
    "u": "/fr/producto/yu-gi-oh-caja-de-sobres-25th-anniversary-rarity-collection-ii/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|beyond the brave|?",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "! Beyond the Brave",
+   "idioma": "",
+   "nombre": "Yu-Gi-Oh! | Booster Box 24 Sobres Beyond the Brave",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-10-03010356.png?v=1791330491",
+   "sobres": 24,
+   "ofertas": [
+    {
+     "tienda": "pokemillon",
+     "precio": 56.9,
+     "envio": 11.95,
+     "total": 68.85,
+     "url": "https://www.pokemillon.com/products/yu-gi-oh-booster-box-24-sobres-beyond-the-brave?invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/fr/producto/yu-gi-oh-caja-de-sobres-beyond-the-brave/"
   },
   {
    "id": "Yu-Gi-Oh!|Caja de sobres|burst protocol|?",
@@ -10727,6 +9258,313 @@
     }
    ],
    "u": "/fr/producto/yu-gi-oh-baraja-structure-deck-agyptischer-gott-slifer/"
+  },
+  {
+   "id": "Pokémon|Bundle|2025|EN",
+   "juego": "Pokémon",
+   "tipo": "Bundle",
+   "coleccion": "2025",
+   "idioma": "EN",
+   "nombre": "Bundle 2025 Pokémon (EN)",
+   "img": "https://pillaocartas.com/img/m/5218e2b66c2b2c8e.webp",
+   "sobres": null,
+   "img_orig": "https://i.ebayimg.com/images/g/leYAAeSwotJrMcOG/s-l500.jpg",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 94.3,
+     "envio": 3.58,
+     "total": 97.88,
+     "url": "https://www.ebay.fr/itm/198773314200?_skw=Pok%C3%A9mon+2025+bundle&hash=item2e47d01298%3Ag%3AbswAAeSwgSpq6-w-&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "Pokémon JCC Prismatic Evolutions Booster Bundle 6 boosters Anglais 2025"
+    }
+   ],
+   "u": "/fr/producto/pokemon-bundle-2025-en/"
+  },
+  {
+   "id": "One Piece|Blíster|romance dawn op-01|EN",
+   "juego": "One Piece",
+   "tipo": "Blíster",
+   "coleccion": "Romance Dawn OP-01",
+   "idioma": "EN",
+   "nombre": "Blíster Romance Dawn OP-01 One Piece (EN)",
+   "img": "https://pillaocartas.com/img/m/c306b291c0c6452e.webp",
+   "sobres": null,
+   "img_orig": "https://i.ebayimg.com/images/g/9wIAAeSwwchrMuml/s-l500.jpg",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 110.0,
+     "envio": 2.78,
+     "total": 112.78,
+     "url": "https://www.ebay.fr/itm/407352753548?_skw=One+Piece+Romance+Dawn+OP-01+blister&hash=item5ed81dbd8c%3Ag%3AWvUAAeSwtZNq8u9O&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "One Piece OP-01 Romance Dawn Sleeved Booster / Blister Pack (ANGLAIS) - SCELLÉ"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 135.89,
+     "envio": 3.99,
+     "total": 139.88,
+     "url": "https://www.ebay.fr/itm/820060937091?_skw=One+Piece+Romance+Dawn+OP-01+blister&hash=itembeef70db83%3Ag%3AftQAAeSwicVqknLj&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "One Piece OP-01 Romance Dawn Sleeved Booster / Blister Pack (ANGLAIS) - SCELLÉ"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 156.7,
+     "envio": 2.78,
+     "total": 159.48,
+     "url": "https://www.ebay.fr/itm/407456503490?_skw=One+Piece+Romance+Dawn+OP-01+blister&hash=item5ede4cd6c2%3Ag%3AKY4AAeSwCbZqEd18&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "One Piece OP 01 Sleeved Blister Romance Dawn English Booster"
+    }
+   ],
+   "u": "/fr/producto/one-piece-blister-romance-dawn-op-01-en/"
+  },
+  {
+   "id": "Magic|Bundle|the hobbit magic: the gathering|EN",
+   "juego": "Magic",
+   "tipo": "Bundle",
+   "coleccion": "The Hobbit Magic: The Gathering",
+   "idioma": "EN",
+   "nombre": "Bundle The Hobbit Magic: The Gathering Magic (EN)",
+   "img": "https://pillaocartas.com/img/m/de2400198a59efbb.webp",
+   "sobres": null,
+   "img_orig": "https://www.tcgacademy.es/f/products/magic-the-gathering-the-hobbit-bundle-ingles.webp",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 77.66,
+     "envio": 5.9,
+     "total": 83.56,
+     "url": "https://www.ebay.fr/itm/860271367572?_skw=Magic+the+Gathering+The+Hobbit+Magic%3A+The+Gathering+bundle&hash=itemc84c2b5594%3Ag%3AEVAAAeSwQA5rMjpr&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "Magic the Gathering : MTG - Le Hobbit Bundle - EN"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 74.9,
+     "envio": 15.0,
+     "total": 89.9,
+     "url": "https://www.ebay.fr/itm/366906910015?_skw=Magic+the+Gathering+The+Hobbit+Magic%3A+The+Gathering+bundle&hash=item556d5b253f%3Ag%3A1roAAeSwQBhqUhiJ&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "Magic The Gathering MTG The Hobbit Bundle Anglais ENG Scellé"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 99.5,
+     "envio": 3.58,
+     "total": 103.08,
+     "url": "https://www.ebay.fr/itm/138005614316?_skw=Magic+the+Gathering+The+Hobbit+Magic%3A+The+Gathering+bundle&hash=item2021c68eec%3Ag%3An3wAAeSwE-5rHtEn&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "Magic: The Gathering The Hobbit Bundle gift, Collector Booster, 13+ Eng"
+    }
+   ],
+   "u": "/fr/producto/magic-bundle-the-hobbit-magic-the-gathering-en/"
+  },
+  {
+   "id": "Yu-Gi-Oh!|Caja de sobres|! alliance insight|EN",
+   "juego": "Yu-Gi-Oh!",
+   "tipo": "Caja de sobres",
+   "coleccion": "! Alliance Insight",
+   "idioma": "EN",
+   "nombre": "Caja de sobres ! Alliance Insight Yu-Gi-Oh! (EN)",
+   "img": "https://pillaocartas.com/img/m/fdf3f85cd6a8f5d9.webp",
+   "sobres": 36,
+   "img_orig": "https://i.ebayimg.com/images/g/gZ4AAeSwuzZqX6g-/s-l500.jpg",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 114.7,
+     "envio": 0.0,
+     "total": 114.7,
+     "url": "https://www.ebay.fr/itm/900150363433?_skw=Yu-Gi-Oh%21+%21+Alliance+Insight+booster++box&hash=itemd195248529%3Ai%3A900150363433&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "Yu-Gi-Oh! TCG Alliance Insight Booster Box da 24 Buste (ENG) Konami"
+    }
+   ],
+   "u": "/fr/producto/yu-gi-oh-caja-de-sobres-alliance-insight-en/"
+  },
+  {
+   "id": "One Piece|Caja de sobres|eb05 heroines edition vol 2|EN",
+   "juego": "One Piece",
+   "tipo": "Caja de sobres",
+   "coleccion": "EB05 Heroines Edition Vol 2",
+   "idioma": "EN",
+   "nombre": "Caja de sobres EB05 Heroines Edition Vol 2 One Piece (EN)",
+   "img": "https://pillaocartas.com/img/m/4f3c7dbe9e0109a3.webp",
+   "sobres": 36,
+   "img_orig": "https://i.ebayimg.com/images/g/2I4AAeSwkKtrDajv/s-l500.jpg",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 291.9,
+     "envio": 3.58,
+     "total": 295.48,
+     "url": "https://www.ebay.fr/itm/407320300573?_skw=One+Piece+EB05+Heroines+Edition+Vol+2+booster++box&hash=item5ed62e8c1d%3Ag%3AC24AAeSwCHlq4NhY&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "One Piece EB05 Heroines Edition Vol.2 English Booster Box EB05"
+    }
+   ],
+   "u": "/fr/producto/one-piece-caja-de-sobres-eb05-heroines-edition-vol-2-en/"
+  },
+  {
+   "id": "Digimon|Caja de sobres|hackers slumber|EN",
+   "juego": "Digimon",
+   "tipo": "Caja de sobres",
+   "coleccion": "Hackers Slumber",
+   "idioma": "EN",
+   "nombre": "Caja de sobres Hackers Slumber Digimon (EN)",
+   "img": "https://pillaocartas.com/img/m/21a33970a23ed32f.webp",
+   "sobres": 36,
+   "img_orig": "https://i.ebayimg.com/images/g/w7MAAeSwwwJoxJ~B/s-l500.jpg",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 115.0,
+     "envio": 65.0,
+     "total": 180.0,
+     "url": "https://www.ebay.fr/itm/227510687908?_skw=Digimon+Hackers+Slumber+booster++box&hash=item34f8b198a4%3Ag%3A6sAAAeSw2VFpMq7l&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "Jeu de cartes Digimon - Booster Box BT-23 Hackers Slumber (24 packs) ENG neuf..."
+    }
+   ],
+   "u": "/fr/producto/digimon-caja-de-sobres-hackers-slumber-en/"
+  },
+  {
+   "id": "Lorcana|Caja de sobres|hyperia city|JP",
+   "juego": "Lorcana",
+   "tipo": "Caja de sobres",
+   "coleccion": "Hyperia City",
+   "idioma": "JP",
+   "nombre": "Caja de sobres Hyperia City Lorcana (JP)",
+   "img": "https://pillaocartas.com/img/m/2d9d91c191f86523.webp",
+   "sobres": 36,
+   "img_orig": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-10-25185653.png?v=1793233157",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 57.66,
+     "envio": 7.37,
+     "total": 65.03,
+     "url": "https://www.ebay.fr/itm/287687267139?_skw=Lorcana+Hyperia+City+booster++box&hash=item42fb7f5343%3Ag%3AFeQAAeSwDY9q4gHh&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "Disney Lorcana Hyperia City Booster Box Japonais 16 packs scellés Takara Tomy"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 138.2,
+     "envio": 5.16,
+     "total": 143.36,
+     "url": "https://www.ebay.fr/itm/820500904259?_skw=Lorcana+Hyperia+City+booster++box&hash=itembf09aa3943%3Ag%3AdPoAAeSwBGprJnoD&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "Disney Lorcana Hyperia City Booster Box 3 Boxes Set Japanese Factory Sealed TCG"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 151.78,
+     "envio": 0.0,
+     "total": 151.78,
+     "url": "https://www.ebay.fr/itm/960339029986?_skw=Lorcana+Hyperia+City+booster++box&hash=itemdf98aaafe2%3Ag%3AngwAAeSwHetrKiIS&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "Disney LORCANA TCG Hyperia City Booster Box x3 Japanese"
+    }
+   ],
+   "u": "/fr/producto/lorcana-caja-de-sobres-hyperia-city-jp/"
+  },
+  {
+   "id": "One Piece|Caja de sobres|op15 adventure on kami’s island|EN",
+   "juego": "One Piece",
+   "tipo": "Caja de sobres",
+   "coleccion": "OP15 Adventure on KAMI’s Island",
+   "idioma": "EN",
+   "nombre": "Caja de sobres OP15 Adventure on KAMI’s Island One Piece (EN)",
+   "img": "https://pillaocartas.com/img/m/19c8749193e1011f.webp",
+   "sobres": 36,
+   "img_orig": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/OP-15__Mejor_Carta_Pokemillon.png?v=1773156371",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 199.0,
+     "envio": 4.99,
+     "total": 203.99,
+     "url": "https://www.ebay.fr/itm/860165726679?_skw=One+Piece+OP15+Adventure+on+KAMI%E2%80%99s+Island+booster++box&hash=itemc845df61d7%3Ag%3A6FoAAeSwHptrAf53&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "One Piece Card Game Adventure on Kami´s Island OP15-EB04 Display EN"
+    }
+   ],
+   "u": "/fr/producto/one-piece-caja-de-sobres-op15-adventure-on-kami-s-island-en/"
+  },
+  {
+   "id": "One Piece|Caja de sobres|op16 the time of the battle|EN",
+   "juego": "One Piece",
+   "tipo": "Caja de sobres",
+   "coleccion": "OP16 The Time of the Battle",
+   "idioma": "EN",
+   "nombre": "Caja de sobres OP16 The Time of the Battle One Piece (EN)",
+   "img": "https://pillaocartas.com/img/m/d4c4c5ead9198c05.webp",
+   "sobres": 36,
+   "img_orig": "https://i.ebayimg.com/images/g/o3AAAeSw7aZqFMg8/s-l500.jpg",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 229.99,
+     "envio": 4.99,
+     "total": 234.98,
+     "url": "https://www.ebay.fr/itm/366867733132?_skw=One+Piece+OP16+The+Time+of+the+Battle+booster++box&hash=item556b055a8c%3Ag%3An7QAAeSwtPFrF8mn&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "[ENG] One Piece TCG OP16 The Time of Battle Booster Display"
+    }
+   ],
+   "u": "/fr/producto/one-piece-caja-de-sobres-op16-the-time-of-the-battle-en/"
+  },
+  {
+   "id": "One Piece|Caja de sobres|op17 the world's strongest warriors|EN",
+   "juego": "One Piece",
+   "tipo": "Caja de sobres",
+   "coleccion": "OP17 The World's Strongest Warriors",
+   "idioma": "EN",
+   "nombre": "Caja de sobres OP17 The World's Strongest Warriors One Piece (EN)",
+   "img": "https://pillaocartas.com/img/m/4cac5b0a279e0c91.webp",
+   "sobres": 36,
+   "img_orig": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/rn-image_picker_lib_temp_bfeb4abb-ae08-43be-ac20-7c39c658b750.jpg?v=1787158517",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 311.66,
+     "envio": 4.99,
+     "total": 316.65,
+     "url": "https://www.ebay.fr/itm/366867690088?_skw=One+Piece+OP17+The+World%27s+Strongest+Warriors+booster++box&hash=item556b04b268%3Ag%3AhscAAeSwiU9rF8aF&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "[ENG] One Piece TCG OP17 The World's Strongest Warriors Booster Display"
+    }
+   ],
+   "u": "/fr/producto/one-piece-caja-de-sobres-op17-the-world-s-strongest-warriors-en/"
+  },
+  {
+   "id": "Magic|Caja de sobres|the hobbit magic: the gathering|EN",
+   "juego": "Magic",
+   "tipo": "Caja de sobres",
+   "coleccion": "The Hobbit Magic: The Gathering",
+   "idioma": "EN",
+   "nombre": "Caja de sobres The Hobbit Magic: The Gathering Magic (EN)",
+   "img": "https://pillaocartas.com/img/m/1105f4027a986da2.webp",
+   "sobres": 36,
+   "img_orig": "https://www.tcgacademy.es/f/products/magic-the-gathering-the-hobbit-caja-de-sobres-30-esp.webp",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 669.9,
+     "envio": 0.0,
+     "total": 669.9,
+     "url": "https://www.ebay.fr/itm/820431585111?_skw=Magic+the+Gathering+The+Hobbit+Magic%3A+The+Gathering+booster++box&hash=itembf05887f57%3Ag%3A9mEAAeSwL15rEbV8&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=cartasfr&toolid=10049",
+     "stock": true,
+     "titulo": "Magic: The Gathering The Hobbit Collector Booster Box English Sealed MTG - 24H"
+    }
+   ],
+   "u": "/fr/producto/magic-caja-de-sobres-the-hobbit-magic-the-gathering-en/"
   }
  ],
  "cupones": []
